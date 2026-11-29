@@ -209,11 +209,11 @@
     "version": 62354000
   },
   "method:langpack.getLangPack@android/uz": {
-    "hash": "596f65727898c3bc38aaa55595d61b356fdcbd531cc8160160e6039cce894c71",
-    "size": 1721437,
+    "hash": "b3275125297e444d188226884c07a860f8323afbb3c086eb17cf1a2ca6bf9e28",
+    "size": 1721451,
     "filename": "langpack/android/lang/uz/getLangPack.json",
-    "last_check": "2026-11-29 21:56:47",
-    "version": 62440931
+    "last_check": "2026-11-29 22:20:53",
+    "version": 62441121
   },
   "method:langpack.getLangPack@android/vi": {
     "hash": "692bd210f2547dd455e2fb6fef2b7ebd727e15e969be6e0b12603319fb45d433",
@@ -474,10 +474,10 @@
     "version": 1677169
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "43f7d709b4da6eb88ada75a459189b64d01e2b70f20cccb3f768b7c52b99bdef",
+    "hash": "6d059cfaf33422d6b60e0330a4480b717197523a83603c01c80fbd28d9240e3d",
     "size": 12638,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-11-29 22:17:50"
+    "last_check": "2026-11-29 22:20:53"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "1c4254ab8244cf979029fe3d2a70e9bc2e03541bf5cc328590452b4b1ee44a9b",
@@ -683,11 +683,11 @@
     "version": 22844324
   },
   "method:langpack.getLangPack@ios/uz": {
-    "hash": "4afd539d9fd298c00eea1e95c524bef9f96f3a772ee5e96b7c25f524100f25c8",
-    "size": 1814506,
+    "hash": "669b136d3d1b5f299a3b0a7249d491b9d40493f7549d1643f30b2bb83abeddce",
+    "size": 1814804,
     "filename": "langpack/ios/lang/uz/getLangPack.json",
-    "last_check": "2026-11-29 22:17:50",
-    "version": 22966325
+    "last_check": "2026-11-29 22:20:53",
+    "version": 22968299
   },
   "method:langpack.getLangPack@ios/vi": {
     "hash": "4a70137af30c466ec7eafc4a2f4c052750bbfaeaf175e95f62a2868f1b6d2f69",
@@ -1268,11 +1268,11 @@
     "version": 403025
   },
   "method:langpack.getLangPack@weba/uz": {
-    "hash": "d47aa783793547e910e4f600f5ce2504234d260d18513d1727298dde05db3227",
-    "size": 398756,
+    "hash": "9359f6528d2697a0a879f30bc8a8ab48ad59c40818672b8b406b389dae48a151",
+    "size": 398770,
     "filename": "langpack/weba/lang/uz/getLangPack.json",
-    "last_check": "2026-11-29 22:17:50",
-    "version": 405399
+    "last_check": "2026-11-29 22:20:53",
+    "version": 405401
   },
   "method:langpack.getLangPack@weba/zh-hans": {
     "hash": "ebab5c03b6db0ac7fd64cd9533a0ee16d86334b151dd226706fb1eb6ee281d8f",
