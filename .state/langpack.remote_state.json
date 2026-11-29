@@ -857,11 +857,11 @@
     "version": 2505160
   },
   "method:langpack.getLangPack@macos/sr": {
-    "hash": "36c89a00c07f5cc3274b89ffdfe4c74dd6b2a8b10b23d5fefbebd18cd3290fe3",
-    "size": 2217604,
+    "hash": "621dcd4dd67bd470918a3240f4d1d118e1fc4a0dc6c0c0477fb13e1f01012bcc",
+    "size": 2222095,
     "filename": "langpack/macos/lang/sr/getLangPack.json",
-    "last_check": "2026-11-29 20:14:36",
-    "version": 2509479
+    "last_check": "2026-11-29 20:26:51",
+    "version": 2509544
   },
   "method:langpack.getLangPack@macos/tr": {
     "hash": "459152468458b91a1f8409cff5ad311442a7317c91cbc7fcc09a0866c0eba172",
