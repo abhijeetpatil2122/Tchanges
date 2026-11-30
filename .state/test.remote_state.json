@@ -2416,5 +2416,11 @@
     "size": 242521,
     "filename": "data-repository/test/js/variant-a/promote.js",
     "last_check": "2026-11-30 13:15:36"
+  },
+  "https://a-tpromote.stel.com/css/promote.css": {
+    "hash": "530a62349b4efed1ac5400f357d96d2ef31b9bc0836d5b99ff9cad5f4c7d431a",
+    "size": 202377,
+    "filename": "data-repository/test/css/variant-a/promote.css",
+    "last_check": "2026-11-30 13:19:00"
   }
 }
