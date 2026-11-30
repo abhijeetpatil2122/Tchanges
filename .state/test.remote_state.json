@@ -2410,5 +2410,11 @@
     "size": 10130,
     "filename": "data-repository/test/js/variant-b/webapp-common.js",
     "last_check": "2026-11-26 14:48:53"
+  },
+  "https://a-tpromote.stel.com/js/promote.js": {
+    "hash": "69b9e16462785455b0ae12b7ca136ffa89956273dee0977db4433277085de63b",
+    "size": 242006,
+    "filename": "data-repository/test/js/variant-a/promote.js",
+    "last_check": "2026-11-30 11:57:13"
   }
 }
