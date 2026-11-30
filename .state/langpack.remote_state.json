@@ -613,11 +613,11 @@
     "version": 22979906
   },
   "method:langpack.getLangPack@ios/nl": {
-    "hash": "3d1c391f14e4e620eb3c2146518b0e78ada5f8ba552fc738cf54ffbac10e8fa9",
-    "size": 1903271,
+    "hash": "9519cf0329a98437f7425da347b03d45f4bd63f0db308961f09d26744d2e20e5",
+    "size": 1904651,
     "filename": "langpack/ios/lang/nl/getLangPack.json",
-    "last_check": "2026-11-30 11:35:58",
-    "version": 23006898
+    "last_check": "2026-11-30 11:39:02",
+    "version": 23006904
   },
   "method:langpack.getLangPack@ios/pl": {
     "hash": "f7f4c3067bfb56c02c96c86c99874a21c149df0b8c513b78ffa175eb1b393458",
