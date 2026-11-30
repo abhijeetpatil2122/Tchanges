@@ -717,11 +717,11 @@
     "last_check": "2026-11-26 12:46:12"
   },
   "method:langpack.getLangPack@macos/be": {
-    "hash": "f33509d4cbaa94f90383f11b3d043d4d7dcafd00cd8fada507ce952fb564096d",
-    "size": 1719682,
+    "hash": "47ca80b3c6b618d570ea897ef36e4f123d96ab0e5636129c7d15df84d2905742",
+    "size": 1720222,
     "filename": "langpack/macos/lang/be/getLangPack.json",
-    "last_check": "2026-11-26 04:37:23",
-    "version": 2441848
+    "last_check": "2026-11-30 18:53:37",
+    "version": 2512230
   },
   "method:langpack.getLangPack@macos/ca": {
     "hash": "779188914e6d6d1e7c8c40c77d781ed5ef8845f7e6865c448efa8cd10aa4c219",
