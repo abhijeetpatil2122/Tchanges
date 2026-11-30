@@ -2412,9 +2412,9 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "69b9e16462785455b0ae12b7ca136ffa89956273dee0977db4433277085de63b",
-    "size": 242006,
+    "hash": "04a987768d354c148e03858e5e62faa1077e9347be90d690c8be75283b904d3b",
+    "size": 242521,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-11-30 11:57:13"
+    "last_check": "2026-11-30 13:15:36"
   }
 }

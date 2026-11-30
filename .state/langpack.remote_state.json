@@ -474,10 +474,10 @@
     "version": 1677169
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "5fa731af0774d05f79b220cdd0f601ec1544784b93b54c88f2c36e33550593c3",
-    "size": 12638,
+    "hash": "9c2be8583a2a47a10d94ab7a10471435f38f8fa62f4e3ef36bf99f6e6f384371",
+    "size": 14325,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-11-30 07:29:01"
+    "last_check": "2026-11-30 13:17:26"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "1c4254ab8244cf979029fe3d2a70e9bc2e03541bf5cc328590452b4b1ee44a9b",
@@ -1678,5 +1678,40 @@
     "filename": "langpack/ios/lang/fil/getLangPack.json",
     "last_check": "2026-11-27 13:03:40",
     "version": 22819048
+  },
+  "method:langpack.getLangPack@ios/hi": {
+    "hash": "6e46e94b31eb7eff78491b9b21298f0c270723cd3cef2b27e937dc4362f14852",
+    "size": 2447369,
+    "filename": "langpack/ios/lang/hi/getLangPack.json",
+    "last_check": "2026-11-30 13:17:26",
+    "version": 23011618
+  },
+  "method:langpack.getLangPack@ios/km": {
+    "hash": "d8f5c41b0f6c77678b87d4c393555383966e5d2ffe1360c2b85e5bd23fdd1c3c",
+    "size": 2479183,
+    "filename": "langpack/ios/lang/km/getLangPack.json",
+    "last_check": "2026-11-30 13:17:26",
+    "version": 23010812
+  },
+  "method:langpack.getLangPack@ios/lt": {
+    "hash": "39febe195d95aece9f3242f883db031a6c978042f75bc39606dcc5091772ec03",
+    "size": 1999419,
+    "filename": "langpack/ios/lang/lt/getLangPack.json",
+    "last_check": "2026-11-30 13:17:26",
+    "version": 23011013
+  },
+  "method:langpack.getLangPack@ios/my": {
+    "hash": "1606e9d762231a50b8cb756dbd0dc7d911a19d99c9bc0c6c3b0f83014c0edd25",
+    "size": 2688325,
+    "filename": "langpack/ios/lang/my/getLangPack.json",
+    "last_check": "2026-11-30 13:17:26",
+    "version": 23012339
+  },
+  "method:langpack.getLangPack@ios/ur": {
+    "hash": "035166314207ba5236a553e2a03db5603c22a87321edf81908507b28844bffb6",
+    "size": 2209451,
+    "filename": "langpack/ios/lang/ur/getLangPack.json",
+    "last_check": "2026-11-30 13:17:26",
+    "version": 23011277
   }
 }
