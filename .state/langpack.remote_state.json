@@ -989,11 +989,11 @@
     "version": 6248569
   },
   "method:langpack.getLangPack@tdesktop/ms": {
-    "hash": "47ff96a7defbb7722ea7f3d9b38ebf0d6ae0e7f8758d81e73ecb9e35f456d2b3",
+    "hash": "31adf4d33e6d098a3e51cab3aaff63df4bdd3fd5a8786f559746adcbde97d936",
     "size": 1300618,
     "filename": "langpack/tdesktop/lang/ms/getLangPack.json",
-    "last_check": "2026-11-26 07:53:46",
-    "version": 6304920
+    "last_check": "2026-11-30 23:43:34",
+    "version": 6333533
   },
   "method:langpack.getLangPack@tdesktop/nb": {
     "hash": "87fe99ad8c65e2149244cb551128276852be623d382f4943ee8c54b56ec94360",
