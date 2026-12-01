@@ -787,11 +787,11 @@
     "version": 2508639
   },
   "method:langpack.getLangPack@macos/it": {
-    "hash": "227790d5b131d9bd9e490d17fbfb0554c00b5f9e25d5a42e7dade58c667509b4",
-    "size": 1646294,
+    "hash": "66c16b86b8497b37d01ab318b46ab084156c8a62b4c60e785aa0c6b6c185ecd6",
+    "size": 1649461,
     "filename": "langpack/macos/lang/it/getLangPack.json",
-    "last_check": "2026-12-01 22:37:58",
-    "version": 2514779
+    "last_check": "2026-12-01 22:40:43",
+    "version": 2514783
   },
   "method:langpack.getLangPack@macos/kk": {
     "hash": "e862157d0ebeb6b31e5b2e24f4f4d926c0f63dfe30aac364c0e8702c70c2c343",
