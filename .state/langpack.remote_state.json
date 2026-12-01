@@ -683,11 +683,11 @@
     "version": 22844324
   },
   "method:langpack.getLangPack@ios/uz": {
-    "hash": "088cb954a389ed9bfee39b2e8fe541ee44f32438ee4af94b1b3febf39cab2017",
-    "size": 1880367,
+    "hash": "ade44a383396054c2c238aa562eef16d0d133ab9e62fdbad72fb73345baefe1b",
+    "size": 1880233,
     "filename": "langpack/ios/lang/uz/getLangPack.json",
-    "last_check": "2026-12-01 09:37:09",
-    "version": 23035661
+    "last_check": "2026-12-01 09:39:59",
+    "version": 23035675
   },
   "method:langpack.getLangPack@ios/vi": {
     "hash": "4a70137af30c466ec7eafc4a2f4c052750bbfaeaf175e95f62a2868f1b6d2f69",
