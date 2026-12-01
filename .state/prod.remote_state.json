@@ -676,5 +676,11 @@
     "size": 10130,
     "filename": "data-repository/production/js/webapp-common.js",
     "last_check": "2026-11-26 12:59:22"
+  },
+  "https://ads.telegram.org/css/promote.css": {
+    "hash": "60b9b407d0092cf1fd4342011c0042026acdd20534e36efc3b2080b2b3f01fa7",
+    "size": 200252,
+    "filename": "data-repository/production/css/promote.css",
+    "last_check": "2026-12-01 12:31:40"
   }
 }
