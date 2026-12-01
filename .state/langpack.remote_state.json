@@ -1184,11 +1184,11 @@
     "version": 403751
   },
   "method:langpack.getLangPack@weba/kk": {
-    "hash": "4b72ba9a4190a920abff6ea94d70d9b69c89a8cbf20f0808baf16bb0e2999873",
-    "size": 706814,
+    "hash": "837650a7a9213295fb03b273a1474f199ecf299a5d15d8cd9ee0ad655c68762a",
+    "size": 708903,
     "filename": "langpack/weba/lang/kk/getLangPack.json",
-    "last_check": "2026-11-30 19:11:58",
-    "version": 405472
+    "last_check": "2026-12-01 02:31:55",
+    "version": 405704
   },
   "method:langpack.getLangPack@weba/ko": {
     "hash": "7d63c2c652b630d871aac6f24cc209d4eff20563dbe89367ca4685cbf606d44a",
