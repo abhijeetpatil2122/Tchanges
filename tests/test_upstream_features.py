@@ -37,6 +37,26 @@ class TranscriptionModelProbeTests(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(len(result), 2)
         self.assertEqual(state["prod"]["version"], 6)
 
+    async def test_ceiling_probe_tracks_non_sequential_future_version(self):
+        class Request:
+            def __init__(self, version):
+                self.version = version
+
+        class Client:
+            async def invoke(self, request):
+                if request.version == main._TRANSCRIPTION_MODELS_PROBE_CEILING:
+                    return [SimpleNamespace(version=1), SimpleNamespace(version=9)]
+                return [SimpleNamespace(version=1)]
+
+        state = {"prod": {"version": 1, "checked_at": 0.0}}
+        with patch.object(main.time, "monotonic", return_value=120.0):
+            result = await main._invoke_versioned_models(
+                Client(), "prod", state, Request, "test transcription"
+            )
+
+        self.assertEqual(max(model.version for model in result), 9)
+        self.assertEqual(state["prod"]["version"], 9)
+
     async def test_recent_probe_respects_ttl(self):
         class Request:
             def __init__(self, version):
