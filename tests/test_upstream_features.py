@@ -128,7 +128,10 @@ class AiComposeTonesTests(unittest.TestCase):
         client = unittest.mock.Mock(invoke=unittest.mock.AsyncMock(return_value=self.payload()))
 
         async def fetch():
-            with patch.object(
+            with patch.dict("os.environ", {
+                "TELEGRAM_API_ID": "12345",
+                "TELEGRAM_API_HASH": "test-api-hash",
+            }), patch.object(
                 main, "_get_telegram_method_client",
                 new=unittest.mock.AsyncMock(return_value=client),
             ):
