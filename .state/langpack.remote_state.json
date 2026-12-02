@@ -871,11 +871,11 @@
     "version": 2499371
   },
   "method:langpack.getLangPack@macos/uk": {
-    "hash": "2ba990e48b2d976eafe250ce4f72f39c3fc6bfd1f79ed1ee3a90115aeeff4973",
-    "size": 1717721,
+    "hash": "9e1ef0a4bd0711db925ed70a2165094924e5128b4c3d0f30831fc16baaca5750",
+    "size": 1719242,
     "filename": "langpack/macos/lang/uk/getLangPack.json",
-    "last_check": "2026-12-02 21:21:51",
-    "version": 2517687
+    "last_check": "2026-12-02 21:34:08",
+    "version": 2517712
   },
   "method:langpack.getLangPack@macos/zh-hans": {
     "hash": "35649e6555841d698417b61b484cc8ff43d34cf63783545f5a02ef8632ddc948",
