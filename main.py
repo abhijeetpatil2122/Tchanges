@@ -788,29 +788,37 @@ def _transcription_models_key(models) -> tuple[int, int]:
     )
 
 
-async def _invoke_transcription_models(tg_client, env: str):
-    """Version-aware polling; periodically probe for newly introduced model versions."""
-    from pyrogram.raw.functions.messages import GetTranscriptionModels
-
-    state = _TRANSCRIPTION_MODELS_STATE.setdefault(
-        env, {"version": 1, "checked_at": 0.0}
-    )
+async def _invoke_versioned_models(
+    tg_client,
+    env: str,
+    state_map,
+    request_cls,
+    label: str,
+):
+    """Invoke a versioned model catalogue and periodically probe its ceiling."""
+    state = state_map.setdefault(env, {"version": 1, "checked_at": 0.0})
     version = state["version"]
-    result = await tg_client.invoke(GetTranscriptionModels(version=version))
+    result = await tg_client.invoke(request_cls(version=version))
     best = _transcription_models_key(result)
     if best[1] > version:
         version = state["version"] = best[1]
 
     now = time.monotonic()
-    if now - state["checked_at"] < _TRANSCRIPTION_MODELS_TTL_SECONDS:
+    # Zero means this process has never probed. Fresh GitHub runners can have
+    # an uptime below the TTL, so zero must not suppress the initial probe.
+    if state["checked_at"] > 0 and now - state["checked_at"] < _TRANSCRIPTION_MODELS_TTL_SECONDS:
         return result
+
     state["checked_at"] = now
     try:
         probe = await tg_client.invoke(
-            GetTranscriptionModels(version=_TRANSCRIPTION_MODELS_PROBE_CEILING)
+            request_cls(version=_TRANSCRIPTION_MODELS_PROBE_CEILING)
         )
     except Exception as exc:
-        print(f"[{env}] transcription model ceiling probe failed: {type(exc).__name__}: {str(exc)[:160]}")
+        print(
+            f"[{label}] model ceiling probe failed: "
+            f"{type(exc).__name__}: {str(exc)[:160]}"
+        )
         probe = None
 
     if probe:
@@ -819,6 +827,19 @@ async def _invoke_transcription_models(tg_client, env: str):
             result, best = probe, probe_key
             state["version"] = best[1] or version
     return result
+
+
+async def _invoke_transcription_models(tg_client, env: str):
+    """Version-aware polling; periodically probe for newly introduced model versions."""
+    from pyrogram.raw.functions.messages import GetTranscriptionModels
+
+    return await _invoke_versioned_models(
+        tg_client,
+        env,
+        _TRANSCRIPTION_MODELS_STATE,
+        GetTranscriptionModels,
+        f"{env} transcription",
+    )
 
 
 async def invoke_telegram_method(
