@@ -919,11 +919,11 @@
     "version": 6323076
   },
   "method:langpack.getLangPack@tdesktop/de": {
-    "hash": "36d762402385805c7203b6e73217c7fe9db411096f40a3e9c741a7d99841bfd2",
-    "size": 1389130,
+    "hash": "74f7951966da0c725a859365ff7195e1a801032d73d7fc7857a3dbbb0fd74978",
+    "size": 1389156,
     "filename": "langpack/tdesktop/lang/de/getLangPack.json",
-    "last_check": "2026-11-26 04:37:23",
-    "version": 6248565
+    "last_check": "2026-12-02 16:26:35",
+    "version": 6336027
   },
   "method:langpack.getLangPack@tdesktop/en": {
     "hash": "1d2a1c0640e06ffbb8a7c3b6104798fc685fdf79063a27fc93004bd03385cf0b",
