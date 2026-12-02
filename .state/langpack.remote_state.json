@@ -6,11 +6,11 @@
     "last_check": "2026-12-02 13:07:49"
   },
   "method:langpack.getLangPack@android/ar": {
-    "hash": "de6cb426cb26f1cb9a6667260ddcaebc2b9dbf1ebf7b214a0ee2ee6fd06c1433",
-    "size": 2126484,
+    "hash": "d520d1226d28dd535e00d2402be2cd6a375808bf4d7aa0f01a3b6e5efedec949",
+    "size": 2126603,
     "filename": "langpack/android/lang/ar/getLangPack.json",
-    "last_check": "2026-12-02 21:55:13",
-    "version": 62555403
+    "last_check": "2026-12-02 22:22:15",
+    "version": 62555557
   },
   "method:langpack.getLangPack@android/be": {
     "hash": "9498a48dfa4b914c5ced474039d50e63e46df9507d69abc15fe002694192e3ea",
