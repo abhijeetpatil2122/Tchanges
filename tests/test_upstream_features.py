@@ -5,6 +5,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from pyrogram import raw
+
 import main
 
 
@@ -56,6 +58,86 @@ class TranscriptionModelProbeTests(unittest.IsolatedAsyncioTestCase):
             )
 
         self.assertEqual(client.versions, [1])
+
+
+class AiComposeTonesTests(unittest.TestCase):
+    def setUp(self):
+        self.default = raw.types.AiComposeToneDefault(
+            tone="formal", emoji_id=123, title="Formal"
+        )
+        self.custom = raw.types.AiComposeTone(
+            id=42, access_hash=99, slug="formal", title="Personal",
+            creator=False, author_id=None,
+        )
+
+    def payload(self, tones=None, hash_value=1):
+        return raw.types.aicompose.Tones(
+            hash=hash_value,
+            tones=tones if tones is not None else [self.default, self.custom],
+            users=[raw.types.User(id=777, first_name="Private author")],
+        )
+
+    def clean(self, response):
+        return main.sanitize_telegram_method_payload(
+            main.pyrogram_raw_to_dict(response)
+        )
+
+    def test_only_system_default_tones_survive(self):
+        self.assertEqual(self.clean(self.payload()), {
+            "_": "types.aicompose.Tones",
+            "tones": [{
+                "_": "types.AiComposeToneDefault",
+                "tone": "formal", "emoji_id": 123, "title": "Formal",
+            }],
+        })
+
+    def test_hash_and_custom_tone_changes_are_ignored(self):
+        baseline = self.clean(self.payload([self.default]))
+        self.assertEqual(baseline, self.clean(self.payload(hash_value=987)))
+        changed_custom = raw.types.AiComposeTone(
+            id=42, access_hash=100, slug="formal", title="Changed personal",
+            creator=True, author_id=None,
+        )
+        self.assertEqual(baseline, self.clean(self.payload([self.default, changed_custom], 654)))
+
+    def test_system_tone_changes_remain_detectable(self):
+        baseline = self.clean(self.payload())
+        for field, value in (("tone", "casual"), ("title", "Official"), ("emoji_id", 456)):
+            with self.subTest(field=field):
+                changed = raw.types.AiComposeToneDefault(
+                    tone=self.default.tone,
+                    emoji_id=self.default.emoji_id,
+                    title=self.default.title,
+                )
+                setattr(changed, field, value)
+                self.assertNotEqual(baseline, self.clean(self.payload([changed])))
+
+    def test_request_uses_hash_zero_and_is_enabled_in_both_environments(self):
+        request = main.build_telegram_method_request("aicompose.getTones")
+        self.assertIsInstance(request, raw.functions.aicompose.GetTones)
+        self.assertEqual(request.hash, 0)
+        for env in ("prod", "test"):
+            resources = [
+                item for item in main.load_urls(env)
+                if item.method_name == "aicompose.getTones"
+            ]
+            self.assertEqual(len(resources), 1)
+            self.assertEqual(resources[0].filename, "aicompose.getTones.json")
+
+    def test_fetch_serializes_only_scrubbed_system_tones(self):
+        client = unittest.mock.Mock(invoke=unittest.mock.AsyncMock(return_value=self.payload()))
+
+        async def fetch():
+            with patch.object(
+                main, "_get_telegram_method_client",
+                new=unittest.mock.AsyncMock(return_value=client),
+            ):
+                return await main.fetch_telegram_method_content("aicompose.getTones", "prod")
+
+        content = asyncio.run(fetch())
+        self.assertEqual(__import__("json").loads(content), self.clean(self.payload()))
+        self.assertNotIn(b"Private author", content)
+        self.assertNotIn(b"access_hash", content)
 
 
 class TelegramMethodSafetyTests(unittest.TestCase):
