@@ -230,11 +230,11 @@
     "version": 62524057
   },
   "method:langpack.getLangPack@android/zh-hant": {
-    "hash": "4fac31159e99130e64d0665e223d93560cb8b5e2e24820547782f1fceb58c0b0",
-    "size": 1657151,
+    "hash": "95eabd801e3319deedc0dd81d0a0a7eb5562c86c05d4b0256efd1899389d0bc2",
+    "size": 1657710,
     "filename": "langpack/android/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-02 01:20:33",
-    "version": 62523796
+    "last_check": "2026-12-02 17:17:41",
+    "version": 62552746
   },
   "method:langpack.getLanguages@android_x": {
     "hash": "9db62a97a0769372b5e9dc49b03f5dfc7e4af9d57508df0428b26fc34d75af67",
