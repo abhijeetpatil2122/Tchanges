@@ -676,11 +676,11 @@
     "version": 22763404
   },
   "method:langpack.getLangPack@ios/uk": {
-    "hash": "f7f0429025e5c4af4c071ca1acd3f5f160c6258a64690f6af45ae193e29a2b95",
-    "size": 2291006,
+    "hash": "6e55ab7718ce54a1b91e00f0106408416d49d1a0e9b9ce50c3cd0ac0a4c25ba4",
+    "size": 2291014,
     "filename": "langpack/ios/lang/uk/getLangPack.json",
-    "last_check": "2026-12-02 21:21:51",
-    "version": 23095844
+    "last_check": "2026-12-02 21:46:11",
+    "version": 23095956
   },
   "method:langpack.getLangPack@ios/uz": {
     "hash": "d44816966599d45d4ad9e7e010b40e79235fe586acfccac57606473a419af4eb",
