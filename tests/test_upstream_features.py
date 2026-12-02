@@ -1,9 +1,61 @@
+import asyncio
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 import main
+
+
+class TranscriptionModelProbeTests(unittest.IsolatedAsyncioTestCase):
+    async def test_fresh_runner_always_performs_first_ceiling_probe(self):
+        class Request:
+            def __init__(self, version):
+                self.version = version
+
+        class Client:
+            def __init__(self):
+                self.versions = []
+
+            async def invoke(self, request):
+                self.versions.append(request.version)
+                if request.version == main._TRANSCRIPTION_MODELS_PROBE_CEILING:
+                    return [SimpleNamespace(version=1), SimpleNamespace(version=6)]
+                return [SimpleNamespace(version=1)]
+
+        client = Client()
+        state = {"prod": {"version": 1, "checked_at": 0.0}}
+        with patch.object(main.time, "monotonic", return_value=120.0):
+            result = await main._invoke_versioned_models(
+                client, "prod", state, Request, "test transcription"
+            )
+
+        self.assertEqual(client.versions, [1, main._TRANSCRIPTION_MODELS_PROBE_CEILING])
+        self.assertEqual(len(result), 2)
+        self.assertEqual(state["prod"]["version"], 6)
+
+    async def test_recent_probe_respects_ttl(self):
+        class Request:
+            def __init__(self, version):
+                self.version = version
+
+        class Client:
+            def __init__(self):
+                self.versions = []
+
+            async def invoke(self, request):
+                self.versions.append(request.version)
+                return [SimpleNamespace(version=1)]
+
+        client = Client()
+        state = {"prod": {"version": 1, "checked_at": 100.0}}
+        with patch.object(main.time, "monotonic", return_value=120.0):
+            await main._invoke_versioned_models(
+                client, "prod", state, Request, "test transcription"
+            )
+
+        self.assertEqual(client.versions, [1])
 
 
 class TelegramMethodSafetyTests(unittest.TestCase):
