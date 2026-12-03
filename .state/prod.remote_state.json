@@ -540,16 +540,16 @@
     "last_check": "2026-11-25 05:18:46"
   },
   "https://fragment.com/terms": {
-    "hash": "648f451cfbe98d2c5d004df8c57cc27540019adfc9673f5649e7cbd8d5343a1c",
+    "hash": "aa747709770f637eff73e7052eb0b4c622e66c3f3827d3211489cc1c3d6cfae6",
     "size": 27751,
     "filename": "data-repository/production/html/terms.html",
-    "last_check": "2026-12-02 14:25:56"
+    "last_check": "2026-12-03 19:26:06"
   },
   "https://fragment.com/privacy": {
-    "hash": "d4098969c54d087bebb8e1162ee88588e5142ca856e1338d5a627c9788c8f9e8",
+    "hash": "4a910e8a94020836c67c65f15b151c1b1d69df7c9269aa8a577f6061081cf366",
     "size": 17277,
     "filename": "data-repository/production/html/privacy.html",
-    "last_check": "2026-12-02 14:25:56"
+    "last_check": "2026-12-03 19:26:06"
   },
   "https://webappinternal.telegram.org/img/premiumbot/gift-ribbon.svg": {
     "hash": "ae1e28217631bdac577ef3645f4c9165551f14a7d18ad3c74350b871ac356d7d",
