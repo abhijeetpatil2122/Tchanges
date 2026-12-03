@@ -2454,10 +2454,10 @@
     "last_check": "2026-12-02 11:58:01"
   },
   "https://a-twebappcontent.stel.com/css/botfather.css": {
-    "hash": "998b5933be8414e494e664601d7fdf8ec96bedb24c3fa04c468c500c882ab07e",
-    "size": 157776,
+    "hash": "dbc9c12ec410e4a489c4562127143f0c6b45337c94dce12fecdd22311f9dab2b",
+    "size": 157954,
     "filename": "data-repository/test/css/variant-a/botfather.css",
-    "last_check": "2026-12-03 21:15:10"
+    "last_check": "2026-12-03 21:22:08"
   },
   "https://i-tpromote.stel.com/css/promote.css": {
     "hash": "696bb93e041803ac7f83917bac1291402ad296e34033300e548bf08027efe586",
