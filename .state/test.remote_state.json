@@ -2458,5 +2458,17 @@
     "size": 156595,
     "filename": "data-repository/test/css/variant-a/botfather.css",
     "last_check": "2026-12-03 12:09:00"
+  },
+  "https://i-tpromote.stel.com/css/promote.css": {
+    "hash": "696bb93e041803ac7f83917bac1291402ad296e34033300e548bf08027efe586",
+    "size": 206460,
+    "filename": "data-repository/test/css/variant-i/promote.css",
+    "last_check": "2026-12-03 12:21:18"
+  },
+  "https://i-tpromote.stel.com/js/promote.js": {
+    "hash": "bf3df15685d0a6702539a2a10ebf4f503f732cc28c46d7558d03969cc04204dc",
+    "size": 242669,
+    "filename": "data-repository/test/js/variant-i/promote.js",
+    "last_check": "2026-12-03 12:21:18"
   }
 }
