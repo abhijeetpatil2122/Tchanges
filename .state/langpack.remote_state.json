@@ -474,10 +474,10 @@
     "version": 1677169
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "06e41c8999d3a32d0deba91d6a11981aef9b83dea3511c14a26b5b80a75bb76a",
-    "size": 17988,
+    "hash": "93b637fe8cc45ce0f025891b5aa0f6d4da204a73be8a827c6eb32c8762b5bd13",
+    "size": 18312,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-03 11:42:04"
+    "last_check": "2026-12-03 13:56:12"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "1c4254ab8244cf979029fe3d2a70e9bc2e03541bf5cc328590452b4b1ee44a9b",
@@ -1811,5 +1811,12 @@
     "filename": "langpack/android/lang/ja/getLangPack.json",
     "last_check": "2026-12-03 13:32:13",
     "version": 62561491
+  },
+  "method:langpack.getLangPack@ios/da": {
+    "hash": "22b3c47621f3207bbabf8d46ecd54b15dc03b8bee8e0142f3dc935ad1b501be9",
+    "size": 1881152,
+    "filename": "langpack/ios/lang/da/getLangPack.json",
+    "last_check": "2026-12-03 13:56:12",
+    "version": 23162167
   }
 }
