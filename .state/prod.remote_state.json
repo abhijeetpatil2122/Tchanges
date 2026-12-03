@@ -1,9 +1,9 @@
 {
   "https://fragment.com/js/auction.js": {
-    "hash": "cfd6b33c30c272fb40bf18a3381fbe981615183317f7c30839696c596687d559",
-    "size": 200058,
+    "hash": "57fe23d39f78ea3f687867ed650611735bfba7ebedbfa098eb68125135a31b24",
+    "size": 201506,
     "filename": "data-repository/production/js/auction.js",
-    "last_check": "2026-11-26 01:36:49"
+    "last_check": "2026-12-03 22:28:25"
   },
   "https://ads.telegram.org/auth": {
     "hash": "29aad7dc40a65e67192dfb457d98540a2cf20b2118a759187e5f3bf4f9e82401",
