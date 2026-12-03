@@ -655,11 +655,11 @@
     "version": 23085336
   },
   "method:langpack.getLangPack@ios/sr": {
-    "hash": "dc5039f32c4b24c98165e19e7824446cbd09e856488c158fd14e96764257c1f4",
-    "size": 2245587,
+    "hash": "e69f3affd5abb5530dcc4735e614ba1e5c5998657c5ecb95372d3362b4514035",
+    "size": 2245574,
     "filename": "langpack/ios/lang/sr/getLangPack.json",
-    "last_check": "2026-12-03 23:50:22",
-    "version": 23201910
+    "last_check": "2026-12-03 23:53:06",
+    "version": 23201917
   },
   "method:langpack.getLangPack@ios/sv": {
     "hash": "37ddde5934b3313b95cc409f316243e64697a0c2a5ca69d582610518560aa6c8",
@@ -857,11 +857,11 @@
     "version": 2518686
   },
   "method:langpack.getLangPack@macos/sr": {
-    "hash": "7cd663334d727f60f5f54f9b0de9569c904eaf739fe6a3aa3ebe2df48207c9d4",
-    "size": 2289969,
+    "hash": "0e2028f921c01256f91d2fb8aae29f387832a7676d068ce890bae8da18abe83c",
+    "size": 2289956,
     "filename": "langpack/macos/lang/sr/getLangPack.json",
-    "last_check": "2026-12-03 23:50:22",
-    "version": 2518726
+    "last_check": "2026-12-03 23:53:06",
+    "version": 2518728
   },
   "method:langpack.getLangPack@macos/tr": {
     "hash": "459152468458b91a1f8409cff5ad311442a7317c91cbc7fcc09a0866c0eba172",
@@ -1038,11 +1038,11 @@
     "version": 6335416
   },
   "method:langpack.getLangPack@tdesktop/sr": {
-    "hash": "5b70bc32b6e6adcba4e2c47ab4260ea2ba5b25c617f7104b79a20e76e1e3511d",
-    "size": 1673403,
+    "hash": "b5d6be94d4b24863c832d1a7ff8e4210632b7fc82acf644970e45104e2f9af79",
+    "size": 1673390,
     "filename": "langpack/tdesktop/lang/sr/getLangPack.json",
-    "last_check": "2026-12-03 23:50:22",
-    "version": 6339429
+    "last_check": "2026-12-03 23:53:06",
+    "version": 6339431
   },
   "method:langpack.getLangPack@tdesktop/tr": {
     "hash": "8b3c56de6bd81167f7738cf540f6a77a63cee2b006e15ad9a94d425032d12351",
