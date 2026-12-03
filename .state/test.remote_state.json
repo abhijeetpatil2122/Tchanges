@@ -18,10 +18,10 @@
     "last_check": "2026-11-26 12:49:28"
   },
   "https://a-twebappcontent.stel.com/botfather": {
-    "hash": "09189faa9b257f29d66006568c9c2de58bb21145b76d8e1cd442c76825265a36",
+    "hash": "d1e65d51c1f2b4796e03de5198454f8fe625bbab2af5265bfaa246e26a942abd",
     "size": 3269,
     "filename": "data-repository/test/html/variant-a/botfather.html",
-    "last_check": "2026-12-03 16:11:46"
+    "last_check": "2026-12-03 20:37:25"
   },
   "https://a-twebappbugs.stel.com/js/webapp-common.js": {
     "hash": "04a929d901a32d71140ce4b7757b122933b76f4551ebca7528f37760001d6570",
