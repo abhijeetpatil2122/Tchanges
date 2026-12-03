@@ -18,10 +18,10 @@
     "last_check": "2026-11-26 12:49:28"
   },
   "https://a-twebappcontent.stel.com/botfather": {
-    "hash": "d1e65d51c1f2b4796e03de5198454f8fe625bbab2af5265bfaa246e26a942abd",
+    "hash": "2e065335016e26c792ef16bd652fb19d9e5b8ed7f33b968da51bd8dd0d78a057",
     "size": 3269,
     "filename": "data-repository/test/html/variant-a/botfather.html",
-    "last_check": "2026-12-03 11:57:02"
+    "last_check": "2026-12-03 12:05:53"
   },
   "https://a-twebappbugs.stel.com/js/webapp-common.js": {
     "hash": "04a929d901a32d71140ce4b7757b122933b76f4551ebca7528f37760001d6570",
@@ -108,10 +108,10 @@
     "last_check": "2026-10-09 21:17:51"
   },
   "https://a-twebappcontent.stel.com/js/botfather.js": {
-    "hash": "3cefeee9c8aeac6847537c4f938f98a089cf10ecc00813c27e0ead1a6d2d5b30",
-    "size": 107591,
+    "hash": "d6d7e3b4162b7dc888c24d563213b77c87b934b45894c189310049c16af6cbf5",
+    "size": 100033,
     "filename": "data-repository/test/js/variant-a/botfather.js",
-    "last_check": "2026-12-03 11:57:02"
+    "last_check": "2026-12-03 12:05:53"
   },
   "https://l-tpromote.stel.com": {
     "hash": "3f6e0d0a0863e90973bfeb223addf8944cdfc1a566666acfa2230814a0e19fdb",
@@ -2412,10 +2412,10 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "bf3df15685d0a6702539a2a10ebf4f503f732cc28c46d7558d03969cc04204dc",
-    "size": 242669,
+    "hash": "28ace83d5d29654f4f7cb1e6035e211876d3f0ffcfa4370d3e07bc9af328d189",
+    "size": 243211,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-12-03 11:57:02"
+    "last_check": "2026-12-03 12:05:53"
   },
   "https://a-tpromote.stel.com/css/promote.css": {
     "hash": "696bb93e041803ac7f83917bac1291402ad296e34033300e548bf08027efe586",
@@ -2454,9 +2454,9 @@
     "last_check": "2026-12-02 11:58:01"
   },
   "https://a-twebappcontent.stel.com/css/botfather.css": {
-    "hash": "525b9df1d9008244b79079f350dc88006f1045ce5038f1128e123f806095565c",
-    "size": 156595,
+    "hash": "58e5db7ea8a4e04b8d7b7ceb25d0bb42bfea8a74e322ce5654ca1f155ef0de4a",
+    "size": 155535,
     "filename": "data-repository/test/css/variant-a/botfather.css",
-    "last_check": "2026-12-03 11:57:02"
+    "last_check": "2026-12-03 12:05:53"
   }
 }
