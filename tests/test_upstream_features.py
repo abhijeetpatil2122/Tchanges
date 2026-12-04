@@ -282,21 +282,24 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertIn("changed-a.json", str(updated_blocks))
         self.assertNotIn("new-a.json", str(updated_blocks))
 
-    def test_server_badge_heading_and_file_count_footer(self):
+    def test_server_inline_rich_text_button_heading_and_file_count_footer(self):
         test_blocks = main._rich_notification_blocks(
             title="🔄 Updated Files",
             environment="test",
             updated_names=["one.json", "two.json"],
             ai_text="Explains both changes.",
         )
-        self.assertEqual(test_blocks[0], {
-            "type": "buttons",
-            "buttons": [{
+        expected_test_button = {
+            "type": "button",
+            "button": {
                 "text": "Test Server",
                 "style": "success",
                 "disabled": {},
-            }],
-            "align": "center",
+            },
+        }
+        self.assertEqual(test_blocks[0], {
+            "type": "paragraph",
+            "text": [expected_test_button],
         })
         self.assertEqual(
             test_blocks[1],
@@ -312,6 +315,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         )
         self.assertEqual(test_blocks[3]["type"], "divider")
         self.assertEqual(test_blocks[4]["type"], "expandable_blockquote")
+        self.assertFalse(any(block.get("type") == "buttons" for block in test_blocks[:2]))
 
         production_blocks = main._rich_notification_blocks(
             title="🆕 New Files",
@@ -319,10 +323,13 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             new_names=["new.json"],
             ai_text="Explains the new resource.",
         )
-        self.assertEqual(production_blocks[0]["buttons"][0], {
-            "text": "Production Server",
-            "style": "primary",
-            "disabled": {},
+        self.assertEqual(production_blocks[0]["text"][0], {
+            "type": "button",
+            "button": {
+                "text": "Production Server",
+                "style": "primary",
+                "disabled": {},
+            },
         })
         self.assertEqual(
             production_blocks[1]["text"],
@@ -332,6 +339,20 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             production_blocks[2],
             {"type": "footer", "text": "New: 1 file"},
         )
+        self.assertFalse(any(block.get("type") == "buttons" for block in production_blocks[:2]))
+
+    def test_inline_rich_text_button_is_counted_in_message_character_limit(self):
+        blocks = [
+            main._rich_paragraph([{
+                "type": "button",
+                "button": {
+                    "text": "Test Server",
+                    "style": "success",
+                    "disabled": {},
+                },
+            }]),
+        ]
+        self.assertEqual(main._rich_message_metrics(blocks), (11, 1))
 
     def test_ai_summary_prompt_is_detailed_without_expanding_free_tier_budget(self):
         self.assertIn("human-readable technical change summary", main.AI_SUMMARY_PROMPT)
