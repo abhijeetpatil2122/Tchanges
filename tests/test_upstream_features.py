@@ -282,6 +282,68 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertIn("changed-a.json", str(updated_blocks))
         self.assertNotIn("new-a.json", str(updated_blocks))
 
+    def test_server_badge_heading_and_file_count_footer(self):
+        test_blocks = main._rich_notification_blocks(
+            title="🔄 Updated Files",
+            environment="test",
+            updated_names=["one.json", "two.json"],
+            ai_text="Explains both changes.",
+        )
+        self.assertEqual(test_blocks[0], {
+            "type": "buttons",
+            "buttons": [{
+                "text": "Test Server",
+                "style": "success",
+                "disabled": {},
+            }],
+            "align": "center",
+        })
+        self.assertEqual(
+            test_blocks[1],
+            {
+                "type": "heading",
+                "text": "🔄 Updated Files — Test Server",
+                "size": 1,
+            },
+        )
+        self.assertEqual(
+            test_blocks[2],
+            {"type": "footer", "text": "Updated: 2 files"},
+        )
+        self.assertEqual(test_blocks[3]["type"], "divider")
+        self.assertEqual(test_blocks[4]["type"], "expandable_blockquote")
+
+        production_blocks = main._rich_notification_blocks(
+            title="🆕 New Files",
+            environment="production",
+            new_names=["new.json"],
+            ai_text="Explains the new resource.",
+        )
+        self.assertEqual(production_blocks[0]["buttons"][0], {
+            "text": "Production Server",
+            "style": "primary",
+            "disabled": {},
+        })
+        self.assertEqual(
+            production_blocks[1]["text"],
+            "🆕 New Files — Production Server",
+        )
+        self.assertEqual(
+            production_blocks[2],
+            {"type": "footer", "text": "New: 1 file"},
+        )
+
+    def test_ai_summary_prompt_is_detailed_without_expanding_free_tier_budget(self):
+        self.assertIn("human-readable technical change summary", main.AI_SUMMARY_PROMPT)
+        self.assertIn("Do not force a fixed bullet count", main.AI_SUMMARY_PROMPT)
+        self.assertIn("before/after behaviour", main.AI_SUMMARY_PROMPT)
+        self.assertNotIn("Usually use 1–4 bullets", main.AI_SUMMARY_PROMPT)
+
+        generation_config = main.CONFIG["ai_summary"]
+        self.assertEqual(generation_config["max_diff_chars"], 60000)
+        self.assertEqual(generation_config["max_raw_diff_chars"], 2000000)
+        self.assertEqual(generation_config["max_compressed_chars"], 90000)
+
     def test_ai_rich_text_supports_clean_semantic_emphasis(self):
         parsed = main._rich_markup(
             "<b>Behaviour change</b> with <i>context</i>, "
