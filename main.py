@@ -7,7 +7,8 @@ Downloads resources, commits changes, and pushes them to GitHub.
 import asyncio
 import ast
 import difflib
-import difflib
+from html import escape as html_escape
+from html.parser import HTMLParser
 import hashlib
 import json
 import logging
@@ -2226,52 +2227,152 @@ def _escape_html(text: str) -> str:
     return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
+class _RichInlineParser(HTMLParser):
+    """Parse Telegram-supported inline Rich HTML into native RichText objects."""
+
+    _STYLE_TYPES = {
+        "b": "bold", "strong": "bold",
+        "i": "italic", "em": "italic",
+        "u": "underline", "ins": "underline",
+        "s": "strikethrough", "strike": "strikethrough", "del": "strikethrough",
+        "code": "code", "mark": "marked", "tg-spoiler": "spoiler",
+        "sub": "subscript", "sup": "superscript",
+    }
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = []
+        self.stack = []
+
+    def _target(self):
+        return self.stack[-1]["children"] if self.stack else self.root
+
+    def handle_data(self, data):
+        if data:
+            self._target().append(data)
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "span" and attributes.get("class") == "tg-spoiler":
+            tag = "tg-spoiler"
+        frame = {"tag": tag, "attrs": attributes, "children": []}
+        if tag in self._STYLE_TYPES or tag in {"a", "tg-reference", "tg-time", "tg-emoji", "tg-math"}:
+            self.stack.append(frame)
+
+    def handle_startendtag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "a" and attributes.get("name"):
+            self._target().append({"type": "anchor", "name": attributes["name"]})
+
+    def handle_endtag(self, tag):
+        if tag == "span":
+            tag = "tg-spoiler"
+        for index in range(len(self.stack) - 1, -1, -1):
+            if self.stack[index]["tag"] == tag:
+                frame = self.stack[index]
+                del self.stack[index:]
+                self._target().append(self._render(frame))
+                return
+
+    @staticmethod
+    def _plain_text(value):
+        if isinstance(value, str):
+            return value
+        if isinstance(value, list):
+            return "".join(_RichInlineParser._plain_text(item) for item in value)
+        if isinstance(value, dict):
+            return _RichInlineParser._plain_text(value.get("text", ""))
+        return ""
+
+    def _render(self, frame):
+        tag, attrs, children = frame["tag"], frame["attrs"], frame["children"]
+        if tag in self._STYLE_TYPES:
+            return {"type": self._STYLE_TYPES[tag], "text": children[0] if len(children) == 1 else children}
+        if tag == "a" and attrs.get("name"):
+            return {"type": "anchor", "name": attrs["name"]}
+        if tag == "a":
+            href = (attrs.get("href") or "").strip()
+            if href.startswith("#") and len(href) > 1:
+                return {"type": "anchor_link", "text": children, "anchor_name": href[1:]}
+            scheme = urlparse(href).scheme.lower()
+            if scheme in {"https", "http", "mailto", "tel"}:
+                return {"type": "url", "text": children, "url": href}
+            return children
+        if tag == "tg-reference":
+            name = (attrs.get("name") or "").strip()
+            return {"type": "reference", "text": children, "name": name} if name else children
+        if tag == "tg-time":
+            try:
+                unix_time = int(attrs.get("unix", ""))
+            except (TypeError, ValueError):
+                return children
+            fmt = attrs.get("format", "")
+            if not re.fullmatch(r"w?[dD]?[tT]?", fmt):
+                return children
+            return {"type": "date_time", "text": children, "unix_time": unix_time, "date_time_format": fmt}
+        if tag == "tg-emoji":
+            emoji_id = (attrs.get("emoji-id") or "").strip()
+            alternative = self._plain_text(children).strip()
+            if emoji_id and alternative:
+                return {"type": "custom_emoji", "custom_emoji_id": emoji_id, "alternative_text": alternative}
+            return children
+        if tag == "tg-math":
+            expression = self._plain_text(children).strip()
+            return {"type": "mathematical_expression", "expression": expression} if expression else children
+        return children
+
+
 def _rich_markup(text: str):
-    """Convert supported inline HTML-like tags and Markdown markers into RichText entities."""
+    """Convert supported Rich HTML/Markdown inline syntax into Telegram RichText."""
     text = str(text or "")
-    pattern = re.compile(
-        r"(?:<b>([^<\n]+)</b>|<strong>([^<\n]+)</strong>|"
-        r"<i>([^<\n]+)</i>|<em>([^<\n]+)</em>|<u>([^<\n]+)</u>|"
-        r"<s>([^<\n]+)</s>|<strike>([^<\n]+)</strike>|<del>([^<\n]+)</del>|"
-        r"<code>([^<\n]+)</code>|<mark>([^<\n]+)</mark>|"
-        r"<tg-spoiler>([^<\n]+)</tg-spoiler>|<sub>([^<\n]+)</sub>|"
-        r"<sup>([^<\n]+)</sup>|"
-        r"\*\*([^*\n]+)\*\*|`([^`\n]+)`|\*([^*\n]+)\*)"
-    )
-    parts = []
-    pos = 0
-    for match in pattern.finditer(text):
-        if match.start() > pos:
-            parts.append(text[pos:match.start()])
-        groups = match.groups()
-        if groups[0] is not None or groups[1] is not None:
-            parts.append({"type": "bold", "text": next(g for g in groups[:2] if g is not None)})
-        elif groups[2] is not None or groups[3] is not None:
-            parts.append({"type": "italic", "text": next(g for g in groups[2:4] if g is not None)})
-        elif groups[4] is not None:
-            parts.append({"type": "underline", "text": groups[4]})
-        elif groups[5] is not None or groups[6] is not None or groups[7] is not None:
-            parts.append({"type": "strikethrough", "text": next(g for g in groups[5:8] if g is not None)})
-        elif groups[8] is not None:
-            parts.append({"type": "code", "text": groups[8]})
-        elif groups[9] is not None:
-            parts.append({"type": "marked", "text": groups[9]})
-        elif groups[10] is not None:
-            parts.append({"type": "spoiler", "text": groups[10]})
-        elif groups[11] is not None:
-            parts.append({"type": "subscript", "text": groups[11]})
-        elif groups[12] is not None:
-            parts.append({"type": "superscript", "text": groups[12]})
-        elif groups[13] is not None:
-            parts.append({"type": "bold", "text": groups[13]})
-        elif groups[14] is not None:
-            parts.append({"type": "code", "text": groups[14]})
-        else:
-            parts.append({"type": "italic", "text": groups[15]})
-        pos = match.end()
-    if pos < len(text):
-        parts.append(text[pos:])
-    return parts[0] if len(parts) == 1 else parts
+    code_spans = []
+
+    def protect_code(match):
+        code_spans.append(match.group(1))
+        return f"__RICH_CODE_{len(code_spans) - 1}__"
+
+    text = re.sub(r"\x60([^\x60\n]+)\x60", protect_code, text)
+    text = re.sub(r"\[([^\]\n]+)\]\((https?://[^)\s]+|mailto:[^)\s]+|tel:[^)\s]+)\)", lambda m: f'<a href="{html_escape(m.group(2), quote=True)}">{m.group(1)}</a>', text)
+    text = re.sub(r"\*\*([^*\n]+)\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"__([^_\n]+)__", r"<b>\1</b>", text)
+    text = re.sub(r"~~([^~\n]+)~~", r"<s>\1</s>", text)
+    text = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", text)
+    text = re.sub(r"\|\|([^|\n]+)\|\|", r"<tg-spoiler>\1</tg-spoiler>", text)
+    text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<i>\1</i>", text)
+    text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"<i>\1</i>", text)
+
+    for index, code in enumerate(code_spans):
+        text = text.replace(f"__RICH_CODE_{index}__", f"<code>{html_escape(code)}</code>")
+
+    parser = _RichInlineParser()
+    try:
+        parser.feed(text)
+        parser.close()
+    except Exception:
+        return text
+    while parser.stack:
+        frame = parser.stack.pop()
+        parser._target().append(parser._render(frame))
+    result = parser.root
+    return result[0] if len(result) == 1 else result
+
+def _clean_ai_summary_point(item: Any) -> str:
+    """Remove accidental nested list serialization and list markers from one point."""
+    value = str(item or "").strip()
+    for _ in range(3):
+        if len(value) < 2 or value[0] not in "[(" or value[-1] not in ")]":
+            break
+        try:
+            nested = ast.literal_eval(value)
+        except (ValueError, SyntaxError, TypeError):
+            break
+        if isinstance(nested, (list, tuple)) and len(nested) == 1 and isinstance(nested[0], str):
+            value = nested[0].strip()
+            continue
+        break
+    return re.sub(r"^(?:[-•*]\s*|\d+[.)]\s*)", "", value).strip()
+
+
 def _rich_paragraph(text) -> dict:
     return {"type": "paragraph", "text": text}
 
@@ -2334,6 +2435,8 @@ def _rich_text_character_count(value) -> int:
         return sum(_rich_text_character_count(item) for item in value)
     if isinstance(value, dict):
         count = _rich_text_character_count(value.get("text", ""))
+        count += _rich_text_character_count(value.get("alternative_text", ""))
+        count += _rich_text_character_count(value.get("expression", ""))
         # RichTextButton wraps its RichMessageButton in the "button" field.
         # Count the visible label nested inside that object as well.
         if "button" in value:
@@ -2462,11 +2565,9 @@ def _rich_notification_blocks(
         ai_items = []
         if ai_text:
             for line in str(ai_text).splitlines():
-                line = line.strip()
-                if not line:
-                    continue
-                line = re.sub(r"^[-•*]\s*", "", line)
-                ai_items.append(line)
+                line = _clean_ai_summary_point(line)
+                if line:
+                    ai_items.append(line)
         if not ai_items:
             ai_items = ["AI summary unavailable for this run because the Gemini service did not return a usable response."]
         # Render AI points as a native ordered Rich Message list. Each item
@@ -2619,12 +2720,14 @@ Write like a knowledgeable engineer explaining a release to another person: clea
 - Use <b> for a short lead-in phrase or the single most important fact in a point, not for whole sentences.
 - Use <i> sparingly for brief context or a qualification.
 - Use <code> only for exact identifiers readers may need to recognize or copy, such as method/function names, config keys, or short flags. Do not code-format ordinary technical words, generic concepts, full sentences, or long file paths.
-- Use <mark> sparingly for one especially important value or status when it genuinely deserves attention.
-- Use <s> only when clearly describing something removed or deprecated.
+- Use <mark> consistently for the exact new or changed value when a diff clearly shows a before/after value; highlight only that value, not the whole sentence or filename. Never invent a changed value.
+- Use <s> for an old value only when explicitly comparing a replacement, or when clearly describing something removed or deprecated.
 - Avoid decorative formatting, excessive emphasis, repeated emoji, and formatting every technical noun.
-- Do not nest formatting tags. Keep each tag paired and confined to a short phrase.
-- Supported tags: <b>, <strong>, <i>, <em>, <u>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, and <sup>.
-- Do not use Markdown syntax.
+- Prefer short, readable formatting spans. Nested formatting is supported, but avoid deep or decorative nesting.
+- Supported tags: <b>, <strong>, <i>, <em>, <u>, <ins>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, <sup>, safe <a href> links, named <a name> anchors, <tg-reference>, <tg-time>, <tg-emoji>, and <tg-math>.
+- Do not generate <tg-button> elements or callback actions. Do not invent custom emoji IDs, user IDs, timestamps, URLs, or reference targets; only use them when explicitly present in the supplied diff/context.
+- Rich Markdown inline forms are also accepted: **bold**, __bold__, *italic*, _italic_, ~~strikethrough~~, ==marked==, ||spoiler||, `inline code`, and [links](https://...).
+- Prefer the documented HTML tags for formatting. Rich Markdown inline syntax is also allowed when it makes the summary clearer; never mix conflicting delimiters or leave markup unclosed.
 
 OUTPUT FORMAT
 Return JSON in exactly this shape:
@@ -3146,10 +3249,13 @@ def _compress_diff_for_ai(diff: str) -> str:
     return out
 
 def _parse_ai_summary_points(raw: str) -> List[str]:
-    """Parse provider summaries returned as JSON objects/arrays or Python lists."""
+    """Parse provider summaries and normalize each bullet before Rich Message rendering."""
     value = str(raw or "").strip().lstrip("\ufeff")
-    fenced = re.search(r"```(?:json|python)?\s*(.*?)\s*```", value,
-                       flags=re.IGNORECASE | re.DOTALL)
+    fenced = re.search(
+        r"\x60{3}(?:json|python)?\s*(.*?)\s*\x60{3}",
+        value,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
     candidates = [fenced.group(1).strip()] if fenced else []
     candidates.append(value)
 
@@ -3167,15 +3273,14 @@ def _parse_ai_summary_points(raw: str) -> List[str]:
             )
             if isinstance(items, list):
                 cleaned = [
-                    (item.strip() if isinstance(item, str) else str(item).strip())
+                    _clean_ai_summary_point(item)
                     for item in items
+                    if isinstance(item, (str, int, float))
                 ]
                 cleaned = [item for item in cleaned if item]
                 if cleaned:
                     return cleaned
 
-    # Recover occasional malformed JSON objects where a provider omitted
-    # quotes around one bullet, while preserving commas inside that sentence.
     match = re.search(
         r'"?bullets"?\s*:\s*\[(.*?)\]\s*\}?',
         value, flags=re.IGNORECASE | re.DOTALL,
@@ -3192,28 +3297,48 @@ def _parse_ai_summary_points(raw: str) -> List[str]:
             except (ValueError, json.JSONDecodeError):
                 first, end = None, 0
             if isinstance(first, str):
-                recovered.append(first.strip())
+                recovered.append(_clean_ai_summary_point(first))
                 remainder = segment[end:].lstrip(" ,")
                 if remainder:
-                    recovered.append(remainder.strip().strip('"').strip())
+                    recovered.append(_clean_ai_summary_point(remainder.strip().strip('"')))
             else:
-                recovered.append(segment.strip().strip('"').strip())
+                recovered.append(_clean_ai_summary_point(segment.strip().strip('"')))
         recovered = [item for item in recovered if item]
         if recovered:
             return recovered
 
-    # Fallback for plain-text model responses; discard serialization wrappers.
     points = []
     for line in value.splitlines():
         line = line.strip()
-        if not line or line.startswith("```"):
+        if not line or line.startswith("\x60\x60\x60"):
             continue
         if line in {"{", "}", "[", "]"} or re.match(r'^"?bullets"?\s*:', line):
             continue
-        line = re.sub(r"^[-•*]\s*", "", line).strip().strip(",")
-        if line:
-            points.append(line)
+        point = _clean_ai_summary_point(line.strip(","))
+        if point:
+            points.append(point)
     return points
+
+
+def _ai_summary_generation_config(model: str) -> dict:
+    """Return compact Gemini settings with a schema-constrained bullet response."""
+    level = "minimal" if "flash-lite" in model else "low"
+    return {
+        "maxOutputTokens": 1024,
+        "thinkingConfig": {"thinkingLevel": level},
+        "responseMimeType": "application/json",
+        "responseSchema": {
+            "type": "OBJECT",
+            "properties": {
+                "bullets": {
+                    "type": "ARRAY",
+                    "items": {"type": "STRING"},
+                    "maxItems": 30,
+                }
+            },
+            "required": ["bullets"],
+        },
+    }
 
 
 async def ai_commit_summary(
@@ -3261,16 +3386,7 @@ async def ai_commit_summary(
         )
     user_text += f"<current_diff>\n{diff}\n</current_diff>"
 
-    # Gemini 3.x no longer recommends the legacy numeric thinking_budget
-    # or sampling parameters. Use thinking_level with a model-appropriate
-    # low/minimal setting to keep this short summary fast and reduce timeouts.
-    def _generation_config(model: str) -> dict:
-        level = "minimal" if "flash-lite" in model else "low"
-        return {
-            "maxOutputTokens": 1024,
-            "thinkingConfig": {"thinkingLevel": level},
-        }
-
+    # Keep the existing low token budget while enforcing the bullet JSON schema.
     headers = {
         "Content-Type": "application/json",
         "X-goog-api-key": conf["api_key"],
@@ -3295,7 +3411,7 @@ async def ai_commit_summary(
             )
             model_payload = {
                 "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-                "generationConfig": _generation_config(model),
+                "generationConfig": _ai_summary_generation_config(model),
             }
 
             try:

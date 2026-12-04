@@ -737,6 +737,152 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertIn("variant-b", compact)
 
 
+
+    def test_nested_python_list_inside_json_bullets_is_unwrapped(self):
+        raw = {
+            "bullets": [
+                "First change.",
+                "['WebGL shader compilation refactoring: removed parallel compilation checks.']",
+                "['Touch action changed from none to pan-y.']",
+                "['Resource version changed from 502 to 495.']",
+            ]
+        }
+        self.assertEqual(
+            main._parse_ai_summary_points(__import__("json").dumps(raw)),
+            [
+                "First change.",
+                "WebGL shader compilation refactoring: removed parallel compilation checks.",
+                "Touch action changed from none to pan-y.",
+                "Resource version changed from 502 to 495.",
+            ],
+        )
+
+    def test_summary_point_cleanup_preserves_legitimate_bracketed_text(self):
+        self.assertEqual(main._clean_ai_summary_point("['Only one serialized point.']"), "Only one serialized point.")
+        self.assertEqual(main._clean_ai_summary_point("Updated the [legacy] option list."), "Updated the [legacy] option list.")
+        self.assertEqual(main._clean_ai_summary_point("2. Updated <code>createIcon()</code>."), "Updated <code>createIcon()</code>.")
+
+    def test_rich_markup_supports_markdown_highlight_and_underline_alias(self):
+        self.assertEqual(
+            main._rich_markup("Value changed to ==pan-y== and <ins>underlined</ins>."),
+            [
+                "Value changed to ",
+                {"type": "marked", "text": "pan-y"},
+                " and ",
+                {"type": "underline", "text": "underlined"},
+                ".",
+            ],
+        )
+
+    def test_gemini_generation_uses_schema_constrained_json(self):
+        config = main._ai_summary_generation_config("gemini-3.8-flash")
+        self.assertEqual(config["responseMimeType"], "application/json")
+        self.assertEqual(
+            config["responseSchema"]["properties"]["bullets"]["items"]["type"],
+            "STRING",
+        )
+        self.assertEqual(config["maxOutputTokens"], 1024)
+        self.assertEqual(config["thinkingConfig"]["thinkingLevel"], "low")
+        self.assertEqual(
+            main._ai_summary_generation_config("gemini-3.5-flash-lite")["thinkingConfig"]["thinkingLevel"],
+            "minimal",
+        )
+
+
+
+    def test_rich_markup_supports_nested_inline_styles(self):
+        self.assertEqual(
+            main._rich_markup("<b>Nested <i>bold italic</i> text</b>"),
+            {
+                "type": "bold",
+                "text": [
+                    "Nested ",
+                    {"type": "italic", "text": "bold italic"},
+                    " text",
+                ],
+            },
+        )
+
+    def test_rich_markup_supports_links_and_rejects_unsafe_schemes(self):
+        self.assertEqual(
+            main._rich_markup('<a href="https://example.com/path">docs</a>'),
+            {"type": "url", "text": ["docs"], "url": "https://example.com/path"},
+        )
+        self.assertEqual(
+            main._rich_markup('<a href="javascript:alert(1)">unsafe</a>'),
+            ["unsafe"],
+        )
+        self.assertEqual(
+            main._rich_markup("[docs](https://example.com/docs)"),
+            {"type": "url", "text": ["docs"], "url": "https://example.com/docs"},
+        )
+
+    def test_rich_markup_supports_anchors_references_datetime_emoji_and_math(self):
+        self.assertEqual(
+            main._rich_markup('<a name="section-1"></a>'),
+            {"type": "anchor", "name": "section-1"},
+        )
+        self.assertEqual(
+            main._rich_markup('<a href="#section-1">jump</a>'),
+            {"type": "anchor_link", "text": ["jump"], "anchor_name": "section-1"},
+        )
+        self.assertEqual(
+            main._rich_markup('<tg-reference name="ref-1">source</tg-reference>'),
+            {"type": "reference", "text": ["source"], "name": "ref-1"},
+        )
+        self.assertEqual(
+            main._rich_markup('<tg-time unix="1760000000" format="wDT">date</tg-time>'),
+            {
+                "type": "date_time",
+                "text": ["date"],
+                "unix_time": 1760000000,
+                "date_time_format": "wDT",
+            },
+        )
+        self.assertEqual(
+            main._rich_markup('<tg-emoji emoji-id="123456">👍</tg-emoji>'),
+            {
+                "type": "custom_emoji",
+                "custom_emoji_id": "123456",
+                "alternative_text": "👍",
+            },
+        )
+        self.assertEqual(
+            main._rich_markup("<tg-math>x^2 + y^2</tg-math>"),
+            {"type": "mathematical_expression", "expression": "x^2 + y^2"},
+        )
+
+    def test_rich_markup_supports_rich_markdown_inline_aliases(self):
+        code = chr(96) + "code" + chr(96)
+        self.assertEqual(
+            main._rich_markup("**bold** __strong__ _italic_ ~~old~~ ||hidden|| " + code),
+            [
+                {"type": "bold", "text": "bold"},
+                " ",
+                {"type": "bold", "text": "strong"},
+                " ",
+                {"type": "italic", "text": "italic"},
+                " ",
+                {"type": "strikethrough", "text": "old"},
+                " ",
+                {"type": "spoiler", "text": "hidden"},
+                " ",
+                {"type": "code", "text": "code"},
+            ],
+        )
+
+    def test_rich_text_character_count_includes_custom_emoji_and_math_source(self):
+        self.assertEqual(
+            main._rich_text_character_count(
+                [
+                    {"type": "custom_emoji", "custom_emoji_id": "1", "alternative_text": "👍"},
+                    {"type": "mathematical_expression", "expression": "x^2"},
+                ]
+            ),
+            4,
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
 
