@@ -84,10 +84,10 @@
     "last_check": "2026-10-28 19:31:28"
   },
   "https://webappcontent.telegram.org/js/botfather.js": {
-    "hash": "d6d7e3b4162b7dc888c24d563213b77c87b934b45894c189310049c16af6cbf5",
-    "size": 100033,
+    "hash": "6277d160530a41572da196791bca0bdce32639032a04babf7cff436dbfb8c025",
+    "size": 110221,
     "filename": "data-repository/production/js/botfather.js",
-    "last_check": "2026-11-14 23:15:49"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/guardtest": {
     "hash": "4f2357c558d0ee7893b2441a754a0d0938283e5245691f93cc5330ec7babf53d",
@@ -222,10 +222,10 @@
     "last_check": "2026-11-16 13:21:32"
   },
   "https://webappinternal.telegram.org/css/premiumbot.css": {
-    "hash": "89b3ab5bfc96d00c2ac70dcb3c945db4d0ae67e431b3058a356d115deb62f43b",
-    "size": 26967,
+    "hash": "7dd199abaec8740e128c3ebb8ff565c7a17c1bc3a891f83500eae88f9cf956d3",
+    "size": 26966,
     "filename": "data-repository/production/css/premiumbot.css",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/premiumbot": {
     "hash": "500161c0fa6e5367a551842d8640bb8078ab9a97570a441cd8d5b252d02c280b",
@@ -240,10 +240,10 @@
     "last_check": "2026-12-03 19:21:16"
   },
   "https://webappinternal.telegram.org/js/premiumbot.js": {
-    "hash": "885aad7035a7b3da78bf658576fbc4b72be031372585f818163b20ccbda0abee",
-    "size": 89565,
+    "hash": "f317af7ff8763053acfcc21f2c2dbffb051e155409b024cb1924e4b80076f40a",
+    "size": 89586,
     "filename": "data-repository/production/js/premiumbot.js",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://fragment.com/js/tonconnect-ui.min.js.map": {
     "hash": "eb7108ad552c6c5e79c67fe34031f7cdb21547640f383ee89e00d339d559aba2",
@@ -288,22 +288,22 @@
     "last_check": "2026-12-03 19:21:16"
   },
   "https://webappinternal.telegram.org/css/premiumbot-components.css": {
-    "hash": "373942ae173de89cf6a3b188d9a20137134ad049a1c9705a72f93d5ae49f1802",
-    "size": 27435,
+    "hash": "11a5155863204a0bc9d761c20a12ed63e51920c342af50aa8bab042a264e4a9c",
+    "size": 28055,
     "filename": "data-repository/production/css/premiumbot-components.css",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/css/premiumbot-fx.css": {
-    "hash": "5d822160e62bda43c9414be86d778aea9a826c175c0783bb43248ff178b26df2",
-    "size": 41368,
+    "hash": "7cf4c2aee933345e11de57a60615143215d5eec59e5b9c8bc7b4c3166d546e02",
+    "size": 42151,
     "filename": "data-repository/production/css/premiumbot-fx.css",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/css/premiumbot-screens-subscription.css": {
-    "hash": "0be293cb25c323736f7519f6d50718bc1efcf9b93fa3ce0119194a84e4fdb0d3",
-    "size": 6865,
+    "hash": "77ced48d928fd189048e06a9f7208a4e8f8691c357215006278ae13879327d5b",
+    "size": 7074,
     "filename": "data-repository/production/css/premiumbot-screens-subscription.css",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/css/premiumbot-screens-commerce.css": {
     "hash": "7d46cc1d70c19813a712b2122a4ae562d338547a4e4b27574997853f1d8da658",
@@ -312,16 +312,16 @@
     "last_check": "2026-12-03 19:21:16"
   },
   "https://webappinternal.telegram.org/js/premiumbot-3d.js": {
-    "hash": "df18c2526f79980cd901c92beda82a6b1ba3296704cebb09851f6ba9a9d20b28",
-    "size": 49261,
+    "hash": "4d241ff058bf26df46487f538054a1e8fed8d24be58b82dda4150f278b24423f",
+    "size": 50049,
     "filename": "data-repository/production/js/premiumbot-3d.js",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/js/premiumbot-fx.js": {
-    "hash": "a474f43437adfa8e3601d4a43d484849b6aa44c1f232ea168714899bca9b18b2",
-    "size": 108489,
+    "hash": "464850ead0749e5294f3552453129135da2128b5b49546921eb735fb8eaf65fc",
+    "size": 110424,
     "filename": "data-repository/production/js/premiumbot-fx.js",
-    "last_check": "2026-12-03 19:21:16"
+    "last_check": "2026-12-04 19:04:42"
   },
   "https://t.me/js/giftstudio.js": {
     "hash": "55d8828e93b0c2fdb607d607ee79a7a9e7ed65cb50ee14778f49274733484f99",
@@ -694,5 +694,17 @@
     "size": 39840,
     "filename": "data-repository/production/json/cloud-capabilities.json",
     "last_check": "2026-12-04 16:43:05"
+  },
+  "https://webappcontent.telegram.org/js/health.js": {
+    "hash": "834b34802a211a7443b57bee0f395d33755a9e7be653c03b57481997537f4700",
+    "size": 34092,
+    "filename": "data-repository/production/js/health.js",
+    "last_check": "2026-12-04 19:04:42"
+  },
+  "https://webappcontent.telegram.org/css/botfather.css": {
+    "hash": "1f8ad3b8ad0a4db493544f12d3c7b03e0cd9277a8bcb4a9850682be6c71893ab",
+    "size": 158091,
+    "filename": "data-repository/production/css/botfather.css",
+    "last_check": "2026-12-04 19:04:42"
   }
 }
