@@ -7,6 +7,8 @@ Downloads resources, commits changes, and pushes them to GitHub.
 import asyncio
 import ast
 import difflib
+from html import escape as html_escape
+from html.parser import HTMLParser
 import hashlib
 import json
 import logging
@@ -2225,56 +2227,130 @@ def _escape_html(text: str) -> str:
     return text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 
-def _rich_markup(text: str):
-    """Convert supported inline markup into Telegram RichText entities."""
-    text = str(text or "")
-    text = re.sub(r"<ins>(.*?)</ins>", r"<u>\1</u>", text, flags=re.IGNORECASE | re.DOTALL)
-    text = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", text)
-    pattern = re.compile(
-        r"(?:<b>([^<\n]+)</b>|<strong>([^<\n]+)</strong>|"
-        r"<i>([^<\n]+)</i>|<em>([^<\n]+)</em>|<u>([^<\n]+)</u>|"
-        r"<s>([^<\n]+)</s>|<strike>([^<\n]+)</strike>|<del>([^<\n]+)</del>|"
-        r"<code>([^<\n]+)</code>|<mark>([^<\n]+)</mark>|"
-        r"<tg-spoiler>([^<\n]+)</tg-spoiler>|<sub>([^<\n]+)</sub>|"
-        r"<sup>([^<\n]+)</sup>|"
-        r"\*\*([^*\n]+)\*\*|\x60([^\x60\n]+)\x60|\*([^*\n]+)\*)",
-        flags=re.IGNORECASE,
-    )
-    parts = []
-    pos = 0
-    for match in pattern.finditer(text):
-        if match.start() > pos:
-            parts.append(text[pos:match.start()])
-        groups = match.groups()
-        if groups[0] is not None or groups[1] is not None:
-            parts.append({"type": "bold", "text": next(g for g in groups[:2] if g is not None)})
-        elif groups[2] is not None or groups[3] is not None:
-            parts.append({"type": "italic", "text": next(g for g in groups[2:4] if g is not None)})
-        elif groups[4] is not None:
-            parts.append({"type": "underline", "text": groups[4]})
-        elif groups[5] is not None or groups[6] is not None or groups[7] is not None:
-            parts.append({"type": "strikethrough", "text": next(g for g in groups[5:8] if g is not None)})
-        elif groups[8] is not None:
-            parts.append({"type": "code", "text": groups[8]})
-        elif groups[9] is not None:
-            parts.append({"type": "marked", "text": groups[9]})
-        elif groups[10] is not None:
-            parts.append({"type": "spoiler", "text": groups[10]})
-        elif groups[11] is not None:
-            parts.append({"type": "subscript", "text": groups[11]})
-        elif groups[12] is not None:
-            parts.append({"type": "superscript", "text": groups[12]})
-        elif groups[13] is not None:
-            parts.append({"type": "bold", "text": groups[13]})
-        elif groups[14] is not None:
-            parts.append({"type": "code", "text": groups[14]})
-        else:
-            parts.append({"type": "italic", "text": groups[15]})
-        pos = match.end()
-    if pos < len(text):
-        parts.append(text[pos:])
-    return parts[0] if len(parts) == 1 else parts
+class _RichInlineParser(HTMLParser):
+    """Parse Telegram-supported inline Rich HTML into native RichText objects."""
 
+    _STYLE_TYPES = {
+        "b": "bold", "strong": "bold",
+        "i": "italic", "em": "italic",
+        "u": "underline", "ins": "underline",
+        "s": "strikethrough", "strike": "strikethrough", "del": "strikethrough",
+        "code": "code", "mark": "marked", "tg-spoiler": "spoiler",
+        "sub": "subscript", "sup": "superscript",
+    }
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.root = []
+        self.stack = []
+
+    def _target(self):
+        return self.stack[-1]["children"] if self.stack else self.root
+
+    def handle_data(self, data):
+        if data:
+            self._target().append(data)
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "span" and attributes.get("class") == "tg-spoiler":
+            tag = "tg-spoiler"
+        frame = {"tag": tag, "attrs": attributes, "children": []}
+        if tag in self._STYLE_TYPES or tag in {"a", "tg-reference", "tg-time", "tg-emoji", "tg-math"}:
+            self.stack.append(frame)
+
+    def handle_startendtag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == "a" and attributes.get("name"):
+            self._target().append({"type": "anchor", "name": attributes["name"]})
+
+    def handle_endtag(self, tag):
+        if tag == "span":
+            tag = "tg-spoiler"
+        for index in range(len(self.stack) - 1, -1, -1):
+            if self.stack[index]["tag"] == tag:
+                frame = self.stack[index]
+                del self.stack[index:]
+                self._target().append(self._render(frame))
+                return
+
+    @staticmethod
+    def _plain_text(value):
+        if isinstance(value, str):
+            return value
+        if isinstance(value, list):
+            return "".join(_RichInlineParser._plain_text(item) for item in value)
+        if isinstance(value, dict):
+            return _RichInlineParser._plain_text(value.get("text", ""))
+        return ""
+
+    def _render(self, frame):
+        tag, attrs, children = frame["tag"], frame["attrs"], frame["children"]
+        if tag in self._STYLE_TYPES:
+            return {"type": self._STYLE_TYPES[tag], "text": children[0] if len(children) == 1 else children}
+        if tag == "a":
+            href = (attrs.get("href") or "").strip()
+            if href.startswith("#") and len(href) > 1:
+                return {"type": "anchor_link", "text": children, "anchor_name": href[1:]}
+            scheme = urlparse(href).scheme.lower()
+            if scheme in {"https", "http", "mailto", "tel"}:
+                return {"type": "url", "text": children, "url": href}
+            return children
+        if tag == "tg-reference":
+            name = (attrs.get("name") or "").strip()
+            return {"type": "reference", "text": children, "name": name} if name else children
+        if tag == "tg-time":
+            try:
+                unix_time = int(attrs.get("unix", ""))
+            except (TypeError, ValueError):
+                return children
+            fmt = attrs.get("format", "")
+            if not re.fullmatch(r"w?[dD]?[tT]?", fmt):
+                return children
+            return {"type": "date_time", "text": children, "unix_time": unix_time, "date_time_format": fmt}
+        if tag == "tg-emoji":
+            emoji_id = (attrs.get("emoji-id") or "").strip()
+            alternative = self._plain_text(children).strip()
+            if emoji_id and alternative:
+                return {"type": "custom_emoji", "custom_emoji_id": emoji_id, "alternative_text": alternative}
+            return children
+        if tag == "tg-math":
+            expression = self._plain_text(children).strip()
+            return {"type": "mathematical_expression", "expression": expression} if expression else children
+        return children
+
+
+def _rich_markup(text: str):
+    """Convert supported Rich HTML/Markdown inline syntax into Telegram RichText."""
+    text = str(text or "")
+    code_spans = []
+
+    def protect_code(match):
+        code_spans.append(match.group(1))
+        return f"__RICH_CODE_{len(code_spans) - 1}__"
+
+    text = re.sub(r"\x60([^\x60\n]+)\x60", protect_code, text)
+    text = re.sub(r"\[([^\]\n]+)\]\((https?://[^)\s]+|mailto:[^)\s]+|tel:[^)\s]+)\)", lambda m: f'<a href="{html_escape(m.group(2), quote=True)}">{m.group(1)}</a>', text)
+    text = re.sub(r"\*\*([^*\n]+)\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"~~([^~\n]+)~~", r"<s>\1</s>", text)
+    text = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", text)
+    text = re.sub(r"\|\|([^|\n]+)\|\|", r"<tg-spoiler>\1</tg-spoiler>", text)
+    text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<i>\1</i>", text)
+
+    for index, code in enumerate(code_spans):
+        text = text.replace(f"__RICH_CODE_{index}__", f"<code>{html_escape(code)}</code>")
+
+    parser = _RichInlineParser()
+    try:
+        parser.feed(text)
+        parser.close()
+    except Exception:
+        return text
+    while parser.stack:
+        frame = parser.stack.pop()
+        parser._target().append(parser._render(frame))
+    result = parser.root
+    return result[0] if len(result) == 1 else result
 
 def _clean_ai_summary_point(item: Any) -> str:
     """Remove accidental nested list serialization and list markers from one point."""
