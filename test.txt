@@ -197,3 +197,6 @@ https://twebappcontent.stel.com/img/premiumbot/tile-backdrop.png
 https://twebappcontent.stel.com/img/premiumbot/grain.png
 https://twebappcontent.stel.com/js/premiumbot-tlottie.wasm
 https://twebappcontent.stel.com/js/premiumbot-tlottie.nosimd.wasm
+
+# Telegram Cloud capability schema and SDK metadata
+https://cloud.stel.com/capabilities cloud-capabilities.json
