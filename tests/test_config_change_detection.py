@@ -29,6 +29,44 @@ class ConfigChangeDetectionTests(unittest.TestCase):
 
 
 class ResourcePathTests(unittest.TestCase):
+    def test_cloud_capabilities_resource_is_configured_for_prod_and_test(self):
+        production_file = "https://cloud.telegram.org/capabilities cloud-capabilities.json"
+        test_file = "https://cloud.stel.com/capabilities cloud-capabilities.json"
+
+        with tempfile.TemporaryDirectory() as temp_dir:
+            config = dict(main.CONFIG)
+            environments = {
+                name: dict(value)
+                for name, value in main.CONFIG["environments"].items()
+            }
+            environments["prod"]["url_list_file"] = "prod.txt"
+            environments["test"]["url_list_file"] = "test.txt"
+            config["environments"] = environments
+
+            (Path(temp_dir) / "prod.txt").write_text(production_file, encoding="utf-8")
+            (Path(temp_dir) / "test.txt").write_text(test_file, encoding="utf-8")
+
+            with patch.object(main, "CONFIG", config):
+                with patch.object(main, "Path", side_effect=lambda value: Path(temp_dir) / value):
+                    production_resources = main.load_urls("prod")
+                    test_resources = main.load_urls("test")
+
+        self.assertEqual(len(production_resources), 1)
+        self.assertEqual(production_resources[0].url, "https://cloud.telegram.org/capabilities")
+        self.assertEqual(production_resources[0].filename, "cloud-capabilities.json")
+
+        self.assertEqual(len(test_resources), len(main.SUBDOMAINS))
+        self.assertEqual(
+            {resource.url for resource in test_resources},
+            {
+                f"https://{prefix}cloud.stel.com/capabilities"
+                for prefix in main.SUBDOMAINS
+            },
+        )
+        self.assertTrue(
+            all(resource.filename == "cloud-capabilities.json" for resource in test_resources)
+        )
+
     def test_production_telegram_method_uses_canonical_json_path(self):
         watch_dir = Path("/tmp/production")
         path = main.telegram_method_local_path(
