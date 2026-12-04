@@ -108,10 +108,10 @@
     "last_check": "2026-11-11 02:09:02"
   },
   "https://fragment.com/js/tonconnect-ui.min.js": {
-    "hash": "d276fd28973f6fe8129750fcff7379fc48a5d2cb6e047b09438dafc85d4d5261",
-    "size": 608137,
+    "hash": "2059aa930628f95905e73bb737597e7f86541929179eaefd1c61f855a3243f2f",
+    "size": 528708,
     "filename": "data-repository/production/js/tonconnect-ui.min.js",
-    "last_check": "2026-12-04 17:10:13"
+    "last_check": "2026-12-04 17:13:20"
   },
   "method:help.getAppConfig": {
     "hash": "b93c484508119bdfbe2df2b382849ca873622b4cec5dba314378e4439105a58c",
