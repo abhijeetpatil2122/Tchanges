@@ -202,3 +202,6 @@ https://webappinternal.telegram.org/js/premiumbot-tlottie.nosimd.wasm
 https://webappinternal.telegram.org/img/premiumbot/tile-backdrop.png
 https://webappinternal.telegram.org/img/premiumbot/grain.png
 https://bugs.telegram.org/img/log-file.svg
+
+# Telegram Cloud capability schema and SDK metadata
+https://cloud.telegram.org/capabilities cloud-capabilities.json
