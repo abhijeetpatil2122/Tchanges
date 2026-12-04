@@ -209,11 +209,11 @@
     "version": 62600960
   },
   "method:langpack.getLangPack@android/uz": {
-    "hash": "5f42651fd6e31f81c0810be595b94d6c924e4bbe1c9dfd47be74953a43eb01d1",
-    "size": 1779677,
+    "hash": "8b1fa0fd36670c1abb4f2bec1248198204aa83a75334cd41074ffad88e15098e",
+    "size": 1780052,
     "filename": "langpack/android/lang/uz/getLangPack.json",
-    "last_check": "2026-12-03 22:19:38",
-    "version": 62596899
+    "last_check": "2026-12-04 23:15:34",
+    "version": 62624460
   },
   "method:langpack.getLangPack@android/vi": {
     "hash": "f9feb29a0b20998ffc66cc62461e62c5a02afccab6be151f6191ed9e7aad8195",
@@ -1289,10 +1289,10 @@
     "version": 407682
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "3e43b4b09dac73f45b37629acb2e9db8db1bf854d4539ef5f67a0f73985f620a",
+    "hash": "f727b29ad9d3eb1bfecf14811fe07770efb5c3fa366bf727a9ceea3b38cf5b63",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-04 10:02:00"
+    "last_check": "2026-12-04 23:15:34"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "22dbfb09b0153675cd6158abd0ceb1274f0c8badd3deb77f73c948c74f7a3cff",
@@ -1477,11 +1477,11 @@
     "version": 396939
   },
   "method:langpack.getLangPack@webk/uz": {
-    "hash": "c2905aadf8044cd25bf063afc765cbbc0147ab8de538a78b2d9146140acea1f4",
-    "size": 504572,
+    "hash": "506654c331b084efb16311f0c1deb90dd525d9c5b68008cb4298ba3b26c8438e",
+    "size": 504818,
     "filename": "langpack/webk/lang/uz/getLangPack.json",
-    "last_check": "2026-12-01 10:34:58",
-    "version": 396416
+    "last_check": "2026-12-04 23:15:34",
+    "version": 397758
   },
   "method:langpack.getLangPack@webk/zh-hans": {
     "hash": "d32a062fdbd79e70c9584f87572fd096051be5cf8557e65e227ed072bfb264bf",
