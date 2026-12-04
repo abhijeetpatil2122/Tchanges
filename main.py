@@ -2642,7 +2642,7 @@ Write like a knowledgeable engineer explaining a release to another person: clea
 - Use <s> for an old value only when explicitly comparing a replacement, or when clearly describing something removed or deprecated.
 - Avoid decorative formatting, excessive emphasis, repeated emoji, and formatting every technical noun.
 - Do not nest formatting tags. Keep each tag paired and confined to a short phrase.
-- Supported tags: <b>, <strong>, <i>, <em>, <u>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, and <sup>.
+- Supported tags: <b>, <strong>, <i>, <em>, <u>, <ins>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, and <sup>.
 - Do not use Markdown syntax.
 
 OUTPUT FORMAT
