@@ -737,6 +737,44 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertIn("variant-b", compact)
 
 
+
+    def test_nested_python_list_inside_json_bullets_is_unwrapped(self):
+        raw = {
+            "bullets": [
+                "First change.",
+                "['WebGL shader compilation refactoring: removed parallel compilation checks.']",
+                "['Touch action changed from none to pan-y.']",
+                "['Resource version changed from 502 to 495.']",
+            ]
+        }
+        self.assertEqual(
+            main._parse_ai_summary_points(__import__("json").dumps(raw)),
+            [
+                "First change.",
+                "WebGL shader compilation refactoring: removed parallel compilation checks.",
+                "Touch action changed from none to pan-y.",
+                "Resource version changed from 502 to 495.",
+            ],
+        )
+
+    def test_summary_point_cleanup_preserves_legitimate_bracketed_text(self):
+        self.assertEqual(main._clean_ai_summary_point("['Only one serialized point.']"), "Only one serialized point.")
+        self.assertEqual(main._clean_ai_summary_point("Updated the [legacy] option list."), "Updated the [legacy] option list.")
+        self.assertEqual(main._clean_ai_summary_point("2. Updated <code>createIcon()</code>."), "Updated <code>createIcon()</code>.")
+
+    def test_rich_markup_supports_markdown_highlight_and_underline_alias(self):
+        self.assertEqual(
+            main._rich_markup("Value changed to ==pan-y== and <ins>underlined</ins>."),
+            [
+                "Value changed to ",
+                {"type": "marked", "text": "pan-y"},
+                " and ",
+                {"type": "underline", "text": "underlined"},
+                ".",
+            ],
+        )
+
+
 if __name__ == "__main__":
     unittest.main()
 
