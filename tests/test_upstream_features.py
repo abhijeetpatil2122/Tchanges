@@ -774,6 +774,20 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             ],
         )
 
+    def test_gemini_generation_uses_schema_constrained_json(self):
+        config = main._ai_summary_generation_config("gemini-3.8-flash")
+        self.assertEqual(config["responseMimeType"], "application/json")
+        self.assertEqual(
+            config["responseSchema"]["properties"]["bullets"]["items"]["type"],
+            "STRING",
+        )
+        self.assertEqual(config["maxOutputTokens"], 1024)
+        self.assertEqual(config["thinkingConfig"]["thinkingLevel"], "low")
+        self.assertEqual(
+            main._ai_summary_generation_config("gemini-3.5-flash-lite")["thinkingConfig"]["thinkingLevel"],
+            "minimal",
+        )
+
 
 if __name__ == "__main__":
     unittest.main()
