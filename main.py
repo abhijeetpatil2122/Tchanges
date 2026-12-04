@@ -2331,7 +2331,12 @@ def _rich_text_character_count(value) -> int:
     if isinstance(value, list):
         return sum(_rich_text_character_count(item) for item in value)
     if isinstance(value, dict):
-        return _rich_text_character_count(value.get("text", ""))
+        count = _rich_text_character_count(value.get("text", ""))
+        # RichTextButton wraps its RichMessageButton in the "button" field.
+        # Count the visible label nested inside that object as well.
+        if "button" in value:
+            count += _rich_text_character_count(value["button"])
+        return count
     return 0
 
 
@@ -2393,8 +2398,8 @@ def _rich_notification_blocks(
     updated_names = updated_names or []
     new_names = new_names or []
 
-    # RichMessage buttons support native styles and a DisabledButton payload.
-    # These are visual server labels only; they intentionally have no action.
+    # Use RichTextButton (inline rich text), not the separate "buttons"
+    # block. DisabledButton makes this a visual, non-interactive server chip.
     server_label = None
     server_style = None
     if environment:
@@ -2410,10 +2415,13 @@ def _rich_notification_blocks(
 
     blocks: list[dict] = []
     if server_label:
-        blocks.append(_rich_buttons([{
-            "text": server_label,
-            "style": server_style,
-            "disabled": {},
+        blocks.append(_rich_paragraph([{
+            "type": "button",
+            "button": {
+                "text": server_label,
+                "style": server_style,
+                "disabled": {},
+            },
         }]))
     blocks.append(_rich_heading(display_title, 1))
 
