@@ -3235,6 +3235,27 @@ def _parse_ai_summary_points(raw: str) -> List[str]:
     return points
 
 
+def _ai_summary_generation_config(model: str) -> dict:
+    """Return compact Gemini settings with a schema-constrained bullet response."""
+    level = "minimal" if "flash-lite" in model else "low"
+    return {
+        "maxOutputTokens": 1024,
+        "thinkingConfig": {"thinkingLevel": level},
+        "responseMimeType": "application/json",
+        "responseSchema": {
+            "type": "OBJECT",
+            "properties": {
+                "bullets": {
+                    "type": "ARRAY",
+                    "items": {"type": "STRING"},
+                    "maxItems": 30,
+                }
+            },
+            "required": ["bullets"],
+        },
+    }
+
+
 async def ai_commit_summary(
     env: str, commit_hash: str, changed_files: Optional[List[str]] = None
 ) -> Optional[str]:
@@ -3280,16 +3301,7 @@ async def ai_commit_summary(
         )
     user_text += f"<current_diff>\n{diff}\n</current_diff>"
 
-    # Gemini 3.x no longer recommends the legacy numeric thinking_budget
-    # or sampling parameters. Use thinking_level with a model-appropriate
-    # low/minimal setting to keep this short summary fast and reduce timeouts.
-    def _generation_config(model: str) -> dict:
-        level = "minimal" if "flash-lite" in model else "low"
-        return {
-            "maxOutputTokens": 1024,
-            "thinkingConfig": {"thinkingLevel": level},
-        }
-
+    # Keep the existing low token budget while enforcing the bullet JSON schema.
     headers = {
         "Content-Type": "application/json",
         "X-goog-api-key": conf["api_key"],
@@ -3314,21 +3326,7 @@ async def ai_commit_summary(
             )
             model_payload = {
                 "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-                "generationConfig": {
-                    **_generation_config(model),
-                    "responseMimeType": "application/json",
-                    "responseSchema": {
-                        "type": "OBJECT",
-                        "properties": {
-                            "bullets": {
-                                "type": "ARRAY",
-                                "items": {"type": "STRING"},
-                                "maxItems": 30,
-                            }
-                        },
-                        "required": ["bullets"],
-                    },
-                },
+                "generationConfig": _ai_summary_generation_config(model),
             }
 
             try:
