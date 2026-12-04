@@ -2291,6 +2291,8 @@ def _clean_ai_summary_point(item: Any) -> str:
             continue
         break
     return re.sub(r"^(?:[-•*]\s*|\d+[.)]\s*)", "", value).strip()
+
+
 def _rich_paragraph(text) -> dict:
     return {"type": "paragraph", "text": text}
 
@@ -2637,8 +2639,7 @@ Write like a knowledgeable engineer explaining a release to another person: clea
 - Use <i> sparingly for brief context or a qualification.
 - Use <code> only for exact identifiers readers may need to recognize or copy, such as method/function names, config keys, or short flags. Do not code-format ordinary technical words, generic concepts, full sentences, or long file paths.
 - Use <mark> consistently for the exact new or changed value when a diff clearly shows a before/after value; highlight only that value, not the whole sentence or filename. Never invent a changed value.
-- Use <s> for the old value only when explicitly comparing a replaced value and the old value is useful to the reader.
-- Use <s> only when clearly describing something removed or deprecated.
+- Use <s> for an old value only when explicitly comparing a replacement, or when clearly describing something removed or deprecated.
 - Avoid decorative formatting, excessive emphasis, repeated emoji, and formatting every technical noun.
 - Do not nest formatting tags. Keep each tag paired and confined to a short phrase.
 - Supported tags: <b>, <strong>, <i>, <em>, <u>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, and <sup>.
