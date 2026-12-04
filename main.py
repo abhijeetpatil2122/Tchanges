@@ -2288,6 +2288,8 @@ class _RichInlineParser(HTMLParser):
         tag, attrs, children = frame["tag"], frame["attrs"], frame["children"]
         if tag in self._STYLE_TYPES:
             return {"type": self._STYLE_TYPES[tag], "text": children[0] if len(children) == 1 else children}
+        if tag == "a" and attrs.get("name"):
+            return {"type": "anchor", "name": attrs["name"]}
         if tag == "a":
             href = (attrs.get("href") or "").strip()
             if href.startswith("#") and len(href) > 1:
@@ -2332,10 +2334,12 @@ def _rich_markup(text: str):
     text = re.sub(r"\x60([^\x60\n]+)\x60", protect_code, text)
     text = re.sub(r"\[([^\]\n]+)\]\((https?://[^)\s]+|mailto:[^)\s]+|tel:[^)\s]+)\)", lambda m: f'<a href="{html_escape(m.group(2), quote=True)}">{m.group(1)}</a>', text)
     text = re.sub(r"\*\*([^*\n]+)\*\*", r"<b>\1</b>", text)
+    text = re.sub(r"__([^_\n]+)__", r"<b>\1</b>", text)
     text = re.sub(r"~~([^~\n]+)~~", r"<s>\1</s>", text)
     text = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", text)
     text = re.sub(r"\|\|([^|\n]+)\|\|", r"<tg-spoiler>\1</tg-spoiler>", text)
     text = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<i>\1</i>", text)
+    text = re.sub(r"(?<![\w])_([^_\n]+)_(?![\w])", r"<i>\1</i>", text)
 
     for index, code in enumerate(code_spans):
         text = text.replace(f"__RICH_CODE_{index}__", f"<code>{html_escape(code)}</code>")
@@ -2431,6 +2435,8 @@ def _rich_text_character_count(value) -> int:
         return sum(_rich_text_character_count(item) for item in value)
     if isinstance(value, dict):
         count = _rich_text_character_count(value.get("text", ""))
+        count += _rich_text_character_count(value.get("alternative_text", ""))
+        count += _rich_text_character_count(value.get("expression", ""))
         # RichTextButton wraps its RichMessageButton in the "button" field.
         # Count the visible label nested inside that object as well.
         if "button" in value:
@@ -2718,7 +2724,9 @@ Write like a knowledgeable engineer explaining a release to another person: clea
 - Use <s> for an old value only when explicitly comparing a replacement, or when clearly describing something removed or deprecated.
 - Avoid decorative formatting, excessive emphasis, repeated emoji, and formatting every technical noun.
 - Do not nest formatting tags. Keep each tag paired and confined to a short phrase.
-- Supported tags: <b>, <strong>, <i>, <em>, <u>, <ins>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, and <sup>.
+- Supported tags: <b>, <strong>, <i>, <em>, <u>, <ins>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, <sup>, safe <a href> links, named <a name> anchors, <tg-reference>, <tg-time>, <tg-emoji>, and <tg-math>.
+- Do not generate <tg-button> elements or callback actions. Do not invent custom emoji IDs, user IDs, timestamps, URLs, or reference targets; only use them when explicitly present in the supplied diff/context.
+- Rich Markdown inline forms are also accepted: **bold**, __bold__, *italic*, _italic_, ~~strikethrough~~, ==marked==, ||spoiler||, `inline code`, and [links](https://...).
 - Do not use Markdown syntax.
 
 OUTPUT FORMAT
