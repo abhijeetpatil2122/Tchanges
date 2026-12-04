@@ -111,11 +111,11 @@
     "version": 62567945
   },
   "method:langpack.getLangPack@android/kk": {
-    "hash": "a8a74dcd358e1f0918ed4f92ebf6e1cc7e75bea297b0cbf5a860cbb01ee00135",
-    "size": 1956590,
+    "hash": "0d406f29f0372c3cb8f480fbcf0b8feb368a3a1bb02289cce34acc68913fb98a",
+    "size": 1957603,
     "filename": "langpack/android/lang/kk/getLangPack.json",
-    "last_check": "2026-12-04 05:03:39",
-    "version": 62601726
+    "last_check": "2026-12-04 05:09:40",
+    "version": 62601734
   },
   "method:langpack.getLangPack@android/ko": {
     "hash": "19fa37b4491e13b10720b503e40bee171aef7b180ee9f87cdf0f57589aa4f493",
@@ -585,11 +585,11 @@
     "version": 23181088
   },
   "method:langpack.getLangPack@ios/kk": {
-    "hash": "0fb6af2090c6459acb4cc006c73ef75303f969c0c6fe0ba7e51887d9b3e9f8a2",
-    "size": 2119166,
+    "hash": "4ba25abf0e765c4b48cd14e3541cc615685125d382167224df3ae9e282749326",
+    "size": 2120077,
     "filename": "langpack/ios/lang/kk/getLangPack.json",
-    "last_check": "2026-12-04 05:03:39",
-    "version": 23202694
+    "last_check": "2026-12-04 05:09:40",
+    "version": 23202702
   },
   "method:langpack.getLangPack@ios/ko": {
     "hash": "b8d47a33e9cac590f4d66a1e220e3368edd2485d167403f10f2024cecdd147ff",
