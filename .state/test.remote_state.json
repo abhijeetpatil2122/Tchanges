@@ -2506,5 +2506,11 @@
     "size": 158091,
     "filename": "data-repository/test/css/variant-b/botfather.css",
     "last_check": "2026-12-04 10:56:36"
+  },
+  "https://a-cloud.stel.com/capabilities": {
+    "hash": "8b4bd8e91afb0a3ff8b7576399d07e327e9df6da5f4317bde275336da33b0d9d",
+    "size": 40110,
+    "filename": "data-repository/test/json/variant-a/cloud-capabilities.json",
+    "last_check": "2026-12-04 11:47:45"
   }
 }
