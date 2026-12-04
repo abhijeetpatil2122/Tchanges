@@ -144,10 +144,10 @@
     "last_check": "2026-10-09 21:52:56"
   },
   "https://i-twebappcontent.stel.com/js/botfather.js": {
-    "hash": "d6d7e3b4162b7dc888c24d563213b77c87b934b45894c189310049c16af6cbf5",
-    "size": 100033,
+    "hash": "6277d160530a41572da196791bca0bdce32639032a04babf7cff436dbfb8c025",
+    "size": 110221,
     "filename": "data-repository/test/js/variant-i/botfather.js",
-    "last_check": "2026-11-17 00:59:33"
+    "last_check": "2026-12-04 15:30:46"
   },
   "https://l-twebappcontent.stel.com/js/botfather.js": {
     "hash": "d6d7e3b4162b7dc888c24d563213b77c87b934b45894c189310049c16af6cbf5",
@@ -162,10 +162,10 @@
     "last_check": "2026-11-27 16:46:46"
   },
   "https://i-twebappcontent.stel.com/botfather": {
-    "hash": "bd073c06c2136d536e0664d581ece54805536c5604b0941d43f36c34d3c20374",
+    "hash": "dc4612685e5153787cd396d364ff1dcce9af4c6ba8e72a555a357405aa4f525b",
     "size": 3269,
     "filename": "data-repository/test/html/variant-i/botfather.html",
-    "last_check": "2026-11-27 16:46:46"
+    "last_check": "2026-12-04 15:30:46"
   },
   "https://i-tfragment.stel.com/js/auction.js": {
     "hash": "57fe23d39f78ea3f687867ed650611735bfba7ebedbfa098eb68125135a31b24",
@@ -2512,5 +2512,17 @@
     "size": 40110,
     "filename": "data-repository/test/json/variant-a/cloud-capabilities.json",
     "last_check": "2026-12-04 11:47:45"
+  },
+  "https://i-twebappcontent.stel.com/css/botfather.css": {
+    "hash": "1f8ad3b8ad0a4db493544f12d3c7b03e0cd9277a8bcb4a9850682be6c71893ab",
+    "size": 158091,
+    "filename": "data-repository/test/css/variant-i/botfather.css",
+    "last_check": "2026-12-04 15:30:46"
+  },
+  "https://i-twebappcontent.stel.com/js/health.js": {
+    "hash": "834b34802a211a7443b57bee0f395d33755a9e7be653c03b57481997537f4700",
+    "size": 34092,
+    "filename": "data-repository/test/js/variant-i/health.js",
+    "last_check": "2026-12-04 15:30:46"
   }
 }
