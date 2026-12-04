@@ -282,10 +282,10 @@
     "last_check": "2026-10-28 19:31:33"
   },
   "https://b-twebappcontent.stel.com/js/botfather.js": {
-    "hash": "d6d7e3b4162b7dc888c24d563213b77c87b934b45894c189310049c16af6cbf5",
-    "size": 100033,
+    "hash": "6277d160530a41572da196791bca0bdce32639032a04babf7cff436dbfb8c025",
+    "size": 110221,
     "filename": "data-repository/test/js/variant-b/botfather.js",
-    "last_check": "2026-11-14 23:15:55"
+    "last_check": "2026-12-04 10:56:36"
   },
   "https://y-twebappcontent.stel.com/js/botfather.js": {
     "hash": "6277d160530a41572da196791bca0bdce32639032a04babf7cff436dbfb8c025",
@@ -2500,5 +2500,11 @@
     "size": 34092,
     "filename": "data-repository/test/js/variant-a/health.js",
     "last_check": "2026-12-04 10:26:05"
+  },
+  "https://b-twebappcontent.stel.com/css/botfather.css": {
+    "hash": "1f8ad3b8ad0a4db493544f12d3c7b03e0cd9277a8bcb4a9850682be6c71893ab",
+    "size": 158091,
+    "filename": "data-repository/test/css/variant-b/botfather.css",
+    "last_check": "2026-12-04 10:56:36"
   }
 }
