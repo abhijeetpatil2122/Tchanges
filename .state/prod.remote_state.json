@@ -24,10 +24,10 @@
     "last_check": "2026-11-26 13:04:29"
   },
   "https://webappinternal.telegram.org/botfather": {
-    "hash": "98e5122c60feba57e77f374077e2a9ae5e7838d30be434897d2409d9e93584c6",
+    "hash": "30069608aa90d52262b1b68029adff7fa02c8664bf61f0789361d72cf9fa8a7d",
     "size": 3171,
     "filename": "data-repository/production/html/botfather.html",
-    "last_check": "2026-11-26 13:04:29"
+    "last_check": "2026-12-04 19:06:18"
   },
   "https://webappinternal.telegram.org/oauth": {
     "hash": "9d47f7e782d503f48d093ad32418efcef9fc8e3651e9f82dd978862976076387",
@@ -228,10 +228,10 @@
     "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/premiumbot": {
-    "hash": "500161c0fa6e5367a551842d8640bb8078ab9a97570a441cd8d5b252d02c280b",
+    "hash": "476fd4d3671a8bafd7cccfeb1ffe42b1efae56f1a569bd7554a8699431286a92",
     "size": 2614,
     "filename": "data-repository/production/html/premiumbot.html",
-    "last_check": "2026-12-03 19:24:25"
+    "last_check": "2026-12-04 19:06:18"
   },
   "https://webappinternal.telegram.org/js/premiumbot-lottie.js": {
     "hash": "3f95dc1e07f546c764e5f083df16baaeb2e26effdb5f7e01d886d61c192e198a",
