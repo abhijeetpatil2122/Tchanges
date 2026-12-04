@@ -690,9 +690,9 @@
     "last_check": "2026-12-02 16:50:23"
   },
   "https://cloud.telegram.org/capabilities": {
-    "hash": "a69dbaa1f1fb1be0cc73fcbe995a6b1f99c85581494a1e17f15238531be5221a",
-    "size": 32520,
+    "hash": "3a983469c1fff10da2fe0f0a214ef88cb5d675b2513cc76eec729a8e30e973b3",
+    "size": 39840,
     "filename": "data-repository/production/json/cloud-capabilities.json",
-    "last_check": "2026-12-04 11:47:32"
+    "last_check": "2026-12-04 16:43:05"
   }
 }
