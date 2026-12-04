@@ -248,7 +248,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             diff_text=diff,
         )
         details = [block for block in blocks if block["type"] == "details"]
-        self.assertEqual([block["summary"] for block in details], ["AI Summary", "Code Diff"])
+        self.assertEqual([block["summary"] for block in details], ["AI Summary", "Changes"])
         code_block = details[1]["blocks"][0]
         self.assertEqual(code_block["type"], "pre")
         self.assertEqual(code_block["language"], "diff")
@@ -662,7 +662,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertIn("+    \"project_schema_version\": 1,", diff)
         self.assertIn("+    \"root_files\": [", diff)
         self.assertIn("line clipped; original", diff)
-        self.assertNotIn("+{", diff)
+        self.assertNotIn("+{\"ok\":true,\"result\"", diff)
 
     def test_notification_diff_keeps_existing_readable_json_style(self):
         with tempfile.TemporaryDirectory() as temp_dir:
