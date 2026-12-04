@@ -599,11 +599,11 @@
     "version": 22672111
   },
   "method:langpack.getLangPack@ios/ms": {
-    "hash": "0a9e7434be360f1cef800dda08102c11ef4173fddba780fb2c5e82d5d0f1d846",
-    "size": 1834824,
+    "hash": "ed7cfa8371ccd95b375a50697cb24e2e75d3a911a65f6bff4ccd40d9f6adc105",
+    "size": 1844099,
     "filename": "langpack/ios/lang/ms/getLangPack.json",
-    "last_check": "2026-11-28 08:11:26",
-    "version": 22849495
+    "last_check": "2026-12-04 12:44:56",
+    "version": 23240086
   },
   "method:langpack.getLangPack@ios/nb": {
     "hash": "a85ca68492234538a854caa59b510d1e64888bd4905c8893cd80425200cdf042",
