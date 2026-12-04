@@ -7,7 +7,6 @@ Downloads resources, commits changes, and pushes them to GitHub.
 import asyncio
 import ast
 import difflib
-import difflib
 import hashlib
 import json
 import logging
@@ -2227,8 +2226,10 @@ def _escape_html(text: str) -> str:
 
 
 def _rich_markup(text: str):
-    """Convert supported inline HTML-like tags and Markdown markers into RichText entities."""
+    """Convert supported inline markup into Telegram RichText entities."""
     text = str(text or "")
+    text = re.sub(r"<ins>(.*?)</ins>", r"<u>\1</u>", text, flags=re.IGNORECASE | re.DOTALL)
+    text = re.sub(r"==([^=\n]+)==", r"<mark>\1</mark>", text)
     pattern = re.compile(
         r"(?:<b>([^<\n]+)</b>|<strong>([^<\n]+)</strong>|"
         r"<i>([^<\n]+)</i>|<em>([^<\n]+)</em>|<u>([^<\n]+)</u>|"
@@ -2236,7 +2237,8 @@ def _rich_markup(text: str):
         r"<code>([^<\n]+)</code>|<mark>([^<\n]+)</mark>|"
         r"<tg-spoiler>([^<\n]+)</tg-spoiler>|<sub>([^<\n]+)</sub>|"
         r"<sup>([^<\n]+)</sup>|"
-        r"\*\*([^*\n]+)\*\*|`([^`\n]+)`|\*([^*\n]+)\*)"
+        r"\*\*([^*\n]+)\*\*|\x60([^\x60\n]+)\x60|\*([^*\n]+)\*)",
+        flags=re.IGNORECASE,
     )
     parts = []
     pos = 0
@@ -2272,6 +2274,23 @@ def _rich_markup(text: str):
     if pos < len(text):
         parts.append(text[pos:])
     return parts[0] if len(parts) == 1 else parts
+
+
+def _clean_ai_summary_point(item: Any) -> str:
+    """Remove accidental nested list serialization and list markers from one point."""
+    value = str(item or "").strip()
+    for _ in range(3):
+        if len(value) < 2 or value[0] not in "[(" or value[-1] not in ")]":
+            break
+        try:
+            nested = ast.literal_eval(value)
+        except (ValueError, SyntaxError, TypeError):
+            break
+        if isinstance(nested, (list, tuple)) and len(nested) == 1 and isinstance(nested[0], str):
+            value = nested[0].strip()
+            continue
+        break
+    return re.sub(r"^(?:[-•*]\s*|\d+[.)]\s*)", "", value).strip()
 def _rich_paragraph(text) -> dict:
     return {"type": "paragraph", "text": text}
 
@@ -2462,11 +2481,9 @@ def _rich_notification_blocks(
         ai_items = []
         if ai_text:
             for line in str(ai_text).splitlines():
-                line = line.strip()
-                if not line:
-                    continue
-                line = re.sub(r"^[-•*]\s*", "", line)
-                ai_items.append(line)
+                line = _clean_ai_summary_point(line)
+                if line:
+                    ai_items.append(line)
         if not ai_items:
             ai_items = ["AI summary unavailable for this run because the Gemini service did not return a usable response."]
         # Render AI points as a native ordered Rich Message list. Each item
@@ -2619,7 +2636,8 @@ Write like a knowledgeable engineer explaining a release to another person: clea
 - Use <b> for a short lead-in phrase or the single most important fact in a point, not for whole sentences.
 - Use <i> sparingly for brief context or a qualification.
 - Use <code> only for exact identifiers readers may need to recognize or copy, such as method/function names, config keys, or short flags. Do not code-format ordinary technical words, generic concepts, full sentences, or long file paths.
-- Use <mark> sparingly for one especially important value or status when it genuinely deserves attention.
+- Use <mark> consistently for the exact new or changed value when a diff clearly shows a before/after value; highlight only that value, not the whole sentence or filename. Never invent a changed value.
+- Use <s> for the old value only when explicitly comparing a replaced value and the old value is useful to the reader.
 - Use <s> only when clearly describing something removed or deprecated.
 - Avoid decorative formatting, excessive emphasis, repeated emoji, and formatting every technical noun.
 - Do not nest formatting tags. Keep each tag paired and confined to a short phrase.
@@ -3146,10 +3164,13 @@ def _compress_diff_for_ai(diff: str) -> str:
     return out
 
 def _parse_ai_summary_points(raw: str) -> List[str]:
-    """Parse provider summaries returned as JSON objects/arrays or Python lists."""
+    """Parse provider summaries and normalize each bullet before Rich Message rendering."""
     value = str(raw or "").strip().lstrip("\ufeff")
-    fenced = re.search(r"```(?:json|python)?\s*(.*?)\s*```", value,
-                       flags=re.IGNORECASE | re.DOTALL)
+    fenced = re.search(
+        r"\x60{3}(?:json|python)?\s*(.*?)\s*\x60{3}",
+        value,
+        flags=re.IGNORECASE | re.DOTALL,
+    )
     candidates = [fenced.group(1).strip()] if fenced else []
     candidates.append(value)
 
@@ -3167,15 +3188,14 @@ def _parse_ai_summary_points(raw: str) -> List[str]:
             )
             if isinstance(items, list):
                 cleaned = [
-                    (item.strip() if isinstance(item, str) else str(item).strip())
+                    _clean_ai_summary_point(item)
                     for item in items
+                    if isinstance(item, (str, int, float))
                 ]
                 cleaned = [item for item in cleaned if item]
                 if cleaned:
                     return cleaned
 
-    # Recover occasional malformed JSON objects where a provider omitted
-    # quotes around one bullet, while preserving commas inside that sentence.
     match = re.search(
         r'"?bullets"?\s*:\s*\[(.*?)\]\s*\}?',
         value, flags=re.IGNORECASE | re.DOTALL,
@@ -3192,27 +3212,26 @@ def _parse_ai_summary_points(raw: str) -> List[str]:
             except (ValueError, json.JSONDecodeError):
                 first, end = None, 0
             if isinstance(first, str):
-                recovered.append(first.strip())
+                recovered.append(_clean_ai_summary_point(first))
                 remainder = segment[end:].lstrip(" ,")
                 if remainder:
-                    recovered.append(remainder.strip().strip('"').strip())
+                    recovered.append(_clean_ai_summary_point(remainder.strip().strip('"')))
             else:
-                recovered.append(segment.strip().strip('"').strip())
+                recovered.append(_clean_ai_summary_point(segment.strip().strip('"')))
         recovered = [item for item in recovered if item]
         if recovered:
             return recovered
 
-    # Fallback for plain-text model responses; discard serialization wrappers.
     points = []
     for line in value.splitlines():
         line = line.strip()
-        if not line or line.startswith("```"):
+        if not line or line.startswith("\x60\x60\x60"):
             continue
         if line in {"{", "}", "[", "]"} or re.match(r'^"?bullets"?\s*:', line):
             continue
-        line = re.sub(r"^[-•*]\s*", "", line).strip().strip(",")
-        if line:
-            points.append(line)
+        point = _clean_ai_summary_point(line.strip(","))
+        if point:
+            points.append(point)
     return points
 
 
@@ -3295,7 +3314,21 @@ async def ai_commit_summary(
             )
             model_payload = {
                 "contents": [{"role": "user", "parts": [{"text": user_text}]}],
-                "generationConfig": _generation_config(model),
+                "generationConfig": {
+                    **_generation_config(model),
+                    "responseMimeType": "application/json",
+                    "responseSchema": {
+                        "type": "OBJECT",
+                        "properties": {
+                            "bullets": {
+                                "type": "ARRAY",
+                                "items": {"type": "STRING"},
+                                "maxItems": 30,
+                            }
+                        },
+                        "required": ["bullets"],
+                    },
+                },
             }
 
             try:
