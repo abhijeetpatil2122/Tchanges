@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "764593128d693f1d62c6cae9254493815f3c6770c037c1d4d9ce3666e079dba2",
+    "hash": "798a37667e260d0a469b6c0e8a09b3a7d1f66dfd404d4b2bddb94c6194f39f7a",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-04 10:02:00"
+    "last_check": "2026-12-04 12:08:49"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "d520d1226d28dd535e00d2402be2cd6a375808bf4d7aa0f01a3b6e5efedec949",
@@ -90,11 +90,11 @@
     "version": 62604301
   },
   "method:langpack.getLangPack@android/hu": {
-    "hash": "dd55b6b64ee4cd237fc5abdf46744eee11a9c2871010eef9b89db80fe6afb2b5",
-    "size": 1711326,
+    "hash": "8715c3ac1e498c38509ff217a0665315cea01c2b8c51a3909b9b3aa3cfa9b314",
+    "size": 1713553,
     "filename": "langpack/android/lang/hu/getLangPack.json",
-    "last_check": "2026-12-04 10:02:00",
-    "version": 62604302
+    "last_check": "2026-12-04 12:08:49",
+    "version": 62606520
   },
   "method:langpack.getLangPack@android/id": {
     "hash": "13d67e56408ed2e11be68d5fe5f295fa84c215e4f1ffce6c083e0c55b52c6d60",
