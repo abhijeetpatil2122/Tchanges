@@ -1,5 +1,6 @@
 import asyncio
 import tempfile
+import subprocess
 import unittest
 from pathlib import Path
 from types import SimpleNamespace
@@ -613,6 +614,99 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         for name in names:
             with self.subTest(method=name), self.assertRaises(ValueError):
                 main.build_telegram_method_request(name)
+
+    def test_notification_diff_pretty_prints_only_minified_json(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repo_dir = root / "data"
+            repo_dir.mkdir()
+            def git(*args):
+                return subprocess.run(
+                    ["git", *args], cwd=repo_dir, check=True,
+                    capture_output=True, text=True,
+                )
+
+            git("init")
+            git("config", "user.name", "Tchanges Tests")
+            git("config", "user.email", "tests@example.invalid")
+            baseline = repo_dir / "baseline.txt"
+            baseline.write_text("baseline\n", encoding="utf-8")
+            git("add", "baseline.txt")
+            git("commit", "-m", "baseline")
+
+            payload = {
+                "ok": True,
+                "result": {
+                    "project_schema_version": 1,
+                    "root_files": [{"name": "schema.js", "singleton": True}],
+                    "embedded_documentation": "A" * 4000,
+                },
+            }
+            json_path = repo_dir / "cloud-capabilities.json"
+            json_path.write_text(
+                __import__("json").dumps(payload, separators=(",", ":")),
+                encoding="utf-8",
+            )
+            git("add", "cloud-capabilities.json")
+            git("commit", "-m", "add cloud capabilities")
+            commit_hash = git("rev-parse", "HEAD").stdout.strip()
+
+            with patch.object(main, "BASE_DIR", root), patch.object(
+                main, "DATA_REPOSITORY_DIR", "data"
+            ):
+                diff = main._git_notification_diff(
+                    "prod", commit_hash, ["cloud-capabilities.json"]
+                )
+
+        self.assertIsNotNone(diff)
+        self.assertIn("+  \"project_schema_version\": 1,", diff)
+        self.assertIn("+  \"root_files\": [", diff)
+        self.assertIn("line clipped; original", diff)
+        self.assertNotIn("+{", diff)
+
+    def test_notification_diff_keeps_existing_readable_json_style(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            repo_dir = root / "data"
+            repo_dir.mkdir()
+            def git(*args):
+                return subprocess.run(
+                    ["git", *args], cwd=repo_dir, check=True,
+                    capture_output=True, text=True,
+                )
+
+            git("init")
+            git("config", "user.name", "Tchanges Tests")
+            git("config", "user.email", "tests@example.invalid")
+            (repo_dir / "baseline.txt").write_text("baseline\n", encoding="utf-8")
+            git("add", "baseline.txt")
+            git("commit", "-m", "baseline")
+            json_path = repo_dir / "small.json"
+            json_path.write_text('{"ok":true}\n', encoding="utf-8")
+            git("add", "small.json")
+            git("commit", "-m", "add readable json")
+            commit_hash = git("rev-parse", "HEAD").stdout.strip()
+
+            with patch.object(main, "BASE_DIR", root), patch.object(
+                main, "DATA_REPOSITORY_DIR", "data"
+            ):
+                diff = main._git_notification_diff("prod", commit_hash, ["small.json"])
+
+        self.assertIn('+{"ok":true}', diff)
+        self.assertNotIn('"ok": true', diff)
+
+    def test_notification_detail_summary_is_named_changes(self):
+        blocks = main._rich_notification_blocks(
+            title="🆕 New Files",
+            new_names=["cloud-capabilities.json"],
+            ai_text="New Telegram Cloud schema.",
+            diff_text="diff --git a/cloud-capabilities.json b/cloud-capabilities.json",
+        )
+        details = [block for block in blocks if block["type"] == "details"]
+        self.assertEqual(
+            [block["summary"] for block in details],
+            ["AI Summary", "Changes"],
+        )
 
     def test_diff_compressor_keeps_code_and_reduces_generated_assets(self):
         diff = (
