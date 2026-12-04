@@ -2723,11 +2723,11 @@ Write like a knowledgeable engineer explaining a release to another person: clea
 - Use <mark> consistently for the exact new or changed value when a diff clearly shows a before/after value; highlight only that value, not the whole sentence or filename. Never invent a changed value.
 - Use <s> for an old value only when explicitly comparing a replacement, or when clearly describing something removed or deprecated.
 - Avoid decorative formatting, excessive emphasis, repeated emoji, and formatting every technical noun.
-- Do not nest formatting tags. Keep each tag paired and confined to a short phrase.
+- Prefer short, readable formatting spans. Nested formatting is supported, but avoid deep or decorative nesting.
 - Supported tags: <b>, <strong>, <i>, <em>, <u>, <ins>, <s>, <strike>, <del>, <code>, <mark>, <tg-spoiler>, <sub>, <sup>, safe <a href> links, named <a name> anchors, <tg-reference>, <tg-time>, <tg-emoji>, and <tg-math>.
 - Do not generate <tg-button> elements or callback actions. Do not invent custom emoji IDs, user IDs, timestamps, URLs, or reference targets; only use them when explicitly present in the supplied diff/context.
 - Rich Markdown inline forms are also accepted: **bold**, __bold__, *italic*, _italic_, ~~strikethrough~~, ==marked==, ||spoiler||, `inline code`, and [links](https://...).
-- Do not use Markdown syntax.
+- Prefer the documented HTML tags for formatting. Rich Markdown inline syntax is also allowed when it makes the summary clearer; never mix conflicting delimiters or leave markup unclosed.
 
 OUTPUT FORMAT
 Return JSON in exactly this shape:
