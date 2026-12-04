@@ -6,6 +6,8 @@ Downloads resources, commits changes, and pushes them to GitHub.
 
 import asyncio
 import ast
+import difflib
+import difflib
 import hashlib
 import json
 import logging
@@ -2474,7 +2476,7 @@ def _rich_notification_blocks(
 
         if diff_text and diff_text.strip():
             blocks.append(_rich_details(
-                "Code Diff",
+                "Changes",
                 [{
                     "type": "pre",
                     "text": diff_text.strip(),
@@ -2688,11 +2690,81 @@ def _git_commit_patch(
     return diff
 
 
+def _beautify_minified_json_notification_section(
+    repo_dir: Path, commit_hash: str, section: str
+) -> str:
+    """Pretty-print only minified JSON sections in notification diffs.
+
+    Ordinary diffs retain Git original formatting. This targeted path is
+    used only when a JSON addition/change contains an exceptionally long line.
+    """
+    section_lines = section.splitlines()
+    file_path = ""
+    for line in section_lines:
+        if line.startswith("+++ b/"):
+            file_path = line[6:]
+            break
+    if not file_path:
+        for line in section_lines:
+            if line.startswith("--- a/"):
+                file_path = line[6:]
+                break
+    if not file_path.lower().endswith(".json"):
+        return section
+
+    if not any(
+        len(line) > 1200 and line[:1] in {"+", "-"}
+        and not line.startswith(("+++", "---"))
+        for line in section_lines
+    ):
+        return section
+
+    def read_blob(revision: str) -> Optional[str]:
+        try:
+            blob = subprocess.run(
+                ["git", "show", revision], cwd=repo_dir, check=False,
+                capture_output=True, text=True, timeout=30,
+            )
+        except Exception as e:
+            print(f"[notification diff] unable to read {revision}: {e}")
+            return None
+        return blob.stdout if blob.returncode == 0 else None
+
+    old_text = read_blob(f"{commit_hash}^:{file_path}")
+    new_text = read_blob(f"{commit_hash}:{file_path}")
+    try:
+        old_pretty = (
+            json.dumps(json.loads(old_text), indent=2, ensure_ascii=False).splitlines()
+            if old_text is not None else []
+        )
+        new_pretty = (
+            json.dumps(json.loads(new_text), indent=2, ensure_ascii=False).splitlines()
+            if new_text is not None else []
+        )
+    except (TypeError, ValueError):
+        return section
+
+    old_header = f"a/{file_path}" if old_text is not None else "/dev/null"
+    new_header = f"b/{file_path}" if new_text is not None else "/dev/null"
+    pretty_diff = list(difflib.unified_diff(
+        old_pretty, new_pretty, fromfile=old_header, tofile=new_header,
+        n=3, lineterm="",
+    ))
+    if not pretty_diff:
+        return section
+
+    header_end = next(
+        (i for i, line in enumerate(section_lines) if line.startswith("--- ")),
+        len(section_lines),
+    )
+    return "\n".join(section_lines[:header_end] + pretty_diff)
+
+
 def _git_notification_diff(
     env: str, commit_hash: str, changed_files: Optional[List[str]] = None,
     max_chars: int = 12000,
 ) -> Optional[str]:
-    """Return a compact unified patch for the notification's Code Diff block."""
+    """Return a compact unified patch for the notification Changes block."""
     repo_dir = (BASE_DIR / DATA_REPOSITORY_DIR).resolve()
     command = [
         "git", "show", "--no-color", "--no-ext-diff", "--format=",
@@ -2711,8 +2783,16 @@ def _git_notification_diff(
     if result.returncode != 0 or not result.stdout.strip():
         return None
 
+    # Only beautify minified JSON; leave all existing readable diff styles alone.
+    sections = re.split(r"(?=^diff --git )", result.stdout.strip(), flags=re.MULTILINE)
+    formatted_sections = [
+        _beautify_minified_json_notification_section(repo_dir, commit_hash, section)
+        if section.startswith("diff --git ") else section
+        for section in sections
+    ]
+    formatted = "\n".join(part for part in formatted_sections if part)
     lines = []
-    for line in result.stdout.strip().splitlines():
+    for line in formatted.splitlines():
         if len(line) > 1200:
             lines.append(line[:1200] + f"… [line clipped; original {len(line)} chars]")
         else:
