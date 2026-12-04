@@ -659,8 +659,8 @@ class TelegramMethodSafetyTests(unittest.TestCase):
                 )
 
         self.assertIsNotNone(diff)
-        self.assertIn("+  \"project_schema_version\": 1,", diff)
-        self.assertIn("+  \"root_files\": [", diff)
+        self.assertIn("+    \"project_schema_version\": 1,", diff)
+        self.assertIn("+    \"root_files\": [", diff)
         self.assertIn("line clipped; original", diff)
         self.assertNotIn("+{", diff)
 
