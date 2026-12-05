@@ -836,11 +836,11 @@
     "version": 2439759
   },
   "method:langpack.getLangPack@macos/pt-br": {
-    "hash": "566010df3c76bfd1f9b34c1ebed71e2306fa145901744e2f531d691d7a87eb89",
-    "size": 1497108,
+    "hash": "83d77fe5f003fd798a6232e1c37bcab2d9ce21ec5b4096e37e3e950caeb40452",
+    "size": 1498989,
     "filename": "langpack/macos/lang/pt-br/getLangPack.json",
-    "last_check": "2026-12-05 16:29:12",
-    "version": 2524198
+    "last_check": "2026-12-05 16:39:19",
+    "version": 2524228
   },
   "method:langpack.getLangPack@macos/ro": {
     "hash": "ba18bfcd206ad3417466e633a028c7bb8f8addb2cf1d1bcbb74dfdcc1ea2b5b8",
