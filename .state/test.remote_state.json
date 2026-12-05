@@ -2694,10 +2694,10 @@
     "last_check": "2026-12-05 16:47:12"
   },
   "https://l-ttelegram.stel.com/css/forms.css": {
-    "hash": "a31ada4d5f3fb961526c82f60b3b34b14fce0b80aba1e7a0b13bfaddf02e3af0",
-    "size": 1156,
+    "hash": "c488e7e015ceebef46a5af58469783cebb5a36b65fcd5b3cbf555c9e6df25248",
+    "size": 1847,
     "filename": "data-repository/test/css/variant-l/forms.css",
-    "last_check": "2026-12-05 18:02:26"
+    "last_check": "2026-12-05 19:48:13"
   },
   "https://y-ttelegram.stel.com/css/forms.css": {
     "hash": "de5e2bead21bbdb788c35e1b81f062a5b35c1951d868b423ba3d7dec0e690fa8",
@@ -2730,10 +2730,10 @@
     "last_check": "2026-12-05 11:45:05"
   },
   "https://l-ttelegram.stel.com/js/turnstile.js": {
-    "hash": "1541de3c569918dc498494cfb458f5cbebd0c491e6ffdd16aff1ae2a3e645881",
-    "size": 8814,
+    "hash": "774b58f3f72dd10b605f3a06a5f94dc61bdb5e16f219e697a754d94d04b16e1b",
+    "size": 8916,
     "filename": "data-repository/test/js/variant-l/turnstile.js",
-    "last_check": "2026-12-05 11:45:05"
+    "last_check": "2026-12-05 19:48:13"
   },
   "https://y-ttelegram.stel.com/js/turnstile.js": {
     "hash": "1541de3c569918dc498494cfb458f5cbebd0c491e6ffdd16aff1ae2a3e645881",
