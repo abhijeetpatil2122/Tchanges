@@ -62,11 +62,11 @@
     "version": 62530863
   },
   "method:langpack.getLangPack@android/fi": {
-    "hash": "0857d4cdd627f45c77e28265af76a54705ccc599b393641a97243c5b2598a5f6",
-    "size": 1740150,
+    "hash": "98b09ce7efdcd924daa136d9a19226dd2c1524848537b23874091d5d152ad2b7",
+    "size": 1746085,
     "filename": "langpack/android/lang/fi/getLangPack.json",
-    "last_check": "2026-12-04 19:50:32",
-    "version": 62621601
+    "last_check": "2026-12-05 17:35:30",
+    "version": 62642712
   },
   "method:langpack.getLangPack@android/fr": {
     "hash": "1587b5ecfdfe219dab4c043dfc039468dee5c4e9a57b2abafc60a85f1bf0fb44",
