@@ -738,10 +738,10 @@
     "last_check": "2026-12-05 11:44:53"
   },
   "https://telegram.org/css/forms.css": {
-    "hash": "de5e2bead21bbdb788c35e1b81f062a5b35c1951d868b423ba3d7dec0e690fa8",
-    "size": 956,
+    "hash": "11eb2ccc75ba262d7ee06adc59528b8211bb7eee35901de6b44a3113c90a22c5",
+    "size": 2371,
     "filename": "data-repository/production/css/forms.css",
-    "last_check": "2026-12-05 15:50:54"
+    "last_check": "2026-12-05 20:24:13"
   },
   "https://telegram.org/js/forms.js": {
     "hash": "d3e04d7c018195d55e15c022651b540098ea9d10c60c4e7e7d3ababcad36a418",
@@ -750,10 +750,10 @@
     "last_check": "2026-12-05 15:05:18"
   },
   "https://telegram.org/js/turnstile.js": {
-    "hash": "1541de3c569918dc498494cfb458f5cbebd0c491e6ffdd16aff1ae2a3e645881",
-    "size": 8814,
+    "hash": "ed1ab6477398709beef5ce516972020b528bee90a91eb7f4930b780e6a722a72",
+    "size": 9554,
     "filename": "data-repository/production/js/turnstile.js",
-    "last_check": "2026-12-05 11:44:53"
+    "last_check": "2026-12-05 20:24:13"
   },
   "https://telegram.org/js/telegram-widget.js": {
     "hash": "3c8c27bf6f51a778ed94f452cf6b501f54703b67ef162551f677171916fbcd99",
