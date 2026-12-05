@@ -111,11 +111,11 @@
     "version": 62603848
   },
   "method:langpack.getLangPack@android/kk": {
-    "hash": "ce741c248e6f42478919201ea211ae6276a28b2aba9552586596e9a4bda5ac96",
-    "size": 1960628,
+    "hash": "89c30ac6fc8696e650100a9439f900849a980b236ca6c8f1f0801c079c7f9b8f",
+    "size": 1960624,
     "filename": "langpack/android/lang/kk/getLangPack.json",
-    "last_check": "2026-12-05 04:41:14",
-    "version": 62625329
+    "last_check": "2026-12-05 05:47:32",
+    "version": 62625376
   },
   "method:langpack.getLangPack@android/ko": {
     "hash": "19fa37b4491e13b10720b503e40bee171aef7b180ee9f87cdf0f57589aa4f493",
@@ -794,11 +794,11 @@
     "version": 2518770
   },
   "method:langpack.getLangPack@macos/kk": {
-    "hash": "fc70f00f8cc0ef32ddb46da13237146896c654c0ba4ca3a1db53f96f014f3b54",
-    "size": 1624301,
+    "hash": "b27f8aa0845289662076bc57b2c9a45b8162734708629f07c9844fcdb599b9ab",
+    "size": 1624470,
     "filename": "langpack/macos/lang/kk/getLangPack.json",
-    "last_check": "2026-12-04 05:06:41",
-    "version": 2518736
+    "last_check": "2026-12-05 05:47:32",
+    "version": 2523460
   },
   "method:langpack.getLangPack@macos/ko": {
     "hash": "468a9184250df22dff1bb6154db9046307f7019041a78aa886675a44d63753c1",
@@ -1184,11 +1184,11 @@
     "version": 407763
   },
   "method:langpack.getLangPack@weba/kk": {
-    "hash": "d63dbc21819946ab618bec04adba91778a620347e62bd37b6618a8a9e57bbf93",
-    "size": 748604,
+    "hash": "b6f0ff0a06c674b795be02fedb2fc291148d9208283d261b95cee6f9472c1c01",
+    "size": 751383,
     "filename": "langpack/weba/lang/kk/getLangPack.json",
-    "last_check": "2026-12-04 04:30:29",
-    "version": 409041
+    "last_check": "2026-12-05 05:47:32",
+    "version": 411408
   },
   "method:langpack.getLangPack@weba/ko": {
     "hash": "7d63c2c652b630d871aac6f24cc209d4eff20563dbe89367ca4685cbf606d44a",
