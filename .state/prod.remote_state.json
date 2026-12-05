@@ -706,5 +706,119 @@
     "size": 158091,
     "filename": "data-repository/production/css/botfather.css",
     "last_check": "2026-12-04 19:04:42"
+  },
+  "https://core.telegram.org/css/core-widgets.css": {
+    "hash": "77991d1420c9cfb3b24f43c46b3837befb3f96cc396a35e5439b55dd7f234153",
+    "size": 4364,
+    "filename": "data-repository/production/css/core-widgets.css",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://core.telegram.org/css/telegram-extra.css": {
+    "hash": "c98e0ba0526c04c05166d96089c1ddcf1bc3e2ee695dffb03899737c3dd06b5c",
+    "size": 5694,
+    "filename": "data-repository/production/css/telegram-extra.css",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://core.telegram.org/js/core-widgets.js": {
+    "hash": "2a43268bc57cfdf54f65a3d5b0104281e33cc957bd79363d749a70a1cfd94dc2",
+    "size": 11936,
+    "filename": "data-repository/production/js/core-widgets.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://core.telegram.org/js/telegram-passport2.js": {
+    "hash": "165c768881c7c3f27189b51862a5dee2a008d061760c3407a073d7c9a1a57840",
+    "size": 16405,
+    "filename": "data-repository/production/js/telegram-passport2.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/css/dsareport.css": {
+    "hash": "23f661536e2f65b0c22b95ca9fb605a378773b576e292f1e75616ea37404769b",
+    "size": 109266,
+    "filename": "data-repository/production/css/dsareport.css",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/css/forms.css": {
+    "hash": "2033dd0a5033e7a844bfa33cd5fb42d1b5597cc24ebc018a6a859f172787938c",
+    "size": 186,
+    "filename": "data-repository/production/css/forms.css",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/forms.js": {
+    "hash": "9dfc0dbd682f56c7297d6aa4f9f7863c71d76590f52e4c32f74101a14ab71275",
+    "size": 24268,
+    "filename": "data-repository/production/js/forms.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/turnstile.js": {
+    "hash": "1541de3c569918dc498494cfb458f5cbebd0c491e6ffdd16aff1ae2a3e645881",
+    "size": 8814,
+    "filename": "data-repository/production/js/turnstile.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/telegram-widget.js": {
+    "hash": "3c8c27bf6f51a778ed94f452cf6b501f54703b67ef162551f677171916fbcd99",
+    "size": 20474,
+    "filename": "data-repository/production/js/telegram-widget.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/libwebp-0.2.0.js": {
+    "hash": "b7552035c92652a3a8cf9333313003e93b91264168341153af7ac06ad7280d6d",
+    "size": 126301,
+    "filename": "data-repository/production/js/libwebp-0.2.0.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/ogvjs/ogv.js": {
+    "hash": "8ad35813e7ae8d201e1973f7fa3606af05dc9af84ee36529754234377fcd135f",
+    "size": 283413,
+    "filename": "data-repository/production/js/ogv.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/ogvjs/ogv-support.js": {
+    "hash": "5e1111a49bf71e288ec772a1952a178d64027e5ce461123399cffe6794856004",
+    "size": 6398,
+    "filename": "data-repository/production/js/ogv-support.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/ogvjs/ogv-worker-audio.js": {
+    "hash": "03ba02194f989092d7ac562cb88f3b0501773c48a4b2e48c72aa6bd981ea8af8",
+    "size": 17696,
+    "filename": "data-repository/production/js/ogv-worker-audio.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/ogvjs/ogv-demuxer-ogg.js": {
+    "hash": "bdfb6bec8b79b9c033fed43eb03abc10950f5408eddc37bf19266cf892657413",
+    "size": 240857,
+    "filename": "data-repository/production/js/ogv-demuxer-ogg.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/ogvjs/ogv-decoder-audio-opus.js": {
+    "hash": "c61023e44287f422c4871f1b7d45b5490dbaab784881ac8e9087c8952a866920",
+    "size": 432409,
+    "filename": "data-repository/production/js/ogv-decoder-audio-opus.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://telegram.org/js/ogvjs/ogv-decoder-audio-vorbis.js": {
+    "hash": "5dfd1493aa22c95a9b3fe3fa3637ab1b0232be91e3a680fb1eb86a2c8ce198e7",
+    "size": 394321,
+    "filename": "data-repository/production/js/ogv-decoder-audio-vorbis.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://tsf.telegram.org/css/health.css": {
+    "hash": "d1fbbd60a02e88f5fd7cd7dfab26137e776d9c6cc3b4a45d2e296ff58526defa",
+    "size": 66090,
+    "filename": "data-repository/production/css/health.css",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://tsf.telegram.org/js/billboard.js": {
+    "hash": "7eb56e01750db7aefe51bfc989d2951ce1d6977c6b4f97407cd09f8eb821752c",
+    "size": 514149,
+    "filename": "data-repository/production/js/billboard.js",
+    "last_check": "2026-12-05 11:44:53"
+  },
+  "https://themes.telegram.org/css/themes.css": {
+    "hash": "60880ad85d28e737547227e9f67aa7bf1876615c9fabd5d822368c5d4265970f",
+    "size": 44136,
+    "filename": "data-repository/production/css/themes.css",
+    "last_check": "2026-12-05 11:44:53"
   }
 }
