@@ -205,3 +205,27 @@ https://bugs.telegram.org/img/log-file.svg
 
 # Telegram Cloud capability schema and SDK metadata
 https://cloud.telegram.org/capabilities cloud-capabilities.json
+
+# Additional upstream web assets (source fork sync: 2026-12-05)
+# core.telegram.org: widgets, styles, Telegram Passport
+https://core.telegram.org/css/core-widgets.css
+https://core.telegram.org/css/telegram-extra.css
+https://core.telegram.org/js/core-widgets.js
+https://core.telegram.org/js/telegram-passport2.js
+# telegram.org: DSA reports, forms, Turnstile, widget, WebP and OGV.js
+https://telegram.org/css/dsareport.css
+https://telegram.org/css/forms.css
+https://telegram.org/js/forms.js
+https://telegram.org/js/turnstile.js
+https://telegram.org/js/telegram-widget.js
+https://telegram.org/js/libwebp-0.2.0.js
+https://telegram.org/js/ogvjs/ogv.js
+https://telegram.org/js/ogvjs/ogv-support.js
+https://telegram.org/js/ogvjs/ogv-worker-audio.js
+https://telegram.org/js/ogvjs/ogv-demuxer-ogg.js
+https://telegram.org/js/ogvjs/ogv-decoder-audio-opus.js
+https://telegram.org/js/ogvjs/ogv-decoder-audio-vorbis.js
+# tsf and themes: additional styles and charts
+https://tsf.telegram.org/css/health.css
+https://tsf.telegram.org/js/billboard.js
+https://themes.telegram.org/css/themes.css
