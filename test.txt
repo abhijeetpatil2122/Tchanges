@@ -200,3 +200,28 @@ https://twebappcontent.stel.com/js/premiumbot-tlottie.nosimd.wasm
 
 # Telegram Cloud capability schema and SDK metadata
 https://cloud.stel.com/capabilities cloud-capabilities.json
+
+# Upstream asset additions from telegram-changes-checker 4deebf6
+# ── core.telegram.org: widgets, styles, Telegram Passport ──────────────────
+https://tcore.stel.com/css/core-widgets.css
+https://tcore.stel.com/css/telegram-extra.css
+https://tcore.stel.com/js/core-widgets.js
+https://tcore.stel.com/js/telegram-passport2.js
+# ── telegram.org: DSA reports, forms, Turnstile, widget, webp/ogvjs ────────
+# forms.css/forms.js/turnstile.js are live on b-/l-/y-, currently 404 on a-/i-.
+https://ttelegram.stel.com/css/dsareport.css
+https://ttelegram.stel.com/css/forms.css
+https://ttelegram.stel.com/js/forms.js
+https://ttelegram.stel.com/js/turnstile.js
+https://ttelegram.stel.com/js/telegram-widget.js
+https://ttelegram.stel.com/js/libwebp-0.2.0.js
+https://ttelegram.stel.com/js/ogvjs/ogv.js
+https://ttelegram.stel.com/js/ogvjs/ogv-support.js
+https://ttelegram.stel.com/js/ogvjs/ogv-worker-audio.js
+https://ttelegram.stel.com/js/ogvjs/ogv-demuxer-ogg.js
+https://ttelegram.stel.com/js/ogvjs/ogv-decoder-audio-opus.js
+https://ttelegram.stel.com/js/ogvjs/ogv-decoder-audio-vorbis.js
+# ── tsf / themes: additional styles and charts ─────────────────────────────
+https://tsf.stel.com/css/health.css
+https://tsf.stel.com/js/billboard.js
+https://themes.stel.com/css/themes.css
