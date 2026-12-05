@@ -27,11 +27,11 @@
     "version": 62496509
   },
   "method:langpack.getLangPack@android/cs": {
-    "hash": "fa9e5898f7f843075d287357ecdfc58bb2390bc018d8f1caa2896b6cf847f4e2",
-    "size": 1834214,
+    "hash": "62bf38fdace04c1fcbf0c29b676eb59352a7f08a31804dac4e673113ec5dea8c",
+    "size": 1835849,
     "filename": "langpack/android/lang/cs/getLangPack.json",
-    "last_check": "2026-12-05 12:23:17",
-    "version": 62635634
+    "last_check": "2026-12-05 12:36:47",
+    "version": 62635760
   },
   "method:langpack.getLangPack@android/de": {
     "hash": "9001eabc40a37e6add83488dbbec448b1a63f7595cd1c656d3d7498c057c66bb",
@@ -912,11 +912,11 @@
     "version": 6344957
   },
   "method:langpack.getLangPack@tdesktop/cs": {
-    "hash": "2e38ffdcf2ecb5beec710dfbe881bd819d93c0367794f9f2e6d433171bf0c75c",
-    "size": 1496125,
+    "hash": "e03a1170f410a2f409f190369c6c156febd2f1af16650ccccb69de782a7a0cc8",
+    "size": 1496129,
     "filename": "langpack/tdesktop/lang/cs/getLangPack.json",
-    "last_check": "2026-12-04 02:03:01",
-    "version": 6344960
+    "last_check": "2026-12-05 12:36:47",
+    "version": 6362490
   },
   "method:langpack.getLangPack@tdesktop/de": {
     "hash": "31d3905783d5ad375b36f22e447a33a2ff19a2101b64a14996db1d206810b901",
