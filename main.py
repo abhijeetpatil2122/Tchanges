@@ -780,7 +780,6 @@ _TRANSCRIPTION_MODELS_STATE = {
     "prod": {"version": 1, "checked_at": 0.0},
     "test": {"version": 1, "checked_at": 0.0},
 }
-_TRANSCRIPTION_MODELS_TTL_SECONDS = 6 * 60 * 60
 _TRANSCRIPTION_MODELS_PROBE_CEILING = 2**31 - 1
 
 
@@ -798,37 +797,25 @@ async def _invoke_versioned_models(
     request_cls,
     label: str,
 ):
-    """Invoke a versioned model catalogue and periodically probe its ceiling."""
+    """Invoke a versioned model catalogue using the int32 ceiling with fallback."""
     state = state_map.setdefault(env, {"version": 1, "checked_at": 0.0})
-    version = state["version"]
-    result = await tg_client.invoke(request_cls(version=version))
-    best = _transcription_models_key(result)
-    if best[1] > version:
-        version = state["version"] = best[1]
+    state["checked_at"] = time.monotonic()
 
-    now = time.monotonic()
-    # Zero means this process has never probed. Fresh GitHub runners can have
-    # an uptime below the TTL, so zero must not suppress the initial probe.
-    if state["checked_at"] > 0 and now - state["checked_at"] < _TRANSCRIPTION_MODELS_TTL_SECONDS:
-        return result
-
-    state["checked_at"] = now
     try:
-        probe = await tg_client.invoke(
+        result = await tg_client.invoke(
             request_cls(version=_TRANSCRIPTION_MODELS_PROBE_CEILING)
         )
     except Exception as exc:
         print(
-            f"[{label}] model ceiling probe failed: "
+            f"[{label}] ceiling request failed, falling back to version={state['version']}: "
             f"{type(exc).__name__}: {str(exc)[:160]}"
         )
-        probe = None
+        result = await tg_client.invoke(request_cls(version=state["version"]))
 
-    if probe:
-        probe_key = _transcription_models_key(probe)
-        if probe_key > best:
-            result, best = probe, probe_key
-            state["version"] = best[1] or version
+    best = _transcription_models_key(result)
+    if best[1] > state["version"]:
+        state["version"] = best[1]
+
     return result
 
 
@@ -1735,7 +1722,7 @@ async def check_and_download(
             # Проверяем, реально ли изменился контент
             if not is_new and local_path.read_bytes() == content:
                 print(
-                    f"[{res.env}] Identical error response → {rel_to_watch(local_path, res.env)} ({size} B, {elapsed}s)"                )
+                    f"[{res.env}] Identical 400 response → {rel_to_watch(local_path, res.env)} ({size} B, {elapsed}s)"                )
                 return CheckResult(
                     url=res.url,
                     env=res.env,
@@ -1746,7 +1733,7 @@ async def check_and_download(
             local_path.parent.mkdir(parents=True, exist_ok=True)
             local_path.write_bytes(content)
             print(
-                f"[{res.env}] Saved empty/error response → {rel_to_watch(local_path, res.env)} ({size} B, {elapsed}s)"
+                f"[{res.env}] Saved 400 response → {rel_to_watch(local_path, res.env)} ({size} B, {elapsed}s)"
             )
             return CheckResult(
                 url=res.url,

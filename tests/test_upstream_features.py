@@ -12,53 +12,46 @@ import main
 
 
 class TranscriptionModelProbeTests(unittest.IsolatedAsyncioTestCase):
-    async def test_fresh_runner_always_performs_first_ceiling_probe(self):
+    async def test_each_poll_uses_ceiling_and_picks_up_new_version_immediately(self):
         class Request:
             def __init__(self, version):
                 self.version = version
 
         class Client:
             def __init__(self):
+                self.models = [SimpleNamespace(version=1), SimpleNamespace(version=8)]
                 self.versions = []
 
             async def invoke(self, request):
                 self.versions.append(request.version)
-                if request.version == main._TRANSCRIPTION_MODELS_PROBE_CEILING:
-                    return [SimpleNamespace(version=1), SimpleNamespace(version=6)]
-                return [SimpleNamespace(version=1)]
+                if request.version != main._TRANSCRIPTION_MODELS_PROBE_CEILING:
+                    self.fail("Expected every poll to use the int32 ceiling")
+                return self.models
 
         client = Client()
         state = {"prod": {"version": 1, "checked_at": 0.0}}
-        with patch.object(main.time, "monotonic", return_value=120.0):
-            result = await main._invoke_versioned_models(
-                client, "prod", state, Request, "test transcription"
-            )
+        first = await main._invoke_versioned_models(
+            client, "prod", state, Request, "test transcription"
+        )
+        self.assertEqual(max(model.version for model in first), 8)
+        self.assertEqual(state["prod"]["version"], 8)
 
-        self.assertEqual(client.versions, [1, main._TRANSCRIPTION_MODELS_PROBE_CEILING])
-        self.assertEqual(len(result), 2)
-        self.assertEqual(state["prod"]["version"], 6)
-
-    async def test_ceiling_probe_tracks_non_sequential_future_version(self):
-        class Request:
-            def __init__(self, version):
-                self.version = version
-
-        class Client:
-            async def invoke(self, request):
-                if request.version == main._TRANSCRIPTION_MODELS_PROBE_CEILING:
-                    return [SimpleNamespace(version=1), SimpleNamespace(version=9)]
-                return [SimpleNamespace(version=1)]
-
-        state = {"prod": {"version": 1, "checked_at": 0.0}}
-        with patch.object(main.time, "monotonic", return_value=120.0):
-            result = await main._invoke_versioned_models(
-                Client(), "prod", state, Request, "test transcription"
-            )
-
-        self.assertEqual(max(model.version for model in result), 9)
+        client.models = [
+            SimpleNamespace(version=1),
+            SimpleNamespace(version=8),
+            SimpleNamespace(version=9),
+        ]
+        second = await main._invoke_versioned_models(
+            client, "prod", state, Request, "test transcription"
+        )
+        self.assertEqual(max(model.version for model in second), 9)
         self.assertEqual(state["prod"]["version"], 9)
+        self.assertEqual(
+            client.versions,
+            [main._TRANSCRIPTION_MODELS_PROBE_CEILING] * 2,
+        )
 
-    async def test_recent_probe_respects_ttl(self):
+    async def test_ceiling_failure_falls_back_to_last_known_version(self):
         class Request:
             def __init__(self, version):
                 self.version = version
@@ -69,16 +62,22 @@ class TranscriptionModelProbeTests(unittest.IsolatedAsyncioTestCase):
 
             async def invoke(self, request):
                 self.versions.append(request.version)
-                return [SimpleNamespace(version=1)]
+                if request.version == main._TRANSCRIPTION_MODELS_PROBE_CEILING:
+                    raise RuntimeError("ceiling rejected")
+                return [SimpleNamespace(version=1), SimpleNamespace(version=8)]
 
         client = Client()
-        state = {"prod": {"version": 1, "checked_at": 100.0}}
-        with patch.object(main.time, "monotonic", return_value=120.0):
-            await main._invoke_versioned_models(
-                client, "prod", state, Request, "test transcription"
-            )
+        state = {"prod": {"version": 8, "checked_at": 0.0}}
+        result = await main._invoke_versioned_models(
+            client, "prod", state, Request, "test transcription"
+        )
 
-        self.assertEqual(client.versions, [1])
+        self.assertEqual(max(model.version for model in result), 8)
+        self.assertEqual(
+            client.versions,
+            [main._TRANSCRIPTION_MODELS_PROBE_CEILING, 8],
+        )
+        self.assertEqual(state["prod"]["version"], 8)
 
 
 class AiComposeTonesTests(unittest.TestCase):
