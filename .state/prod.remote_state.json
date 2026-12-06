@@ -228,10 +228,10 @@
     "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/premiumbot": {
-    "hash": "476fd4d3671a8bafd7cccfeb1ffe42b1efae56f1a569bd7554a8699431286a92",
+    "hash": "fadfa02624f172ad14ca892e15f356fdc079fb5225b0f0698e8a6613b973cde8",
     "size": 2614,
     "filename": "data-repository/production/html/premiumbot.html",
-    "last_check": "2026-12-04 19:06:18"
+    "last_check": "2026-12-06 17:47:56"
   },
   "https://webappinternal.telegram.org/js/premiumbot-lottie.js": {
     "hash": "3f95dc1e07f546c764e5f083df16baaeb2e26effdb5f7e01d886d61c192e198a",
