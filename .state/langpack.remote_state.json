@@ -1038,11 +1038,11 @@
     "version": 6344980
   },
   "method:langpack.getLangPack@tdesktop/sr": {
-    "hash": "6c2c1db930a6b386a996960dc135944248f94829371d6d3d3f7b187ddc9f4c65",
+    "hash": "810451977b7379400a3dd1b1cde54ef2c8a264cac1d6254da011393fef986d3c",
     "size": 1673723,
     "filename": "langpack/tdesktop/lang/sr/getLangPack.json",
-    "last_check": "2026-12-06 00:41:02",
-    "version": 6364069
+    "last_check": "2026-12-06 00:47:10",
+    "version": 6364071
   },
   "method:langpack.getLangPack@tdesktop/tr": {
     "hash": "32ae34a5db4e9a4efcce0e6bc8d1bd7adfcae000c02d876be02cab2031e09fa7",
