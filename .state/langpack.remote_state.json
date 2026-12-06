@@ -536,11 +536,11 @@
     "version": 23293019
   },
   "method:langpack.getLangPack@ios/fi": {
-    "hash": "fc113047a4fae1d3a09191f8d0e722e684f2a70e63c48cf626231d49f132e89e",
-    "size": 1907114,
+    "hash": "e68073c1d1b96015cd34c1447f58a12b0ead9e23f19a5445b42b54cb9e88e115",
+    "size": 1907117,
     "filename": "langpack/ios/lang/fi/getLangPack.json",
-    "last_check": "2026-12-03 18:09:18",
-    "version": 23181057
+    "last_check": "2026-12-06 19:49:16",
+    "version": 23330793
   },
   "method:langpack.getLangPack@ios/fr": {
     "hash": "24e66a0082b32c5d390ce068b0429ba25c952c904ec7c174837acf4259918145",
