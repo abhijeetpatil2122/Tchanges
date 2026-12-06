@@ -892,10 +892,10 @@
     "version": 2518658
   },
   "method:langpack.getLanguages@tdesktop": {
-    "hash": "de11201fed6697c99c83b56ccc5de1ac8dce35322f3e232a8acb905bb175ee8d",
+    "hash": "e2188a190aa2456e3f4b0f43b0d4c0bc3a9060881ac281f592def99f41ef2d9e",
     "size": 16874,
     "filename": "langpack/tdesktop/getLanguages.json",
-    "last_check": "2026-12-06 11:58:45"
+    "last_check": "2026-12-06 16:25:53"
   },
   "method:langpack.getLangPack@tdesktop/be": {
     "hash": "6c70ea8503bf1dabf64b70aed3e50f619adb4cc9888ef436af880685d7176e7c",
@@ -1289,10 +1289,10 @@
     "version": 407682
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "6842cdd3b1446f7acb91097cddd98308a2a5ffa6ad204af7841aefaac7b43b32",
+    "hash": "20268595f81c8e4bb7a9b753404373a1b1747a2e942ef722dda2ff8225aff017",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-06 11:24:45"
+    "last_check": "2026-12-06 16:25:53"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "22dbfb09b0153675cd6158abd0ceb1274f0c8badd3deb77f73c948c74f7a3cff",
@@ -1477,11 +1477,11 @@
     "version": 397789
   },
   "method:langpack.getLangPack@webk/uz": {
-    "hash": "d36a9f08e18d3286249792b7bc54d55e06a77e4944459f41bd9f76d87b986cc2",
-    "size": 505116,
+    "hash": "3c4aafef49b481ec17072e327e3d5e7538ee8d9cdac931de5bef6433ddffd6e6",
+    "size": 505314,
     "filename": "langpack/webk/lang/uz/getLangPack.json",
-    "last_check": "2026-12-06 11:24:45",
-    "version": 398284
+    "last_check": "2026-12-06 16:25:53",
+    "version": 398322
   },
   "method:langpack.getLangPack@webk/zh-hans": {
     "hash": "d32a062fdbd79e70c9584f87572fd096051be5cf8557e65e227ed072bfb264bf",
@@ -1841,11 +1841,11 @@
     "version": 6346782
   },
   "method:langpack.getLangPack@tdesktop/uz": {
-    "hash": "5e6de407626f40a00406dc54a22952958ad97e5063e95028d95f8939ad925744",
-    "size": 1399420,
+    "hash": "ad52fe0f8df6198cd9f2ccbc7f64dce7c32211315f52378c1070f696417662ea",
+    "size": 1401977,
     "filename": "langpack/tdesktop/lang/uz/getLangPack.json",
-    "last_check": "2026-12-06 11:58:45",
-    "version": 6365953
+    "last_check": "2026-12-06 16:25:53",
+    "version": 6366182
   },
   "method:langpack.getLangPack@ios/eo": {
     "hash": "84970b195891292d9c9f2dbf603ee503bf8c3ca4009c46f0abbe216cdefb92c8",
