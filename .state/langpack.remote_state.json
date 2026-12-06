@@ -1792,11 +1792,11 @@
     "version": 23149302
   },
   "method:langpack.getLangPack@android/ta": {
-    "hash": "ff56c4a7a95cbe30a5df69d1d8e534681989d222ba291e04d0e5e33b62b842e5",
-    "size": 2483363,
+    "hash": "9e4a951ab5c7e296efa493388477533200444284b976324cdfc8ff1ba3be2ee8",
+    "size": 2484179,
     "filename": "langpack/android/lang/ta/getLangPack.json",
-    "last_check": "2026-12-06 14:06:01",
-    "version": 62687366
+    "last_check": "2026-12-06 16:44:18",
+    "version": 62703690
   },
   "method:langpack.getLangPack@android/fil": {
     "hash": "ed3c7e9581be5be61a4fab9102234ea1f032b79d328de31612054d737991393b",
