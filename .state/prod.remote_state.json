@@ -240,10 +240,10 @@
     "last_check": "2026-12-03 19:21:16"
   },
   "https://webappinternal.telegram.org/js/premiumbot.js": {
-    "hash": "f317af7ff8763053acfcc21f2c2dbffb051e155409b024cb1924e4b80076f40a",
-    "size": 89586,
+    "hash": "5cde163b51103fe6745e36e6b5269bf1f70f8c344b4556cd0e9f8d6cf6ac22a8",
+    "size": 90028,
     "filename": "data-repository/production/js/premiumbot.js",
-    "last_check": "2026-12-04 19:04:42"
+    "last_check": "2026-12-06 19:39:43"
   },
   "https://fragment.com/js/tonconnect-ui.min.js.map": {
     "hash": "eb7108ad552c6c5e79c67fe34031f7cdb21547640f383ee89e00d339d559aba2",
