@@ -1052,11 +1052,11 @@
     "version": 6344986
   },
   "method:langpack.getLangPack@tdesktop/uk": {
-    "hash": "a37da8b88b596c73608c0e39389c5ae8b3642027a194227e634696f7446192de",
+    "hash": "f0b20cb10a72deca69ad73b89b77e58d6b722d9af36121cedf780803f806a25a",
     "size": 1737554,
     "filename": "langpack/tdesktop/lang/uk/getLangPack.json",
-    "last_check": "2026-12-05 20:37:54",
-    "version": 6363773
+    "last_check": "2026-12-06 13:56:49",
+    "version": 6366039
   },
   "method:langpack.getLangPack@tdesktop/zh-hans": {
     "hash": "3f8b16e6d6082af3eb356930e6d79bc2b1080c4f9e535118269154b9119cde6c",
