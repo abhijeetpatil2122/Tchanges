@@ -474,17 +474,17 @@
     "version": 1677169
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "a99b4c0598b8000c7814832598c66e89d5608dec821104fc3901140f26f1620d",
+    "hash": "e560f61e3c8328cb10339acd795a5e88ba59a03b2480a5d5298312b33ccd651c",
     "size": 20614,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-06 17:08:35"
+    "last_check": "2026-12-06 23:34:18"
   },
   "method:langpack.getLangPack@ios/ar": {
-    "hash": "0907986c56032d5661afc862dcc3a89438df3fc9275c8bd884fa9352eddbb8a3",
-    "size": 2217809,
+    "hash": "13a01666b18ecec8165922761e2c207490ea1695865a55a6be34411dbd9fcd75",
+    "size": 2218103,
     "filename": "langpack/ios/lang/ar/getLangPack.json",
-    "last_check": "2026-12-06 23:27:47",
-    "version": 23333613
+    "last_check": "2026-12-06 23:34:18",
+    "version": 23333617
   },
   "method:langpack.getLangPack@ios/be": {
     "hash": "9194e07704affa0b654a1c153141576ce753ff172c89318ada7d7eb517dca718",

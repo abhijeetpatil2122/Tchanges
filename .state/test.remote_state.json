@@ -876,10 +876,10 @@
     "last_check": "2026-12-06 19:34:08"
   },
   "https://a-twebappcontent.stel.com/js/premiumbot.js": {
-    "hash": "f317af7ff8763053acfcc21f2c2dbffb051e155409b024cb1924e4b80076f40a",
-    "size": 89586,
+    "hash": "5cde163b51103fe6745e36e6b5269bf1f70f8c344b4556cd0e9f8d6cf6ac22a8",
+    "size": 90028,
     "filename": "data-repository/test/js/variant-a/premiumbot.js",
-    "last_check": "2026-12-04 12:17:52"
+    "last_check": "2026-12-06 23:34:09"
   },
   "https://y-twebappcontent.stel.com/js/premiumbot.js": {
     "hash": "5cde163b51103fe6745e36e6b5269bf1f70f8c344b4556cd0e9f8d6cf6ac22a8",
