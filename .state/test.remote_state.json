@@ -882,10 +882,10 @@
     "last_check": "2026-12-04 12:17:52"
   },
   "https://y-twebappcontent.stel.com/js/premiumbot.js": {
-    "hash": "f317af7ff8763053acfcc21f2c2dbffb051e155409b024cb1924e4b80076f40a",
-    "size": 89586,
+    "hash": "5cde163b51103fe6745e36e6b5269bf1f70f8c344b4556cd0e9f8d6cf6ac22a8",
+    "size": 90028,
     "filename": "data-repository/test/js/variant-y/premiumbot.js",
-    "last_check": "2026-12-04 11:32:50"
+    "last_check": "2026-12-06 17:42:19"
   },
   "https://b-my.stel.com/css/my-telegram.css": {
     "hash": "7259e1bc18780dd96cc7c8afbde6a76d36428f62b9a5820c4ff800f88ea646b3",
