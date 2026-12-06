@@ -822,10 +822,10 @@
     "last_check": "2026-12-03 22:16:37"
   },
   "https://y-twebappcontent.stel.com/premiumbot": {
-    "hash": "2a2288bc2aece39aa64ff17d0391e29f57fb1e0255bc1baa70b078436127d74c",
+    "hash": "a65ee3a8185640fb3e0a031ab33696c17593a1ed695fcc1cbdcd46c2d30541a3",
     "size": 2535,
     "filename": "data-repository/test/html/variant-y/premiumbot.html",
-    "last_check": "2026-12-04 11:32:50"
+    "last_check": "2026-12-06 17:44:10"
   },
   "https://b-twebappcontent.stel.com/js/premiumbot-lottie.js": {
     "hash": "3f95dc1e07f546c764e5f083df16baaeb2e26effdb5f7e01d886d61c192e198a",
