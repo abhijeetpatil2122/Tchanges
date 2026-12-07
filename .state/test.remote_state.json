@@ -300,10 +300,10 @@
     "last_check": "2026-11-26 13:24:44"
   },
   "https://y-twebappcontent.stel.com/stickers": {
-    "hash": "2e1f86ff0549a7d5b692483fcb157987c3860763c25fc962943f728fb7065142",
+    "hash": "51dc447af7008f205d3e96dc1e49f256f305b7c014155a234a0d3cd18caaf7d2",
     "size": 2593,
     "filename": "data-repository/test/html/variant-y/stickers.html",
-    "last_check": "2026-11-26 11:39:41"
+    "last_check": "2026-12-07 12:19:08"
   },
   "https://l-twebappcontent.stel.com/botfather": {
     "hash": "8f92f3216b5ff78401e522ec5d5486373bea0756b96bd970474f181c799f809c",
@@ -2478,10 +2478,10 @@
     "last_check": "2026-12-03 18:27:08"
   },
   "https://y-twebappcontent.stel.com/js/health.js": {
-    "hash": "834b34802a211a7443b57bee0f395d33755a9e7be653c03b57481997537f4700",
-    "size": 34092,
+    "hash": "5019fee7ca9050b4ece2a6088c4b7ae19ff5c19455251603f899492bcc83379b",
+    "size": 34914,
     "filename": "data-repository/test/js/variant-y/health.js",
-    "last_check": "2026-12-03 20:30:53"
+    "last_check": "2026-12-07 12:19:08"
   },
   "https://b-twebappcontent.stel.com/js/health.js": {
     "hash": "834b34802a211a7443b57bee0f395d33755a9e7be653c03b57481997537f4700",
