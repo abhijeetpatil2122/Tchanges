@@ -648,10 +648,10 @@
     "last_check": "2026-11-26 07:22:59"
   },
   "method:messages.getTranscriptionModels": {
-    "hash": "d23a1db0e64cf3d46728acd0fe0f904eeeced91205216e0f26091a4f1e25bdc3",
-    "size": 13084,
+    "hash": "b070870930b5083b5e57b222de5adf2a37194e084ce06340e08ed65430db95bc",
+    "size": 13027,
     "filename": "data-repository/production/json/messages.getTranscriptionModels.json",
-    "last_check": "2026-12-06 20:13:39"
+    "last_check": "2026-12-07 10:41:46"
   },
   "method:help.getInviteText": {
     "hash": "8299598100374903e4ba483f65817e6b14da253b61a1fd1b50c5084b743e6515",
