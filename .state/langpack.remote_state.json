@@ -1407,11 +1407,11 @@
     "version": 390207
   },
   "method:langpack.getLangPack@webk/ms": {
-    "hash": "7061a1b6a9037ca5ade5cd90e58af4c906e1a44ddef9752da63010ad80247867",
-    "size": 820201,
+    "hash": "70aa8fad5dea8d7cdcdff33b160fa4ab422bc238a0155bafac8a3304c3ba725a",
+    "size": 820202,
     "filename": "langpack/webk/lang/ms/getLangPack.json",
-    "last_check": "2026-12-07 12:46:14",
-    "version": 398558
+    "last_check": "2026-12-07 12:58:38",
+    "version": 398570
   },
   "method:langpack.getLangPack@webk/nb": {
     "hash": "b7d066d6a819c63f718b2f93e1a6472c3a0882ff9c5a851b5b5d5b3640da7b7a",
