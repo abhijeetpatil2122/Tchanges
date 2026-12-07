@@ -515,11 +515,11 @@
     "version": 23268992
   },
   "method:langpack.getLangPack@ios/en": {
-    "hash": "6b8016e6c37905ce12363c3af70d251d56a73246c87c51eb1bbefb3ec7598af0",
-    "size": 1863915,
+    "hash": "12a2808ecbd54ec54c4b75aa5ab032b6e8729365d6e9946ce742c2b870ccdbc3",
+    "size": 1863905,
     "filename": "langpack/ios/lang/en/getLangPack.json",
-    "last_check": "2026-12-06 23:55:14",
-    "version": 23334671
+    "last_check": "2026-12-07 15:36:54",
+    "version": 23388583
   },
   "method:langpack.getLangPack@ios/es": {
     "hash": "9b7be0d1fee12fc96525f8d6ef75dc80004a7f2d67c122e05db5b58790bf6190",
