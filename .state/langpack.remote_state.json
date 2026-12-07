@@ -369,11 +369,11 @@
     "version": 1659431
   },
   "method:langpack.getLangPack@android_x/ms": {
-    "hash": "bf63530e1357ed5992d978cf76fb6dd6c0fc69c2117a7f693f4f195ba7eb2c2f",
-    "size": 662111,
+    "hash": "438c0a5402aa8b5777b48587549b7b90f7e2cf7d8dbad27851fd21911188f274",
+    "size": 662107,
     "filename": "langpack/android_x/lang/ms/getLangPack.json",
-    "last_check": "2026-12-07 12:46:14",
-    "version": 1681183
+    "last_check": "2026-12-07 13:01:46",
+    "version": 1681198
   },
   "method:langpack.getLangPack@android_x/nb": {
     "hash": "03764f9dc7a6cb4d11290121f19f289a3c35cb14e3f14bd3370c0dd149e5c6af",
