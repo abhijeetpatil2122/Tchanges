@@ -180,10 +180,10 @@
     "last_check": "2026-12-05 01:18:46"
   },
   "https://y-tfragment.stel.com/js/auction.js": {
-    "hash": "57fe23d39f78ea3f687867ed650611735bfba7ebedbfa098eb68125135a31b24",
-    "size": 201506,
+    "hash": "fa171f64312125d130dd75a34b4bfee2e71e09ad4e696ca4d809e466f411b1a4",
+    "size": 200884,
     "filename": "data-repository/test/js/variant-y/auction.js",
-    "last_check": "2026-12-03 12:30:10"
+    "last_check": "2026-12-07 18:36:38"
   },
   "https://b-tfragment.stel.com/js/tonconnect-ui.min.js": {
     "hash": "d276fd28973f6fe8129750fcff7379fc48a5d2cb6e047b09438dafc85d4d5261",
