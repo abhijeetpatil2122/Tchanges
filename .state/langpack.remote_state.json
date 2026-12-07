@@ -160,11 +160,11 @@
     "version": 62642536
   },
   "method:langpack.getLangPack@android/ro": {
-    "hash": "88592b42f6afe2ae6c9bfac2d94e2e684becafceb40b356f71e0337dbb80c23e",
-    "size": 1811132,
+    "hash": "7ba5e307a0fe1e6f4cbb54bcde28f3a76a747ef6d54ca626a86141845dd00ec1",
+    "size": 1811129,
     "filename": "langpack/android/lang/ro/getLangPack.json",
-    "last_check": "2026-12-05 21:03:52",
-    "version": 62650795
+    "last_check": "2026-12-07 10:24:04",
+    "version": 62720303
   },
   "method:langpack.getLangPack@android/ru": {
     "hash": "ad452f20ce0f287621539fbee132e5e15b7d6a2a8d6e4b00d23552596d40b0cc",
