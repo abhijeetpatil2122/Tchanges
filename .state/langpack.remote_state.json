@@ -1226,11 +1226,11 @@
     "version": 412829
   },
   "method:langpack.getLangPack@weba/pt-br": {
-    "hash": "d934d9e032adcec401104a4a160a7367b260d4c447cc5b4293cccfdc20747bf4",
-    "size": 674273,
+    "hash": "68c7ed9dc61a1ae1654ed8ef31caba6b006a85631d84c656070e1dfcdf11a503",
+    "size": 674729,
     "filename": "langpack/weba/lang/pt-br/getLangPack.json",
-    "last_check": "2026-12-07 14:18:04",
-    "version": 412829
+    "last_check": "2026-12-07 18:18:40",
+    "version": 413045
   },
   "method:langpack.getLangPack@weba/ro": {
     "hash": "04490c7069afbb26cb05af0b6e92c5a670080300eaa48047359d16e2c7ee7583",
