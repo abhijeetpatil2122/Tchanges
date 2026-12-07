@@ -738,10 +738,10 @@
     "last_check": "2026-12-05 11:44:53"
   },
   "https://telegram.org/css/forms.css": {
-    "hash": "6da497cc48c23423a7d2f748df4b1a935b49225599ee0d78ee044c3bc2fcc35d",
-    "size": 3109,
+    "hash": "090b0052fea4962acf24010ac96defa8207caef7dd9823b2d7c162bc00f4569d",
+    "size": 3212,
     "filename": "data-repository/production/css/forms.css",
-    "last_check": "2026-12-07 16:38:01"
+    "last_check": "2026-12-07 19:00:49"
   },
   "https://telegram.org/js/forms.js": {
     "hash": "d3e04d7c018195d55e15c022651b540098ea9d10c60c4e7e7d3ababcad36a418",
