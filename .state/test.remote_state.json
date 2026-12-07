@@ -12,16 +12,16 @@
     "last_check": "2026-12-03 22:13:38"
   },
   "https://a-twebappcontent.stel.com/stickers": {
-    "hash": "44e74adb1f0aabf26a61263e0ae7e66402783fcda945101dda89d3ddc078b8b5",
+    "hash": "0616ea8318235f5468d50f484fe0269c61702f05038f2cb9bffb7128e8cd776c",
     "size": 2715,
     "filename": "data-repository/test/html/variant-a/stickers.html",
-    "last_check": "2026-11-26 12:49:28"
+    "last_check": "2026-12-07 12:01:11"
   },
   "https://a-twebappcontent.stel.com/botfather": {
-    "hash": "d1e65d51c1f2b4796e03de5198454f8fe625bbab2af5265bfaa246e26a942abd",
+    "hash": "2e8a8a47ded2b4920bccb2b63ddc31201735e211aa85e10fd2f3f53f41923a5f",
     "size": 3269,
     "filename": "data-repository/test/html/variant-a/botfather.html",
-    "last_check": "2026-12-03 20:37:25"
+    "last_check": "2026-12-07 12:01:11"
   },
   "https://a-twebappbugs.stel.com/js/webapp-common.js": {
     "hash": "04a929d901a32d71140ce4b7757b122933b76f4551ebca7528f37760001d6570",
@@ -72,10 +72,10 @@
     "last_check": "2026-11-12 12:13:50"
   },
   "https://a-twebappcontent.stel.com/js/main-aj.js": {
-    "hash": "230c2cf39277831fdba567e85231c4213809eed6bd5327f3b734d35c1d13c682",
-    "size": 39685,
+    "hash": "a6ec3afe3866be823b4e8da6eb3fe99c5ce9861c4364cb5ae0dcaea98f83e984",
+    "size": 39725,
     "filename": "data-repository/test/js/variant-a/main-aj.js",
-    "last_check": "2026-10-09 20:42:35"
+    "last_check": "2026-12-07 12:01:11"
   },
   "https://a-tgateway.stel.com": {
     "hash": "b350ea5800a79c355ce51b0394ccad589e4cd94ac20e3b95cdefb4ba2f6c247d",
@@ -816,10 +816,10 @@
     "last_check": "2026-12-07 07:54:50"
   },
   "https://a-twebappcontent.stel.com/premiumbot": {
-    "hash": "03a42d20421d45f2e864bc4d351dd9c5cc8f269457b9f0ee9e92ddcb2e1a0ca1",
+    "hash": "a38892c368d63873e4ac41e8e97061ad2d6ba430e2d219ff02be33b426b2b031",
     "size": 2661,
     "filename": "data-repository/test/html/variant-a/premiumbot.html",
-    "last_check": "2026-12-07 10:50:57"
+    "last_check": "2026-12-07 12:01:11"
   },
   "https://y-twebappcontent.stel.com/premiumbot": {
     "hash": "a65ee3a8185640fb3e0a031ab33696c17593a1ed695fcc1cbdcd46c2d30541a3",

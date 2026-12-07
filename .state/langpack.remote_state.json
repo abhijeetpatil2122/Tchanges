@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "e159af53fb9ac08c91f1011a61a78e1c1d428c3affb420a0f4ec374c65e91378",
+    "hash": "8b6ea0bb7b0e204b822c8128e6e25d8071dd7bba0a475e6731b103e87019ec3e",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-07 11:04:41"
+    "last_check": "2026-12-07 12:01:36"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "0183f38f0fade26a863c4b6b3f399b7e0be76d83b8da964c28c650a5d880ec5d",
@@ -83,11 +83,11 @@
     "version": 62563827
   },
   "method:langpack.getLangPack@android/hr": {
-    "hash": "0c94f539351d1a55811e7a6ec193828664c812e7417c31a8baa6c991c48f86bd",
-    "size": 1778629,
+    "hash": "1cb6877713f201b3b88becd2fa32c18de642ad381758dae0152edd1523a3d235",
+    "size": 1784596,
     "filename": "langpack/android/lang/hr/getLangPack.json",
-    "last_check": "2026-12-06 21:51:00",
-    "version": 62714774
+    "last_check": "2026-12-07 12:01:36",
+    "version": 62721348
   },
   "method:langpack.getLangPack@android/hu": {
     "hash": "f696404ac0b2f7df4d50878ecaef7881aa9608757df47fdeaaaf66b5cb863d9b",
@@ -474,10 +474,10 @@
     "version": 1677169
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "aa22f21b5ec31fc42f733260a0083a5a0e7d7cb96745b302de4c7e013a74bb78",
-    "size": 20944,
+    "hash": "47be68095a9807a8844b4d6be78761af051b4aca4de46d72cacb7f1cc9c4b040",
+    "size": 21270,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-07 11:43:03"
+    "last_check": "2026-12-07 12:01:36"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "c2bb7dfaaafd98b3a2502fb7db6e2e4700c7895e71dc514b3594569d4b0e2a40",
@@ -1916,5 +1916,12 @@
     "filename": "langpack/ios/lang/tg/getLangPack.json",
     "last_check": "2026-12-07 11:43:03",
     "version": 23377145
+  },
+  "method:langpack.getLangPack@ios/eu": {
+    "hash": "32a59116258d40368d98683a09cbb1b68c42b19f56a51dfbaa52ceb0ce1247c4",
+    "size": 1909912,
+    "filename": "langpack/ios/lang/eu/getLangPack.json",
+    "last_check": "2026-12-07 12:01:36",
+    "version": 23387564
   }
 }
