@@ -2532,10 +2532,10 @@
     "last_check": "2026-12-05 01:18:46"
   },
   "https://l-twebappcontent.stel.com/js/health.js": {
-    "hash": "834b34802a211a7443b57bee0f395d33755a9e7be653c03b57481997537f4700",
-    "size": 34092,
+    "hash": "5019fee7ca9050b4ece2a6088c4b7ae19ff5c19455251603f899492bcc83379b",
+    "size": 34914,
     "filename": "data-repository/test/js/variant-l/health.js",
-    "last_check": "2026-12-05 01:18:46"
+    "last_check": "2026-12-07 13:10:51"
   },
   "https://b-tcore.stel.com/css/core-widgets.css": {
     "hash": "77991d1420c9cfb3b24f43c46b3837befb3f96cc396a35e5439b55dd7f234153",
