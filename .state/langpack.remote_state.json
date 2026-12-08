@@ -905,11 +905,11 @@
     "version": 6365878
   },
   "method:langpack.getLangPack@tdesktop/ca": {
-    "hash": "c510cabe7555bb862393562c52159fa738a2edfe0fc5d637c01a1a065c5c285b",
-    "size": 1363666,
+    "hash": "7b08c12a78534198a99a4a1820a9d912ebce772a9c371b0de33876c38817e749",
+    "size": 1363668,
     "filename": "langpack/tdesktop/lang/ca/getLangPack.json",
-    "last_check": "2026-12-08 18:46:26",
-    "version": 6396390
+    "last_check": "2026-12-08 18:49:45",
+    "version": 6396393
   },
   "method:langpack.getLangPack@tdesktop/cs": {
     "hash": "dc1787514eae05307bf8ec3a7e5c746aca3e623c7d270fbfff57119a30b36ba2",
