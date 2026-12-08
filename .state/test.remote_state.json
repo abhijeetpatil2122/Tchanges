@@ -2466,10 +2466,10 @@
     "last_check": "2026-12-08 14:29:15"
   },
   "https://i-tpromote.stel.com/js/promote.js": {
-    "hash": "f549d14a64d1d7b6df56a01298d5923809d54e3d32b9f424050cc19855fe6811",
-    "size": 252818,
+    "hash": "718281b60bd619434b2060c180bca95d3ac0f19fce11a78c0a849dc4ac30ce74",
+    "size": 252961,
     "filename": "data-repository/test/js/variant-i/promote.js",
-    "last_check": "2026-12-08 14:29:15"
+    "last_check": "2026-12-08 15:06:35"
   },
   "https://b-tpromote.stel.com/js/promote.js": {
     "hash": "bf3df15685d0a6702539a2a10ebf4f503f732cc28c46d7558d03969cc04204dc",
