@@ -690,10 +690,10 @@
     "last_check": "2026-12-02 16:50:23"
   },
   "https://cloud.telegram.org/capabilities": {
-    "hash": "3a983469c1fff10da2fe0f0a214ef88cb5d675b2513cc76eec729a8e30e973b3",
-    "size": 39840,
+    "hash": "8b4bd8e91afb0a3ff8b7576399d07e327e9df6da5f4317bde275336da33b0d9d",
+    "size": 40110,
     "filename": "data-repository/production/json/cloud-capabilities.json",
-    "last_check": "2026-12-04 16:43:05"
+    "last_check": "2026-12-08 10:42:09"
   },
   "https://webappcontent.telegram.org/js/health.js": {
     "hash": "5019fee7ca9050b4ece2a6088c4b7ae19ff5c19455251603f899492bcc83379b",
