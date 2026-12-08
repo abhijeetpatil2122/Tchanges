@@ -228,10 +228,10 @@
     "last_check": "2026-12-04 19:04:42"
   },
   "https://webappinternal.telegram.org/premiumbot": {
-    "hash": "fadfa02624f172ad14ca892e15f356fdc079fb5225b0f0698e8a6613b973cde8",
+    "hash": "99d869e03fe06b306d127f2ece30440865bf64e3d381f77915c873344d3b7fdd",
     "size": 2614,
     "filename": "data-repository/production/html/premiumbot.html",
-    "last_check": "2026-12-06 17:47:56"
+    "last_check": "2026-12-08 04:35:51"
   },
   "https://webappinternal.telegram.org/js/premiumbot-lottie.js": {
     "hash": "3f95dc1e07f546c764e5f083df16baaeb2e26effdb5f7e01d886d61c192e198a",
@@ -240,10 +240,10 @@
     "last_check": "2026-12-03 19:21:16"
   },
   "https://webappinternal.telegram.org/js/premiumbot.js": {
-    "hash": "5cde163b51103fe6745e36e6b5269bf1f70f8c344b4556cd0e9f8d6cf6ac22a8",
-    "size": 90028,
+    "hash": "5b513853cf0c00712e795a98e28c4d0b5f8c367d5b447d81934f86ead62249fc",
+    "size": 91978,
     "filename": "data-repository/production/js/premiumbot.js",
-    "last_check": "2026-12-06 19:39:43"
+    "last_check": "2026-12-08 04:35:51"
   },
   "https://fragment.com/js/tonconnect-ui.min.js.map": {
     "hash": "eb7108ad552c6c5e79c67fe34031f7cdb21547640f383ee89e00d339d559aba2",
@@ -738,16 +738,16 @@
     "last_check": "2026-12-05 11:44:53"
   },
   "https://telegram.org/css/forms.css": {
-    "hash": "090b0052fea4962acf24010ac96defa8207caef7dd9823b2d7c162bc00f4569d",
-    "size": 3212,
+    "hash": "b4729b182d080a778e2a4cd8f56ca71c9a250fca724de7ea3804a88f33842efc",
+    "size": 8389,
     "filename": "data-repository/production/css/forms.css",
-    "last_check": "2026-12-07 19:00:49"
+    "last_check": "2026-12-08 04:35:51"
   },
   "https://telegram.org/js/forms.js": {
-    "hash": "d3e04d7c018195d55e15c022651b540098ea9d10c60c4e7e7d3ababcad36a418",
-    "size": 24905,
+    "hash": "b0ce107edbafab18ef87c263bfbbd984c144d861064040dc0d7c45a12b20e17d",
+    "size": 25597,
     "filename": "data-repository/production/js/forms.js",
-    "last_check": "2026-12-05 15:05:18"
+    "last_check": "2026-12-08 04:35:51"
   },
   "https://telegram.org/js/turnstile.js": {
     "hash": "ed1ab6477398709beef5ce516972020b528bee90a91eb7f4930b780e6a722a72",
