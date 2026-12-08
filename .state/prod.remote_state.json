@@ -648,10 +648,10 @@
     "last_check": "2026-11-26 07:22:59"
   },
   "method:messages.getTranscriptionModels": {
-    "hash": "b070870930b5083b5e57b222de5adf2a37194e084ce06340e08ed65430db95bc",
-    "size": 13027,
+    "hash": "dac3f8ddbd9811549fe6b15b9ff9a863aa36e71070bf91da167446cb7daba0d8",
+    "size": 13805,
     "filename": "data-repository/production/json/messages.getTranscriptionModels.json",
-    "last_check": "2026-12-07 10:41:46"
+    "last_check": "2026-12-08 11:57:16"
   },
   "method:help.getInviteText": {
     "hash": "8299598100374903e4ba483f65817e6b14da253b61a1fd1b50c5084b743e6515",
@@ -738,16 +738,16 @@
     "last_check": "2026-12-05 11:44:53"
   },
   "https://telegram.org/css/forms.css": {
-    "hash": "b4729b182d080a778e2a4cd8f56ca71c9a250fca724de7ea3804a88f33842efc",
-    "size": 8389,
+    "hash": "07a31ed3bcb77fc0eee09015063a831956812dfcd7e77b443125b803606c625c",
+    "size": 8384,
     "filename": "data-repository/production/css/forms.css",
-    "last_check": "2026-12-08 04:35:51"
+    "last_check": "2026-12-08 11:57:16"
   },
   "https://telegram.org/js/forms.js": {
-    "hash": "b0ce107edbafab18ef87c263bfbbd984c144d861064040dc0d7c45a12b20e17d",
-    "size": 25597,
+    "hash": "1903b2c2d30126f1355f4aee3e198dd7d747d5386a0791027caa9291c1ead9d1",
+    "size": 28631,
     "filename": "data-repository/production/js/forms.js",
-    "last_check": "2026-12-08 04:35:51"
+    "last_check": "2026-12-08 11:57:16"
   },
   "https://telegram.org/js/turnstile.js": {
     "hash": "ed1ab6477398709beef5ce516972020b528bee90a91eb7f4930b780e6a722a72",
