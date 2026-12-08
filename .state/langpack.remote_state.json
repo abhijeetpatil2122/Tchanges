@@ -202,11 +202,11 @@
     "version": 62317562
   },
   "method:langpack.getLangPack@android/uk": {
-    "hash": "43fdf944d0e41c20483e1a423df5ead5a4e2f93c2a3657deeb4d513195de17ab",
-    "size": 2174280,
+    "hash": "47126b05375f305ee5951d701183130242b23d6113303a4cd4af69634a96c1ec",
+    "size": 2174278,
     "filename": "langpack/android/lang/uk/getLangPack.json",
-    "last_check": "2026-12-08 20:53:54",
-    "version": 62780303
+    "last_check": "2026-12-08 21:14:57",
+    "version": 62780743
   },
   "method:langpack.getLangPack@android/uz": {
     "hash": "b2500bfc0969e1e4af8c45943d8617ec9ee0c5293f3b2010fafc669ada8a477a",
