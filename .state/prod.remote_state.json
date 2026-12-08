@@ -66,10 +66,10 @@
     "last_check": "2026-10-28 19:31:28"
   },
   "https://gateway.telegram.org": {
-    "hash": "9e713ce48613d668c335d85f7453e9f1c11ece801673ef748409d66f86b7721a",
-    "size": 8601,
+    "hash": "7cdb2754527c56ecd31fd000af8d850ad6ecffe50592f384ab226ddead53f279",
+    "size": 8602,
     "filename": "data-repository/production/html/gateway.html",
-    "last_check": "2026-12-07 16:44:42"
+    "last_check": "2026-12-08 21:38:47"
   },
   "https://gateway.telegram.org/docs": {
     "hash": "e2e80af3cf0f5e01878a4aace4e2e410e203b22070b932c2d6674a1b85e36743",
