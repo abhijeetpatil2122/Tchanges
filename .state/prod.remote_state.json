@@ -678,16 +678,16 @@
     "last_check": "2026-11-26 12:59:22"
   },
   "https://ads.telegram.org/css/promote.css": {
-    "hash": "696bb93e041803ac7f83917bac1291402ad296e34033300e548bf08027efe586",
-    "size": 206460,
+    "hash": "87943617ed89cc68c6cfe1b3235837b466cd5e754018df46d2cbee5a70469f55",
+    "size": 206669,
     "filename": "data-repository/production/css/promote.css",
-    "last_check": "2026-12-02 15:08:03"
+    "last_check": "2026-12-08 12:42:43"
   },
   "https://ads.telegram.org/js/promote.js": {
-    "hash": "bf3df15685d0a6702539a2a10ebf4f503f732cc28c46d7558d03969cc04204dc",
-    "size": 242669,
+    "hash": "f549d14a64d1d7b6df56a01298d5923809d54e3d32b9f424050cc19855fe6811",
+    "size": 252818,
     "filename": "data-repository/production/js/promote.js",
-    "last_check": "2026-12-02 16:50:23"
+    "last_check": "2026-12-08 12:42:43"
   },
   "https://cloud.telegram.org/capabilities": {
     "hash": "8b4bd8e91afb0a3ff8b7576399d07e327e9df6da5f4317bde275336da33b0d9d",
