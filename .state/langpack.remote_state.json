@@ -968,11 +968,11 @@
     "version": 6344968
   },
   "method:langpack.getLangPack@tdesktop/it": {
-    "hash": "3de06e6f59b37cf22731af7b6841b16510c57b0a046ab8aea40c604702451773",
-    "size": 1406911,
+    "hash": "a8c19ccfbc82f939a4f3af868eac1b8d5f1f9c35c2502a6b8add3a1fc34a8b36",
+    "size": 1410473,
     "filename": "langpack/tdesktop/lang/it/getLangPack.json",
-    "last_check": "2026-12-08 21:54:12",
-    "version": 6420519
+    "last_check": "2026-12-08 21:57:24",
+    "version": 6420556
   },
   "method:langpack.getLangPack@tdesktop/kk": {
     "hash": "704bb86cee6d58720ea3c342250bff2b2950ee2e82899ae357c6fe03c11a0446",
