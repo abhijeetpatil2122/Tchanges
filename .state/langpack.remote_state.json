@@ -892,10 +892,10 @@
     "version": 2518658
   },
   "method:langpack.getLanguages@tdesktop": {
-    "hash": "e3d623344028d6f06518ab27c6fae373f9f01897ec0bf4ae51ebf458b4ca2d4f",
-    "size": 18246,
+    "hash": "2aee8df34a20b465fe396f566606e5035a721fa1546b0bb8cf7b5248aaf4e182",
+    "size": 18576,
     "filename": "langpack/tdesktop/getLanguages.json",
-    "last_check": "2026-12-08 21:00:10"
+    "last_check": "2026-12-08 21:06:01"
   },
   "method:langpack.getLangPack@tdesktop/be": {
     "hash": "6c70ea8503bf1dabf64b70aed3e50f619adb4cc9888ef436af880685d7176e7c",
@@ -1038,11 +1038,11 @@
     "version": 6365682
   },
   "method:langpack.getLangPack@tdesktop/sr": {
-    "hash": "c9970348e7f8d3aea17aab4190fe36f1c2de3b33b5d5e24eeb3b886c9d9f3a70",
-    "size": 1673495,
+    "hash": "f352bc6370be2fa2a94a0a72c6c9cc6d262af44814eecf5378c30ead8c1494bc",
+    "size": 1673492,
     "filename": "langpack/tdesktop/lang/sr/getLangPack.json",
-    "last_check": "2026-12-08 04:36:35",
-    "version": 6381588
+    "last_check": "2026-12-08 21:06:01",
+    "version": 6412796
   },
   "method:langpack.getLangPack@tdesktop/tr": {
     "hash": "32ae34a5db4e9a4efcce0e6bc8d1bd7adfcae000c02d876be02cab2031e09fa7",
@@ -1456,11 +1456,11 @@
     "version": 393740
   },
   "method:langpack.getLangPack@webk/sr": {
-    "hash": "9ea7f5f588c2df846018510aa6c9e971dd8c41dc45a4075638abab586ef6a0e0",
-    "size": 1022904,
+    "hash": "97762d5acc7b18776c1544ba17d8ae7ce33c927ddc9002f3b78071bdd9486999",
+    "size": 1022907,
     "filename": "langpack/webk/lang/sr/getLangPack.json",
-    "last_check": "2026-12-08 04:36:35",
-    "version": 398668
+    "last_check": "2026-12-08 21:06:01",
+    "version": 399141
   },
   "method:langpack.getLangPack@webk/tr": {
     "hash": "1986b21382c350205193050a895c68eaea0b753590b69e4e7b9252522e23dac8",
@@ -1951,5 +1951,12 @@
     "filename": "langpack/tdesktop/lang/da/getLangPack.json",
     "last_check": "2026-12-08 21:00:10",
     "version": 6404799
+  },
+  "method:langpack.getLangPack@tdesktop/or": {
+    "hash": "bbc6949ed7369dfa815cd54e282ec7a1acd98b59eafd59c484ac2b1c626d4941",
+    "size": 1815406,
+    "filename": "langpack/tdesktop/lang/or/getLangPack.json",
+    "last_check": "2026-12-08 21:06:01",
+    "version": 6412847
   }
 }
