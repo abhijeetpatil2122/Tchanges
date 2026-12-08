@@ -1666,11 +1666,11 @@
     "version": 22817587
   },
   "method:langpack.getLangPack@ios/ta": {
-    "hash": "7e495599327ce41ca09c4057c0ab81b156151ad19daba6665a2c8a2765e136a1",
-    "size": 2631945,
+    "hash": "a20081b931a9356c48110359771a472cd31efc060ae04e3a8b8d505a693cbea1",
+    "size": 2631848,
     "filename": "langpack/ios/lang/ta/getLangPack.json",
-    "last_check": "2026-12-08 15:34:05",
-    "version": 23407959
+    "last_check": "2026-12-08 16:46:59",
+    "version": 23408426
   },
   "method:langpack.getLangPack@ios/fil": {
     "hash": "1d3fd7758193eb8ccf0f51f5d6bcffc6dd00fb904900d8dade3b9c5f7dfddc89",
