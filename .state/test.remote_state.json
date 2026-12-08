@@ -2436,10 +2436,10 @@
     "last_check": "2026-12-08 12:36:44"
   },
   "https://b-tpromote.stel.com/css/promote.css": {
-    "hash": "696bb93e041803ac7f83917bac1291402ad296e34033300e548bf08027efe586",
-    "size": 206460,
+    "hash": "87943617ed89cc68c6cfe1b3235837b466cd5e754018df46d2cbee5a70469f55",
+    "size": 206669,
     "filename": "data-repository/test/css/variant-b/promote.css",
-    "last_check": "2026-12-03 18:27:08"
+    "last_check": "2026-12-08 19:20:00"
   },
   "https://y-tpromote.stel.com/js/promote.js": {
     "hash": "718281b60bd619434b2060c180bca95d3ac0f19fce11a78c0a849dc4ac30ce74",
@@ -2472,10 +2472,10 @@
     "last_check": "2026-12-08 15:06:35"
   },
   "https://b-tpromote.stel.com/js/promote.js": {
-    "hash": "bf3df15685d0a6702539a2a10ebf4f503f732cc28c46d7558d03969cc04204dc",
-    "size": 242669,
+    "hash": "718281b60bd619434b2060c180bca95d3ac0f19fce11a78c0a849dc4ac30ce74",
+    "size": 252961,
     "filename": "data-repository/test/js/variant-b/promote.js",
-    "last_check": "2026-12-03 18:27:08"
+    "last_check": "2026-12-08 19:20:00"
   },
   "https://y-twebappcontent.stel.com/js/health.js": {
     "hash": "5019fee7ca9050b4ece2a6088c4b7ae19ff5c19455251603f899492bcc83379b",
@@ -2688,10 +2688,10 @@
     "last_check": "2026-12-05 11:45:05"
   },
   "https://b-ttelegram.stel.com/css/forms.css": {
-    "hash": "b4729b182d080a778e2a4cd8f56ca71c9a250fca724de7ea3804a88f33842efc",
-    "size": 8389,
+    "hash": "07a31ed3bcb77fc0eee09015063a831956812dfcd7e77b443125b803606c625c",
+    "size": 8384,
     "filename": "data-repository/test/css/variant-b/forms.css",
-    "last_check": "2026-12-08 04:36:02"
+    "last_check": "2026-12-08 19:20:00"
   },
   "https://l-ttelegram.stel.com/css/forms.css": {
     "hash": "07a31ed3bcb77fc0eee09015063a831956812dfcd7e77b443125b803606c625c",
@@ -2706,10 +2706,10 @@
     "last_check": "2026-12-08 11:57:36"
   },
   "https://b-ttelegram.stel.com/js/forms.js": {
-    "hash": "b0ce107edbafab18ef87c263bfbbd984c144d861064040dc0d7c45a12b20e17d",
-    "size": 25597,
+    "hash": "1903b2c2d30126f1355f4aee3e198dd7d747d5386a0791027caa9291c1ead9d1",
+    "size": 28631,
     "filename": "data-repository/test/js/variant-b/forms.js",
-    "last_check": "2026-12-08 04:36:02"
+    "last_check": "2026-12-08 19:20:00"
   },
   "https://l-ttelegram.stel.com/js/forms.js": {
     "hash": "1903b2c2d30126f1355f4aee3e198dd7d747d5386a0791027caa9291c1ead9d1",
