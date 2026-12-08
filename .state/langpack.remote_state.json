@@ -606,11 +606,11 @@
     "version": 23401361
   },
   "method:langpack.getLangPack@ios/nb": {
-    "hash": "9372c2ffee08a9976660afb359c6f5a55878e1687dab4d70a681eb29f898b90c",
-    "size": 1902581,
+    "hash": "b00ae8f5077d369ccac7b18aacfe843865e6308ff504af5901c7872fed4d3215",
+    "size": 1902558,
     "filename": "langpack/ios/lang/nb/getLangPack.json",
-    "last_check": "2026-12-08 13:04:05",
-    "version": 23407330
+    "last_check": "2026-12-08 13:19:37",
+    "version": 23407415
   },
   "method:langpack.getLangPack@ios/nl": {
     "hash": "105be42c78d726d87c36d266a06f40217535925e376f46985bd8ed5e66a992c9",
