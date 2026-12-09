@@ -12,16 +12,16 @@
     "last_check": "2026-12-09 13:48:52"
   },
   "https://a-twebappcontent.stel.com/stickers": {
-    "hash": "6a4d77d3a598f055a2f7dfba0353078cff47b06b78e1a688b03b14b36090da27",
+    "hash": "b81acd1bb7626abc044a4a09304287b2ade54484e70de1ab6c177badf4d37c97",
     "size": 2715,
     "filename": "data-repository/test/html/variant-a/stickers.html",
-    "last_check": "2026-12-09 13:35:05"
+    "last_check": "2026-12-09 14:22:00"
   },
   "https://a-twebappcontent.stel.com/botfather": {
-    "hash": "d1e65d51c1f2b4796e03de5198454f8fe625bbab2af5265bfaa246e26a942abd",
+    "hash": "2e8a8a47ded2b4920bccb2b63ddc31201735e211aa85e10fd2f3f53f41923a5f",
     "size": 3269,
     "filename": "data-repository/test/html/variant-a/botfather.html",
-    "last_check": "2026-12-09 13:35:05"
+    "last_check": "2026-12-09 14:22:00"
   },
   "https://a-twebappbugs.stel.com/js/webapp-common.js": {
     "hash": "04a929d901a32d71140ce4b7757b122933b76f4551ebca7528f37760001d6570",
@@ -816,10 +816,10 @@
     "last_check": "2026-12-08 17:00:27"
   },
   "https://a-twebappcontent.stel.com/premiumbot": {
-    "hash": "03a42d20421d45f2e864bc4d351dd9c5cc8f269457b9f0ee9e92ddcb2e1a0ca1",
+    "hash": "ac655ac4a63fe12992def6a375550ba3198c7b7c736eb459d50ea1ed9a0c80d0",
     "size": 2661,
     "filename": "data-repository/test/html/variant-a/premiumbot.html",
-    "last_check": "2026-12-09 13:35:05"
+    "last_check": "2026-12-09 14:22:00"
   },
   "https://y-twebappcontent.stel.com/premiumbot": {
     "hash": "2f63b06a40713f063390812059f4e904a06f39519598917ac8cab437967b7b71",
@@ -2412,10 +2412,10 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "a8fb55a29332739207972f91f4e93cac7df1aaaddb0cc75d64ddce4e9b3d4ba0",
-    "size": 258594,
+    "hash": "aa79a28df77b932fcca49c93735a23ad9340a8313d57d7288357b204c6eeea11",
+    "size": 258662,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-12-09 13:48:52"
+    "last_check": "2026-12-09 14:22:00"
   },
   "https://a-tpromote.stel.com/css/promote.css": {
     "hash": "9d185e8b19e79ff3045b06775e58164603d9720164a19d7225628ed45908e2ac",
