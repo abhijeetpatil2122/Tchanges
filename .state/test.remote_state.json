@@ -138,10 +138,10 @@
     "last_check": "2026-10-28 19:31:33"
   },
   "https://i-twebappcontent.stel.com/js/main-aj.js": {
-    "hash": "230c2cf39277831fdba567e85231c4213809eed6bd5327f3b734d35c1d13c682",
-    "size": 39685,
+    "hash": "a6ec3afe3866be823b4e8da6eb3fe99c5ce9861c4364cb5ae0dcaea98f83e984",
+    "size": 39725,
     "filename": "data-repository/test/js/variant-i/main-aj.js",
-    "last_check": "2026-10-09 21:52:56"
+    "last_check": "2026-12-09 23:06:41"
   },
   "https://i-twebappcontent.stel.com/js/botfather.js": {
     "hash": "6277d160530a41572da196791bca0bdce32639032a04babf7cff436dbfb8c025",
@@ -2460,16 +2460,16 @@
     "last_check": "2026-12-08 13:19:04"
   },
   "https://i-tpromote.stel.com/css/promote.css": {
-    "hash": "87943617ed89cc68c6cfe1b3235837b466cd5e754018df46d2cbee5a70469f55",
-    "size": 206669,
+    "hash": "9d185e8b19e79ff3045b06775e58164603d9720164a19d7225628ed45908e2ac",
+    "size": 206834,
     "filename": "data-repository/test/css/variant-i/promote.css",
-    "last_check": "2026-12-08 14:29:15"
+    "last_check": "2026-12-09 23:06:41"
   },
   "https://i-tpromote.stel.com/js/promote.js": {
-    "hash": "718281b60bd619434b2060c180bca95d3ac0f19fce11a78c0a849dc4ac30ce74",
-    "size": 252961,
+    "hash": "aa79a28df77b932fcca49c93735a23ad9340a8313d57d7288357b204c6eeea11",
+    "size": 258662,
     "filename": "data-repository/test/js/variant-i/promote.js",
-    "last_check": "2026-12-08 15:06:35"
+    "last_check": "2026-12-09 23:06:41"
   },
   "https://b-tpromote.stel.com/js/promote.js": {
     "hash": "718281b60bd619434b2060c180bca95d3ac0f19fce11a78c0a849dc4ac30ce74",
@@ -3078,10 +3078,10 @@
     "last_check": "2026-12-08 14:29:15"
   },
   "https://i-ttelegram.stel.com/js/forms.js": {
-    "hash": "1903b2c2d30126f1355f4aee3e198dd7d747d5386a0791027caa9291c1ead9d1",
-    "size": 28631,
+    "hash": "26b23b75901c4f13ee12ddb5aa1a53f2257f0d20e33da5cbc6bad58f6ae600b4",
+    "size": 30205,
     "filename": "data-repository/test/js/variant-i/forms.js",
-    "last_check": "2026-12-08 14:29:15"
+    "last_check": "2026-12-09 23:06:41"
   },
   "https://i-ttelegram.stel.com/js/turnstile.js": {
     "hash": "ed1ab6477398709beef5ce516972020b528bee90a91eb7f4930b780e6a722a72",
