@@ -744,10 +744,10 @@
     "last_check": "2026-12-08 11:57:16"
   },
   "https://telegram.org/js/forms.js": {
-    "hash": "1903b2c2d30126f1355f4aee3e198dd7d747d5386a0791027caa9291c1ead9d1",
-    "size": 28631,
+    "hash": "26b23b75901c4f13ee12ddb5aa1a53f2257f0d20e33da5cbc6bad58f6ae600b4",
+    "size": 30205,
     "filename": "data-repository/production/js/forms.js",
-    "last_check": "2026-12-08 11:57:16"
+    "last_check": "2026-12-09 11:05:11"
   },
   "https://telegram.org/js/turnstile.js": {
     "hash": "ed1ab6477398709beef5ce516972020b528bee90a91eb7f4930b780e6a722a72",
