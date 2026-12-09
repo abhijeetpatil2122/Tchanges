@@ -1233,11 +1233,11 @@
     "version": 413045
   },
   "method:langpack.getLangPack@weba/ro": {
-    "hash": "269213778f72b1f68a3763dc03d89866aeb1f91e3dcafccdba5908e82436a295",
-    "size": 697368,
+    "hash": "727179cbd13b770791964b7660d662bae7cb6b49846ccde4b6a2ffc9a3ef548e",
+    "size": 697776,
     "filename": "langpack/weba/lang/ro/getLangPack.json",
-    "last_check": "2026-12-08 16:15:21",
-    "version": 413554
+    "last_check": "2026-12-09 16:08:17",
+    "version": 413999
   },
   "method:langpack.getLangPack@weba/ru": {
     "hash": "44e0e39a32627409b8675719be1a90baf306bf15475a696f8f83781e4c1062a5",
