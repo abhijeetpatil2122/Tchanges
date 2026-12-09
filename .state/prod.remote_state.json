@@ -684,10 +684,10 @@
     "last_check": "2026-12-09 13:21:09"
   },
   "https://ads.telegram.org/js/promote.js": {
-    "hash": "a8fb55a29332739207972f91f4e93cac7df1aaaddb0cc75d64ddce4e9b3d4ba0",
-    "size": 258594,
+    "hash": "aa79a28df77b932fcca49c93735a23ad9340a8313d57d7288357b204c6eeea11",
+    "size": 258662,
     "filename": "data-repository/production/js/promote.js",
-    "last_check": "2026-12-09 13:21:09"
+    "last_check": "2026-12-09 13:33:27"
   },
   "https://cloud.telegram.org/capabilities": {
     "hash": "8b4bd8e91afb0a3ff8b7576399d07e327e9df6da5f4317bde275336da33b0d9d",
