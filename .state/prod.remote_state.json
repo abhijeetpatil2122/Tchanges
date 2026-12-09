@@ -12,10 +12,10 @@
     "last_check": "2026-10-28 19:31:28"
   },
   "https://webappcontent.telegram.org/js/main-aj.js": {
-    "hash": "230c2cf39277831fdba567e85231c4213809eed6bd5327f3b734d35c1d13c682",
-    "size": 39685,
+    "hash": "a6ec3afe3866be823b4e8da6eb3fe99c5ce9861c4364cb5ae0dcaea98f83e984",
+    "size": 39725,
     "filename": "data-repository/production/js/main-aj.js",
-    "last_check": "2026-10-09 21:17:40"
+    "last_check": "2026-12-09 13:21:09"
   },
   "https://webappinternal.telegram.org/stickers": {
     "hash": "78618326d4fd2963a36926c7199dee0744306ae1e73d3149a81d354227f32775",
@@ -678,16 +678,16 @@
     "last_check": "2026-11-26 12:59:22"
   },
   "https://ads.telegram.org/css/promote.css": {
-    "hash": "87943617ed89cc68c6cfe1b3235837b466cd5e754018df46d2cbee5a70469f55",
-    "size": 206669,
+    "hash": "9f9afe3fbb45a021786e27ee0b10b4c9b180bc7d7d4349a607286173b4eab3f6",
+    "size": 206831,
     "filename": "data-repository/production/css/promote.css",
-    "last_check": "2026-12-08 12:42:43"
+    "last_check": "2026-12-09 13:21:09"
   },
   "https://ads.telegram.org/js/promote.js": {
-    "hash": "718281b60bd619434b2060c180bca95d3ac0f19fce11a78c0a849dc4ac30ce74",
-    "size": 252961,
+    "hash": "a8fb55a29332739207972f91f4e93cac7df1aaaddb0cc75d64ddce4e9b3d4ba0",
+    "size": 258594,
     "filename": "data-repository/production/js/promote.js",
-    "last_check": "2026-12-08 14:40:54"
+    "last_check": "2026-12-09 13:21:09"
   },
   "https://cloud.telegram.org/capabilities": {
     "hash": "8b4bd8e91afb0a3ff8b7576399d07e327e9df6da5f4317bde275336da33b0d9d",
