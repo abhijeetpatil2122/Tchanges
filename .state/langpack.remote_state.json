@@ -940,11 +940,11 @@
     "version": 6381558
   },
   "method:langpack.getLangPack@tdesktop/fi": {
-    "hash": "c0bc0d630e59a4f6aa9db9299818cbca4ad5c5865f6253a2f325e6db46f1c91c",
-    "size": 1400001,
+    "hash": "96d364f94a23f06c6986c54b2dd2a5ae4626da3ba77316d52664ba644a257f3b",
+    "size": 1403867,
     "filename": "langpack/tdesktop/lang/fi/getLangPack.json",
-    "last_check": "2026-12-09 08:24:59",
-    "version": 6421039
+    "last_check": "2026-12-09 08:49:16",
+    "version": 6421075
   },
   "method:langpack.getLangPack@tdesktop/fr": {
     "hash": "5a9416bad91470833f3aa24f7bc92b9a31a2dce2533f5a05a58bc56e2917f258",
