@@ -2412,10 +2412,10 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "aa79a28df77b932fcca49c93735a23ad9340a8313d57d7288357b204c6eeea11",
-    "size": 258662,
+    "hash": "4d6c47dadf060600c54e86b02d9e07d01845eeb8e1319d473879368cfc05cc1c",
+    "size": 261654,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-12-10 10:18:53"
+    "last_check": "2026-12-10 10:24:38"
   },
   "https://a-tpromote.stel.com/css/promote.css": {
     "hash": "9d185e8b19e79ff3045b06775e58164603d9720164a19d7225628ed45908e2ac",
@@ -2496,10 +2496,10 @@
     "last_check": "2026-12-04 09:10:48"
   },
   "https://a-twebappcontent.stel.com/js/health.js": {
-    "hash": "e5210d0bfa1a9537f64aea3cc95f9860421d2b881741018a7610b04fcd39cf05",
-    "size": 35121,
+    "hash": "5019fee7ca9050b4ece2a6088c4b7ae19ff5c19455251603f899492bcc83379b",
+    "size": 34914,
     "filename": "data-repository/test/js/variant-a/health.js",
-    "last_check": "2026-12-10 10:18:53"
+    "last_check": "2026-12-10 10:24:38"
   },
   "https://b-twebappcontent.stel.com/css/botfather.css": {
     "hash": "1f8ad3b8ad0a4db493544f12d3c7b03e0cd9277a8bcb4a9850682be6c71893ab",
