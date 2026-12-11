@@ -108,23 +108,23 @@ FORBIDDEN_FILES = {
 
 CONTENT_PATTERNS = [
     (re.compile(r"<time[^>]*>.*?</time>", re.IGNORECASE), ""),
-    (re.compile(r"\?hash=[a-z0-9]+", re.IGNORECASE), "?hash=xieworld_vf"),
+    (re.compile(r"\?hash=[a-z0-9]+", re.IGNORECASE), "?hash=BotApiNews"),
     # Fragment privacy.html and terms.html embed a live TON rate and a per-request
     # wallet proof nonce. Normalize both before comparing snapshots so rate/proof
     # rotation does not produce a false page-change notification.
-    (re.compile(r'"tonRate"\s*:\s*"?[.0-9]+"?'), '"tonRate":"xieworld_vf"'),
-    (re.compile(r'"ton_proof"\s*:\s*"[0-9a-fA-F]*"'), '"ton_proof":"xieworld_vf"'),
-    (re.compile(r'apk\?token=.*?"'), 'apk?token=xieworld_vf"'),
+    (re.compile(r'"tonRate"\s*:\s*"?[.0-9]+"?'), '"tonRate":"BotApiNews"'),
+    (re.compile(r'"ton_proof"\s*:\s*"[0-9a-fA-F]*"'), '"ton_proof":"BotApiNews"'),
+    (re.compile(r'apk\?token=.*?"'), 'apk?token=BotApiNews"'),
     (
         re.compile(r"passport_ssid=[a-z0-9]+_[a-z0-9]+_[a-z0-9]+"),
-        "passport_ssid=xieworld_vf",
+        "passport_ssid=BotApiNews",
     ),
-    (re.compile(r'"nonce":"[a-z0-9]+_[a-z0-9]+_[a-z0-9]+'), '"nonce":"xieworld_vf"'),
+    (re.compile(r'"nonce":"[a-z0-9]+_[a-z0-9]+_[a-z0-9]+'), '"nonce":"BotApiNews"'),
     (re.compile(r"\d+\.\d+:8888;"), "X.X:8888;"),
     (re.compile(r'<div class="tr-value-suggestion">.*?</div>', re.DOTALL), ""),
-    (re.compile(r";sig=(.*?);"), ";sig=xieworld_vf;"),
-    (re.compile(r";se=(.*?);"), ";se=xieworld_vf;"),
-    (re.compile(r"Main\.init\('[a-z0-9]+'\)"), "Main.init('xieworld_vf')"),
+    (re.compile(r";sig=(.*?);"), ";sig=BotApiNews;"),
+    (re.compile(r";se=(.*?);"), ";se=BotApiNews;"),
+    (re.compile(r"Main\.init\('[a-z0-9]+'\)"), "Main.init('BotApiNews')"),
 ]
 
 VERSION_SUFFIX_RE = re.compile(r"(\?)(\d+)_\d+")
