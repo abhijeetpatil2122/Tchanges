@@ -655,11 +655,11 @@
     "version": 23085336
   },
   "method:langpack.getLangPack@ios/sr": {
-    "hash": "2fbc8e24f54baa39964058b433dde2ca50b576e6e9b615b28c22bbec820d9ac3",
-    "size": 2245940,
+    "hash": "0bda80b060423c312dc9e65716dc8f6ac259836db59d70b6bccafb3d21ee8481",
+    "size": 2252524,
     "filename": "langpack/ios/lang/sr/getLangPack.json",
-    "last_check": "2026-12-09 02:04:54",
-    "version": 23415381
+    "last_check": "2026-12-11 19:55:07",
+    "version": 23489213
   },
   "method:langpack.getLangPack@ios/sv": {
     "hash": "51905383e4cb4865f7dfea2cd39ddd4bedaeb14b60d858ecf4c8e76d1cd9aa78",
