@@ -2,12 +2,12 @@
 """Secret loading: process environment (.env / process environment) > local_secrets.py > default.
 
 Priority order:
-  1. process environment variables (не затираются .env);
+  1. process environment variables (existing values are not overwritten by .env);
   2. the .env file (loaded automatically);
   3. local local_secrets.py fallback (not committed);
   4. default.
 
-.env не коммитится — см. .gitignore; в git попадает только .env.example.
+.env is not committed (see .gitignore); only .env.example is tracked by Git.
 """
 import os
 from pathlib import Path
@@ -17,10 +17,10 @@ _BASE_DIR = Path(__file__).resolve().parent
 
 
 def _load_dotenv(path: Path) -> None:
-    """Минимальный .env-парсер: KEY=VALUE, без внешних зависимостей.
+    """Minimal .env parser: KEY=VALUE, with no external dependencies.
 
-    Уже заданные переменные окружения не перезаписываются — реальные
-    env-переменные процесса всегда имеют приоритет над файлом.
+    Existing environment variables are not overwritten — process-level
+    environment variables always take precedence over the file.
     """
     try:
         text = path.read_text(encoding="utf-8")
