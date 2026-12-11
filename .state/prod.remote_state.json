@@ -36,22 +36,22 @@
     "last_check": "2026-12-11 07:58:18"
   },
   "https://ads.telegram.org": {
-    "hash": "5202081af1a4919691584e8a7361e77cff762edc4d0956eddd0ebe1b848f0d83",
+    "hash": "2d29d1f7f8412be96e49b2289506725fadfccf1683c8f7b4b1ea1ef81f1c6dc4",
     "size": 12188,
     "filename": "data-repository/production/html/ads.html",
-    "last_check": "2026-12-11 07:58:18"
+    "last_check": "2026-12-11 10:17:30"
   },
   "https://ads.telegram.org/tos": {
-    "hash": "a38081eb06dee277d8118a0021c6989754240c036aef20a5345f2793e654f793",
+    "hash": "218096d43ea9fa630c406f9bde1142e7ed2ff5dd3c1d29211682a24ffb405134",
     "size": 37710,
     "filename": "data-repository/production/html/ads_tos.html",
-    "last_check": "2026-12-11 07:58:18"
+    "last_check": "2026-12-11 10:17:30"
   },
   "https://ads.telegram.org/guidelines": {
-    "hash": "1279527c1bc0353f9e6253cdfbcc6edd75e3fb83d834d452b8829b6027b62494",
+    "hash": "0273d7443d0a11fab6c3a9fb5544c232129e312523bb234cd79253def9c0e25e",
     "size": 30472,
     "filename": "data-repository/production/html/ads-guidelines.html",
-    "last_check": "2026-12-11 07:58:18"
+    "last_check": "2026-12-11 10:17:30"
   },
   "https://comments.app": {
     "hash": "3f195ed55f9433ecdfe706d5a8e4e70bd8bc1720ed57cf7378bafb5b1e0fa744",
