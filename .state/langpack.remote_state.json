@@ -634,11 +634,11 @@
     "version": 23486035
   },
   "method:langpack.getLangPack@ios/ro": {
-    "hash": "4308397f3745585d738f95b1571531cb325afb97630467fb0436596f93bf36a4",
-    "size": 1966326,
+    "hash": "f664cf5d8ffc70e67c54b1e93578a49458b46fefb18b967f4ae5be91a1d13b65",
+    "size": 1971935,
     "filename": "langpack/ios/lang/ro/getLangPack.json",
-    "last_check": "2026-12-09 16:39:10",
-    "version": 23463708
+    "last_check": "2026-12-11 21:26:08",
+    "version": 23489664
   },
   "method:langpack.getLangPack@ios/ru": {
     "hash": "e8af9f3eca6e54ec404087ce05a88404f734483292e7afb4ec64d91cb325562b",
