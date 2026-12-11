@@ -45,7 +45,7 @@ API_HASH = secret("TELEGRAM_API_HASH")
 
 
 def build_client(env: str) -> Client:
-    """Собирает pyrogram.Client под выбранное окружение."""
+    """Builds a pyrogram.Client for the selected environment."""
     tg_api_config = CONFIG["telegram_api"]
 
     test_mode = env == "test"
