@@ -642,10 +642,10 @@
     "last_check": "2026-11-26 07:22:59"
   },
   "method:help.getPremiumPromo": {
-    "hash": "3b6cc3a6a6f8e8afb666e4f08d090cbd7e8148e713152fccee6f5823bae12ef2",
-    "size": 43420,
-    "filename": "data-repository/production/json/help.getPremiumPromo.json",
-    "last_check": "2026-11-26 07:22:59"
+    "hash": "27a1047ca7a11927ab54663958aa522fc49e1e63cf03aa81364c4002142243dd",
+    "size": 43513,
+    "filename": "data-repository/production/config/help.getPremiumPromo.json",
+    "last_check": "2026-12-11 08:01:32"
   },
   "method:messages.getTranscriptionModels": {
     "hash": "dda1ed5345489b3a098cd6ecb1f1fae4697bf3c772e813af6cb404c829acf629",
