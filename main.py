@@ -2940,7 +2940,7 @@ def _git_prev_context(
         names = ", ".join(group_files)
 
         if prev_hash is None:
-            blocks.append(f"файлы {names} — раньше не менялись, это новые файлы")
+            blocks.append(f"files {names} have not changed before; these are new files")
             continue
 
         show = run(
@@ -2957,7 +2957,7 @@ def _git_prev_context(
         )
         if show is None or show.returncode != 0 or not show.stdout.strip():
             blocks.append(
-                f"файлы {names} — прошлый коммит {prev_hash[:12]} показать не удалось"
+                f"could not display the previous commit {prev_hash[:12]} for files {names}"
             )
             continue
 
@@ -2969,7 +2969,7 @@ def _git_prev_context(
 
         cached = _AI_SUMMARY_CACHE.get(f"{env}:{prev_hash}")
         block = (
-            f"файлы {names}\n"
+            f"files {names}\n"
             f"last commit that changed them:\n{patch}"
         )
         if cached:
@@ -4325,7 +4325,7 @@ async def main():
         except asyncio.TimeoutError:
             print(
                 f"[watchdog] Cycle did not finish within "
-                f"{CONFIG['cycle_timeout_seconds'] // 60} мин → restarting process"
+                f"{CONFIG['cycle_timeout_seconds'] // 60} minutes → restarting process"
             )
             os._exit(0)
 
