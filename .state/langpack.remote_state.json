@@ -627,11 +627,11 @@
     "version": 23411048
   },
   "method:langpack.getLangPack@ios/pt-br": {
-    "hash": "3b3cda8e9811f3bb998f541d9cc2eda13b3bb62b2ae80d3f7539ea533e381f05",
-    "size": 1914634,
+    "hash": "7c3ccad59ddfbe93fa722c879acd51afa3c4be40c76126d2c4e2b31cc60622b4",
+    "size": 1920169,
     "filename": "langpack/ios/lang/pt-br/getLangPack.json",
-    "last_check": "2026-12-09 22:38:53",
-    "version": 23465781
+    "last_check": "2026-12-11 17:30:46",
+    "version": 23486035
   },
   "method:langpack.getLangPack@ios/ro": {
     "hash": "4308397f3745585d738f95b1571531cb325afb97630467fb0436596f93bf36a4",
