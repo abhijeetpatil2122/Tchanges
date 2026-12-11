@@ -886,7 +886,7 @@ TELEGRAM_CONFIG_VOLATILE_FIELDS = ("date", "expires")
 TELEGRAM_USER_PERSONAL_FIELDS = ("phone",)
 
 # Пометка-заглушка для полей, которые чекер намеренно не отслеживает/не сохраняет.
-TELEGRAM_REDACTED_NOTE = "[не отслеживается чекером в целях безопасности]"
+TELEGRAM_REDACTED_NOTE = "[not tracked or stored by the checker for security reasons]"
 
 
 def _scrub_personal(value):
@@ -2052,7 +2052,7 @@ async def process_langpack_environment(
 
             if proc.returncode != 0:
                 print(
-                    f"[{env}] langpack worker вернул код {proc.returncode} "
+                    f"[{env}] langpack worker exited with code {proc.returncode} "
                     f"for {lp}: {stderr_bytes.decode(errors='replace')}"
                 )
                 return None
@@ -2964,16 +2964,16 @@ def _git_prev_context(
         patch = show.stdout.strip()
         room = min(limit - total, per_file_limit)
         if len(patch) > room:
-            patch = patch[:room] + "\n\n[diff обрезан по лимиту]"
+            patch = patch[:room] + "\n\n[diff truncated at the configured limit]"
         total += len(patch)
 
         cached = _AI_SUMMARY_CACHE.get(f"{env}:{prev_hash}")
         block = (
             f"файлы {names}\n"
-            f"последний коммит, где они менялись:\n{patch}"
+            f"last commit that changed them:\n{patch}"
         )
         if cached:
-            block += f"\nсводка того коммита: {cached}"
+            block += f"\nsummary of that commit: {cached}"
         blocks.append(block)
 
     return "\n\n".join(blocks)
@@ -3025,9 +3025,9 @@ def _subdomain_state(env: str, changed_files: List[str]) -> str:
         groups = "; ".join(
             "+".join(sorted(prefs)) for _, prefs in sorted(hashes.items())
         )
-        line = f"{base} — обновлён на {updated}; копии сейчас: {groups}"
+        line = f"{base} — updated in {updated}; current copies: {groups}"
         if missing:
-            line += f"; нет файлов: {', '.join(sorted(missing))}"
+            line += f"; missing files: {', '.join(sorted(missing))}"
         lines.append(line)
     return "\n".join(lines)
 
@@ -3096,7 +3096,7 @@ def _compress_file_section(
                 (l[:w] + "…") if len(l) > w else l for l in items[:n]
             )
             if len(items) > n:
-                body += f"\n...ещё {len(items) - n} изменённых строк"
+                body += f"\n...and {len(items) - n} more changed lines"
             return body
 
         return (
@@ -3108,7 +3108,7 @@ def _compress_file_section(
 
     if len(section) <= budget:
         return section
-    return section[:budget] + f"\n...[файл обрезан, был {len(section)}B]"
+    return section[:budget] + f"\n...[file truncated; original size: {len(section)}B]"
 
 
 def _section_content_key(section: str) -> str:
@@ -3160,10 +3160,10 @@ def _structural_compress_diff(diff: str, total_budget: int = 120000) -> str:
         if len(keys) == 1 and len(items) > 1:
             parts.append(
                 _compress_file_section(items[0][0], items[0][1], per)
-                + f"\n  [та же правка на поддоменах: {', '.join(prefixes)}]"
+                + f"\n  [same change across subdomains: {', '.join(prefixes)}]"
             )
         else:
-            parts.append(f"=== {base} — расходится по поддоменам ===")
+            parts.append(f"=== {base} — differs across subdomains ===")
             for name, section in items:
                 parts.append(
                     _compress_file_section(name, section, max(2000, per // 2))
@@ -3232,7 +3232,7 @@ def _compress_diff_for_ai(diff: str) -> str:
         out = _structural_compress_diff(diff, total_budget=budget)
 
     if len(out) > hard:
-        out = out[:hard] + "\n\n[сжатый diff всё ещё обрезан по hard-лимиту]"
+        out = out[:hard] + "\n\n[compressed diff is still truncated at the hard limit]"
     return out
 
 def _parse_ai_summary_points(raw: str) -> List[str]:
@@ -3913,7 +3913,7 @@ def _git_commit_unlocked(env: str) -> Optional[tuple]:
         commit_hash = git("rev-parse", "HEAD").stdout.strip()
 
         print(
-            f"[{env}] Successfully committed and pushed {len(all_changed)} файлов. Commit: {commit_hash}"
+            f"[{env}] Successfully committed and pushed {len(all_changed)} files. Commit: {commit_hash}"
         )
 
         has_new_files = bool(new_files)
@@ -3953,7 +3953,7 @@ async def run_langpack_cycle() -> None:
         )
     except asyncio.TimeoutError:
         print(
-            f"[{env}] Цикл не завершился за "
+            f"[{env}] Cycle did not finish within "
             f"{CONFIG['langpack_cycle_timeout_seconds']}s; skipping"
         )
         return
@@ -3969,7 +3969,7 @@ async def run_langpack_cycle() -> None:
         return
     if not changed:
         print(
-            f"[{env}] Скачиваний нет, но в репо есть незакоммиченные "
+            f"[{env}] No downloads, but the repository has uncommitted "
             f"changes; creating the pending commit"
         )
 
@@ -4097,7 +4097,7 @@ async def main():
     print("Monitoring started through Tor" if use_tor else "Monitoring started without Tor")
     print(f"Resource check interval: {CONFIG['check_interval_seconds'] // 60} min")
     print(
-        f"Language-pack check interval: {CONFIG['langpack_interval_seconds']} с "
+        f"Language-pack check interval: {CONFIG['langpack_interval_seconds']} seconds "
         f"(concurrency {CONFIG['langpack_concurrency']})"
     )
     print(f"Max concurrent requests: {CONFIG['max_concurrent_requests']}\n")
@@ -4162,8 +4162,8 @@ async def main():
         limit = CONFIG["max_rss_mb"]
         if rss > limit:
             print(
-                f"[watchdog] RSS {rss:.0f} МБ > лимита {limit} МБ ({reason}) "
-                f"→ рестарт процесса"
+                f"[watchdog] RSS {rss:.0f} MB > limit {limit} MB ({reason}) "
+                f"→ restarting process"
             )
             os._exit(0)
 
@@ -4202,7 +4202,7 @@ async def main():
                 continue
             if not files:
                 print(
-                    f"[{env}] Скачиваний нет, но в репо есть незакоммиченные "
+                    f"[{env}] No downloads, but the repository has uncommitted "
                     f"changes; creating the pending commit"
                 )
 
@@ -4303,13 +4303,13 @@ async def main():
                     top = snapshot.compare_to(prev_snapshot, "lineno")[:6]
                     for stat in top:
                         print(
-                            f"[mem] {stat.size_diff / 1024 / 1024:+.2f} МБ "
+                            f"[mem] {stat.size_diff / 1024 / 1024:+.2f} MB "
                             f"({stat.count_diff:+d} blocks) | {stat.traceback[0]}"
                         )
                 prev_snapshot = snapshot
             except Exception as e:
                 print(f"[mem] tracemalloc error: {e}")
-        self_restart_if_bloated("после цикла")
+        self_restart_if_bloated("after cycle")
 
     # Языковые пакеты крутятся отдельной задачей: свой интервал, свой
     # репозиторий, свой таймаут. Ресурсный цикл им больше не мешает.
@@ -4324,8 +4324,8 @@ async def main():
             await asyncio.wait_for(run_cycle(), timeout=CONFIG["cycle_timeout_seconds"])
         except asyncio.TimeoutError:
             print(
-                f"[watchdog] Цикл не завершился за "
-                f"{CONFIG['cycle_timeout_seconds'] // 60} мин → рестарт процесса"
+                f"[watchdog] Cycle did not finish within "
+                f"{CONFIG['cycle_timeout_seconds'] // 60} мин → restarting process"
             )
             os._exit(0)
 
