@@ -901,11 +901,11 @@ if __name__ == "__main__":
         self.assertTrue(changed_first)
         self.assertTrue(changed_second)
         self.assertEqual(normalized_first, normalized_second)
-        self.assertIn('"tonRate":"xieworld_vf"', normalized_first)
-        self.assertIn('"ton_proof":"xieworld_vf"', normalized_first)
+        self.assertIn('"tonRate":"BotApiNews"', normalized_first)
+        self.assertIn('"ton_proof":"BotApiNews"', normalized_first)
 
     def test_fragment_ton_rate_string_value_is_normalized(self):
         html = '<script>{"tonRate":"0.99050236166832"}</script>'
         normalized, changed = main.normalize_content(html, True)
         self.assertTrue(changed)
-        self.assertIn('"tonRate":"xieworld_vf"', normalized)
+        self.assertIn('"tonRate":"BotApiNews"', normalized)
