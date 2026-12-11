@@ -4,7 +4,7 @@ A Telegram resource and MTProto change monitor based on the original checker by 
 
 The customized version keeps the original detection mechanisms while adapting the project for our workflow:
 
-- English-language project documentation and resource-list comments; existing checker messages and behavior are left unchanged.
+- English-language checker messages, project documentation, and resource-list comments; checker behavior remains unchanged.
 - One common Git repository for production, test, and language-pack data.
 - GitHub Actions for scheduled execution instead of a permanent VPS process.
 - Production and test detection, with all notifications sent only through the production bot to one configurable production channel.

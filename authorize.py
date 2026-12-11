@@ -2,19 +2,19 @@
 """
 Authorize Pyrogram sessions for main.py on production and test.
 
-main.py использует pyrogram и создаёт клиент с настройками из
-CONFIG["telegram_api"]: api_id/api_hash, имя сессии f"{prefix}-{env}"
+main.py uses Pyrogram and creates a client with settings from
+CONFIG["telegram_api"]: api_id/api_hash, session name f"{prefix}-{env}"
 (.telegram-method-checker-<env>), test_mode=(env=="test"), workdir=BASE_DIR.
 
-Этот скрипт логинит соответствующую сессию интерактивно (телефон → код → 2FA)
-и сохраняет её в тот же .session файл, что использует main.py.
+This script interactively authorizes the selected session (phone number → code → 2FA)
+and saves it to the same .session file used by main.py.
 
-Примеры:
-    python3 authorize.py --env test     # тестовый DC
+Examples:
+    python3 authorize.py --env test     # test DC
     python3 authorize.py --env prod     # production network
-    python3 authorize.py --env both     # обе по очереди
+    python3 authorize.py --env both     # both, one after the other
 
-    # сразу передать номер (иначе спросит интерактивно)
+    # pass the phone number directly (otherwise it will be prompted interactively)
     python3 authorize.py --env prod --phone +7XXXXXXXXXX
 """
 
@@ -45,7 +45,7 @@ API_HASH = secret("TELEGRAM_API_HASH")
 
 
 def build_client(env: str) -> Client:
-    """Собирает pyrogram.Client под выбранное окружение."""
+    """Builds a pyrogram.Client for the selected environment."""
     tg_api_config = CONFIG["telegram_api"]
 
     test_mode = env == "test"
@@ -83,7 +83,7 @@ async def authorize_env(env: str, phone: str | None) -> None:
         await client.disconnect()
         return
     except pyrogram.errors.RPCError:
-        pass  # не авторизованы → логинимся
+        pass  # not authorized → start authorization
 
     if not phone:
         phone = input(f"[{env}] Phone number (+7XXXXXXXXXX): ").strip()
@@ -137,7 +137,7 @@ async def authorize_env(env: str, phone: str | None) -> None:
 
 def parse_args():
     parser = argparse.ArgumentParser(
-        description="Авторизация Pyrogram-сессий main.py на проде и тесте."
+        description="Authorize Pyrogram sessions for main.py on production and test."
     )
     parser.add_argument(
         "--env",
@@ -148,7 +148,7 @@ def parse_args():
     parser.add_argument(
         "--phone",
         default=None,
-        help="Phone number. Если не указан — спросит интерактивно.",
+        help="Phone number. If omitted, it will be prompted interactively.",
     )
     return parser.parse_args()
 
