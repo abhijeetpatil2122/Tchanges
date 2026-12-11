@@ -45,7 +45,7 @@ Language packs are tracked with Telegram's langpack API. Existing versions use `
 
 All generated data is stored in one repository:
 
-~~~
+```
 data-repository/
 ├── production/
 ├── test/
@@ -55,7 +55,7 @@ data-repository/
 │   ├── variant-a/
 │   └── variant-y/
 └── langpacks/
-~~~
+```
 
 The exact files below these directories are produced by the existing checker logic.
 
@@ -83,21 +83,21 @@ See `.env.example` for the configuration template.
 
 Install the required Python dependencies, configure the secrets, clone the common data repository into the configured data directory, and run:
 
-~~~bash
+```bash
 python3 main.py
-~~~
+```
 
 For a single checking cycle:
 
-~~~bash
+```bash
 RESOURCE_WATCHER_RUN_ONCE=1 python3 main.py
-~~~
+```
 
 Telegram sessions can be authorized with:
 
-~~~bash
+```bash
 python3 authorize.py --env both
-~~~
+```
 
 ## GitHub Actions
 
@@ -107,7 +107,7 @@ The workflow also supports manual dispatch for notification tests and replaying 
 
 ## Design principle
 
-This project intentionally avoids unnecessary rewrites. Existing detection, normalization, state tracking, retry handling, and MTProto/LangPack behavior are preserved unless a change is required for the deployment model.
+This project intentionally avoids unnecessary rewrites. Existing detection, normalization, state tracking, retry handling, separate notification flows, and MTProto/LangPack behavior are preserved unless a change is required for the deployment model.
 
 ## Kurigram
 
