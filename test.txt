@@ -1,4 +1,4 @@
-# DiscussBot — на тесте без префикса t-, зеркало живёт на a-comments.stel.com
+# DiscussBot — test environment without the t- prefix; mirror remains at a-comments.stel.com
 method:help.getAppConfig help.getAppConfig.json
 method:help.getConfig help.getConfig.json
 method:help.getCountriesList help.getCountriesList.json
@@ -8,7 +8,7 @@ method:help.getPassportConfig help.getPassportConfig.json
 method:help.getTimezonesList help.getTimezonesList.json
 method:help.getPremiumPromo help.getPremiumPromo.json
 method:help.getPromoData help.getPromoData.json
-# langpack.* разворачиваются по всем платформам → langpack/<platform>/<метод>.json
+# langpack.* expands across all platforms → langpack/<platform>/<method>.json
 method:langpack.getLanguages
 method:langpack.getLangPack
 # Added from the synced fork (retained alongside custom-only resources):
@@ -20,7 +20,7 @@ method:messages.getTranscriptionModels messages.getTranscriptionModels.json
 # payments.getCurrencyRates
 # wallet.getBackupHolderDcs
 # payments.getOnrampProviders
-# aicompose.getTones is enabled by the pinned PyroTGFork source build.
+# aicompose.getTones is enabled by the pinned Kurigram source build.
 method:aicompose.getTones aicompose.getTones.json
 https://bugs.stel.com/css/bugtracker.css
 https://contest.stel.com/css/contest-zoo.css
