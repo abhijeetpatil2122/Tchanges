@@ -808,11 +808,11 @@
     "version": 2489735
   },
   "method:langpack.getLangPack@macos/ms": {
-    "hash": "a1290d2a86f48a9e18954d7a6103293e41d4d1db6a0445348e5f5ce61465205e",
-    "size": 1395268,
+    "hash": "c9de16b1aee8a327625d8fd007986ebd4f30859df36ac41484c6297348141feb",
+    "size": 1395389,
     "filename": "langpack/macos/lang/ms/getLangPack.json",
-    "last_check": "2026-12-11 00:34:52",
-    "version": 2536198
+    "last_check": "2026-12-11 00:38:03",
+    "version": 2536199
   },
   "method:langpack.getLangPack@macos/nb": {
     "hash": "93374efd580882e64a3352656754faf11d7653d16e21de94822735ea9be56729",
