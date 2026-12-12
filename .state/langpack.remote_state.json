@@ -1073,17 +1073,17 @@
     "version": 6430318
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "abcf06a0948853d38a66195758e3a5ef7e53f3ed183a060e591aeec03c09d39a",
+    "hash": "71001ed59d5bac1b21bec93e396452faeb9e50be70019e653a06ea5b93da7c6d",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-11 21:34:48"
+    "last_check": "2026-12-12 02:24:51"
   },
   "method:langpack.getLangPack@weba/ar": {
-    "hash": "f64cbac0b3b977431af696e953cd1d217a07c5a02c6b5d70b36085ddb61be356",
-    "size": 426225,
+    "hash": "e619b4b99c1f18f4414125bcbb7bca63eaff3928b3fb4810724def1b44fbb73f",
+    "size": 429616,
     "filename": "langpack/weba/lang/ar/getLangPack.json",
-    "last_check": "2026-12-11 21:34:48",
-    "version": 414663
+    "last_check": "2026-12-12 02:24:51",
+    "version": 442587
   },
   "method:langpack.getLangPack@weba/be": {
     "hash": "f78bfbbb49e8696390866689adde9e27a060d426d0329839366a1a7ed400d8cf",
