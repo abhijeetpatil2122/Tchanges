@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "3fe44848c4ffe8b031e133146c859c2311b477228cd89120c9eda0789c088435",
+    "hash": "7ab634cd25dbec77d431f9d4029a95487e09fdf96a384e824401f7698115f4d6",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-11 21:34:48"
+    "last_check": "2026-12-12 06:02:31"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "6997a69d5d6f58feb8d2ab92c0c08a5ac20ca3cebab1417d252083f60333a43e",
@@ -216,11 +216,11 @@
     "version": 62720825
   },
   "method:langpack.getLangPack@android/vi": {
-    "hash": "c1b0743035934b579158bafa0949e789eea0666a40dc7b112d3d3b0854a16389",
-    "size": 1709365,
+    "hash": "2ff7b8ee7ee70b897721fb1d1f420724f1afd99b36689e48e96fedb9aac7821f",
+    "size": 1711518,
     "filename": "langpack/android/lang/vi/getLangPack.json",
-    "last_check": "2026-12-11 17:33:00",
-    "version": 62883423
+    "last_check": "2026-12-12 06:02:31",
+    "version": 62888311
   },
   "method:langpack.getLangPack@android/zh-hans": {
     "hash": "c4c213e47d968dc3766e96e7e5a4d266b2733d22fc33dab682ec93f9039e925d",
@@ -474,10 +474,10 @@
     "version": 1681216
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "7d250b3b447f8735d7df1aa4d744cf160ec26ef87496d1cef36686c068498fa4",
+    "hash": "5c121ae51aa90d5bacd8bfe708aacc53aacba42c5520cb30b2224d1d36b25667",
     "size": 22608,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-11 21:34:48"
+    "last_check": "2026-12-12 06:02:31"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "28897646cf0b9d873ad491123984b6e20ab82aed24d7905ccc546a7e93551966",
@@ -690,11 +690,11 @@
     "version": 23489097
   },
   "method:langpack.getLangPack@ios/vi": {
-    "hash": "acc47f3a535c846bbc1a30d611c2653525f9c1741e02c5097f3b38c951b449ac",
-    "size": 1832461,
+    "hash": "3a5cfab59e5126126d215e6571bde76e2a886838f404ac3601d83f4feae6cd81",
+    "size": 1834475,
     "filename": "langpack/ios/lang/vi/getLangPack.json",
-    "last_check": "2026-12-11 17:33:00",
-    "version": 23486048
+    "last_check": "2026-12-12 06:02:31",
+    "version": 23492540
   },
   "method:langpack.getLangPack@ios/zh-hans": {
     "hash": "7a49c8f58e935be5a21e362fb70601ce14262259f5401bd7e73c88b66940e0df",
