@@ -474,10 +474,10 @@
     "version": 1681216
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "b3beb67aeda30f04d887c7727c833595aceff019348e3706518f13f5c52ed0a9",
+    "hash": "290919c48d49119c3f2f3943238ea56a47522a9e743419b70b8fe2d0cf23cbd3",
     "size": 22608,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-12 08:51:11"
+    "last_check": "2026-12-12 09:15:29"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "28897646cf0b9d873ad491123984b6e20ab82aed24d7905ccc546a7e93551966",
