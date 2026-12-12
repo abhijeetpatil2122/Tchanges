@@ -125,11 +125,11 @@
     "version": 62060881
   },
   "method:langpack.getLangPack@android/ms": {
-    "hash": "2062e432edabc9294e5dd7ecda57c9980b2b02367da0582a847924059ea97e6d",
-    "size": 1667490,
+    "hash": "bc2642835bffe5e1686fac6369fe5fa81dcd1affbc4381fbaa4cee820f867762",
+    "size": 1667492,
     "filename": "langpack/android/lang/ms/getLangPack.json",
-    "last_check": "2026-12-10 20:47:47",
-    "version": 62865245
+    "last_check": "2026-12-12 23:00:42",
+    "version": 62899884
   },
   "method:langpack.getLangPack@android/nb": {
     "hash": "fa911ed83bafb0dc723a6c458da83d33c2a3722fae8f85bb6fae5c41ae7e9e62",
@@ -599,11 +599,11 @@
     "version": 22672111
   },
   "method:langpack.getLangPack@ios/ms": {
-    "hash": "8e81943d5f5cb24adfede650e32119e08f05a7f7a2939a9318eef2178dd75710",
-    "size": 1844091,
+    "hash": "55fb736ebb7fab1c93b46ed359121d776b867e020d6e827eded4f2594c4c6201",
+    "size": 1849414,
     "filename": "langpack/ios/lang/ms/getLangPack.json",
-    "last_check": "2026-12-10 20:47:47",
-    "version": 23474011
+    "last_check": "2026-12-12 23:00:42",
+    "version": 23498143
   },
   "method:langpack.getLangPack@ios/nb": {
     "hash": "b89b783a029cc580dbb44311d447fa5885b39197be25056bbeb77b4c4449c315",
@@ -989,11 +989,11 @@
     "version": 6425602
   },
   "method:langpack.getLangPack@tdesktop/ms": {
-    "hash": "7eb1f0b1932e6b5eae5e1e46dfefa61c3c1412f4bb041179a15e1c66890da4df",
-    "size": 1334593,
+    "hash": "f02d491baf5491be363a443ae4fc196fd68eb2a5ba570212e9e929ac5964b6a9",
+    "size": 1334590,
     "filename": "langpack/tdesktop/lang/ms/getLangPack.json",
-    "last_check": "2026-12-10 20:47:47",
-    "version": 6436486
+    "last_check": "2026-12-12 23:00:42",
+    "version": 6439563
   },
   "method:langpack.getLangPack@tdesktop/nb": {
     "hash": "81b8ffab940e87b83d3f6096a6f951f0a7c717e278d5cd814e3d3acbf45bd321",
