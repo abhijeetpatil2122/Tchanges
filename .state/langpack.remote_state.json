@@ -711,17 +711,17 @@
     "version": 23465162
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "d6c2108d23446ebed161269e2a0580e3e799461efd30b1d6d1756028759fe0d6",
-    "size": 8336,
+    "hash": "677210370a802635e8a929aca1593009765d57e0b032c91d2b52a0b60802f0d9",
+    "size": 8337,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-12 16:08:07"
+    "last_check": "2026-12-12 16:19:48"
   },
   "method:langpack.getLangPack@macos/be": {
-    "hash": "62b685cb2242984a1274c24ffa4a03f78ab474aeae7beabfbc8d60c958f0560f",
-    "size": 1722165,
+    "hash": "1b5f61fcd8466878d5e162910c6b6151b4c73424977e8178f911b3c91d22b3e4",
+    "size": 1766103,
     "filename": "langpack/macos/lang/be/getLangPack.json",
-    "last_check": "2026-12-06 11:18:50",
-    "version": 2525003
+    "last_check": "2026-12-12 16:19:48",
+    "version": 2608917
   },
   "method:langpack.getLangPack@macos/ca": {
     "hash": "779188914e6d6d1e7c8c40c77d781ed5ef8845f7e6865c448efa8cd10aa4c219",
@@ -1073,10 +1073,10 @@
     "version": 6430318
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "33b933706bfd5ed463da52506ec2f2b09b9e47afd7a72c2e9ae5c2f9b7ba5e0a",
+    "hash": "1ff93de2280e9252c3fe34a10764588189524ad266859475ad9284adf7818ad2",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-12 16:05:04"
+    "last_check": "2026-12-12 16:19:48"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "e619b4b99c1f18f4414125bcbb7bca63eaff3928b3fb4810724def1b44fbb73f",
@@ -1086,11 +1086,11 @@
     "version": 442587
   },
   "method:langpack.getLangPack@weba/be": {
-    "hash": "f78bfbbb49e8696390866689adde9e27a060d426d0329839366a1a7ed400d8cf",
-    "size": 615874,
+    "hash": "704a85ca586caf626fce76cc3edfd9f611c513ada31934c8b2d9c35e2ed2af91",
+    "size": 626116,
     "filename": "langpack/weba/lang/be/getLangPack.json",
-    "last_check": "2026-12-07 14:18:04",
-    "version": 412829
+    "last_check": "2026-12-12 16:19:48",
+    "version": 459588
   },
   "method:langpack.getLangPack@weba/ca": {
     "hash": "5fdc1078fe3aa54b672af9c0f66ba38f1d71291e291b10f8bbea1408deab4be1",
