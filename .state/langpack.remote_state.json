@@ -1247,11 +1247,11 @@
     "version": 412829
   },
   "method:langpack.getLangPack@weba/sr": {
-    "hash": "d3dc7aa92286c433aa328e49ef2f777b75069b8df70ae6f8d72ae95d255fff48",
-    "size": 807651,
+    "hash": "7f1de589ea8688002cbc6bae2acb16a216f115a92911d4b91e72a10648c4160e",
+    "size": 814094,
     "filename": "langpack/weba/lang/sr/getLangPack.json",
-    "last_check": "2026-12-08 16:36:11",
-    "version": 413574
+    "last_check": "2026-12-12 03:16:19",
+    "version": 459192
   },
   "method:langpack.getLangPack@weba/tr": {
     "hash": "ea2153e6fa2435e1239cac2b3ccb69557e45bc55063a070d3f1005649995a56d",
