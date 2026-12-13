@@ -1191,11 +1191,11 @@
     "version": 419445
   },
   "method:langpack.getLangPack@weba/ko": {
-    "hash": "b3935ae11820cb575aeff7de3ce5342adc61fab98bfafb4ec1e46ae9177d40c6",
-    "size": 702223,
+    "hash": "6670718dff691835894423285678064851bff31a220778265504b3586f15fc76",
+    "size": 711268,
     "filename": "langpack/weba/lang/ko/getLangPack.json",
-    "last_check": "2026-12-13 22:40:49",
-    "version": 460657
+    "last_check": "2026-12-13 22:43:41",
+    "version": 460658
   },
   "method:langpack.getLangPack@weba/ms": {
     "hash": "41c07ad9e16e60ebfd38f2b136cdf4db89ba6220bac12839f400d1999e7b8725",
