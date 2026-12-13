@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "153afa20c75b71c17ea5a3df21751ac9108fd1c8ea97d1ef28a196376e706c12",
+    "hash": "ddd3350572ffe8147b1304c196345d12375146a8fef58bfd03b3f734ff1a0d73",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-13 13:39:42"
+    "last_check": "2026-12-13 22:28:49"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "6997a69d5d6f58feb8d2ab92c0c08a5ac20ca3cebab1417d252083f60333a43e",
@@ -118,11 +118,11 @@
     "version": 62851789
   },
   "method:langpack.getLangPack@android/ko": {
-    "hash": "515301bf23fd816eee699404ec5c5ebb06bfda74131adc7d061c787a3cbd6c08",
-    "size": 1776186,
+    "hash": "3b6817e4d19f3dd274ee371e7bad9e3ff4d5a8b84bea6c0a55b9061ab8c8783b",
+    "size": 1786650,
     "filename": "langpack/android/lang/ko/getLangPack.json",
-    "last_check": "2026-12-13 12:08:59",
-    "version": 62903645
+    "last_check": "2026-12-13 22:28:49",
+    "version": 62911225
   },
   "method:langpack.getLangPack@android/ms": {
     "hash": "bc2642835bffe5e1686fac6369fe5fa81dcd1affbc4381fbaa4cee820f867762",
@@ -801,11 +801,11 @@
     "version": 2536303
   },
   "method:langpack.getLangPack@macos/ko": {
-    "hash": "512755bf826ce2cb45cbd6ac9b0e03c5acd898db341752cebe0e91da521b8bab",
-    "size": 2033798,
+    "hash": "204511d9b2170a518759bd27d43b4cccc9b150503e407aae3b2a09fdb60b62ae",
+    "size": 2033859,
     "filename": "langpack/macos/lang/ko/getLangPack.json",
-    "last_check": "2026-12-13 12:08:59",
-    "version": 3030847
+    "last_check": "2026-12-13 22:28:49",
+    "version": 3031748
   },
   "method:langpack.getLangPack@macos/ms": {
     "hash": "16790e39bd6e04c6624810fcb29b53f3ab62cab514fc8007595cb49744c54f23",
@@ -1073,10 +1073,10 @@
     "version": 6439568
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "29d29ae842e759591c08d323bad51fcc5a2345595339afa511655821a0779367",
+    "hash": "d2024758cf5356ee3ce6d07bd823c2991fc420ab520ba7deb58b2d5ad83d886e",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-13 14:30:54"
+    "last_check": "2026-12-13 22:28:49"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "e619b4b99c1f18f4414125bcbb7bca63eaff3928b3fb4810724def1b44fbb73f",
@@ -1191,11 +1191,11 @@
     "version": 419445
   },
   "method:langpack.getLangPack@weba/ko": {
-    "hash": "07f4c0bff9cd833fbed58d876fea72dff49ba4e76c31de9cc4e1b64a944eb31d",
-    "size": 673167,
+    "hash": "d6baaa61c3422e107e4a5bfa855be87e66baec1921ca2e0442500e135be2857f",
+    "size": 686678,
     "filename": "langpack/weba/lang/ko/getLangPack.json",
-    "last_check": "2026-12-13 12:08:59",
-    "version": 460276
+    "last_check": "2026-12-13 22:28:49",
+    "version": 460656
   },
   "method:langpack.getLangPack@weba/ms": {
     "hash": "41c07ad9e16e60ebfd38f2b136cdf4db89ba6220bac12839f400d1999e7b8725",
@@ -1289,10 +1289,10 @@
     "version": 459787
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "1519e3fd2b4df5c866514121392e3a14ccd740927d5661aa8e30aded98826d2c",
+    "hash": "69279a985aaf8bf995d20936d85bbcc433954b8d7f393bb518c69d5c0a497971",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-13 22:19:34"
+    "last_check": "2026-12-13 22:28:49"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "e2357fbd64bba4c3807d8d7e19e7d01e7b77ffe7bc4c95e827b720996481f2bf",
@@ -1400,11 +1400,11 @@
     "version": 404985
   },
   "method:langpack.getLangPack@webk/ko": {
-    "hash": "5c001f918dcb45a2c1585a3c5fb6416994623a28cd8022c2239d16bcbd101b1b",
-    "size": 885896,
+    "hash": "ee2b6716f444a9945ff7750c26409a35b24868f80f3546f08692ec3552adbff7",
+    "size": 887856,
     "filename": "langpack/webk/lang/ko/getLangPack.json",
-    "last_check": "2026-12-13 12:08:59",
-    "version": 404659
+    "last_check": "2026-12-13 22:28:49",
+    "version": 406406
   },
   "method:langpack.getLangPack@webk/ms": {
     "hash": "14c73311edc4313b9a586a25a2f8100b0074ce1671a2ca5d4e5329ec48aae11f",
