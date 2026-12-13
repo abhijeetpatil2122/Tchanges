@@ -2282,11 +2282,11 @@
     "version": 3030465
   },
   "method:langpack.getLangPack@macos/uz": {
-    "hash": "cd3c3ad79a997a093622fed112a7d1e05f071fb23fa2c9834292f20888f13ef4",
-    "size": 1986149,
+    "hash": "fcf1237fdacc9c57f609782071e63f12aeb486c0929f7f3c0bf553708149371b",
+    "size": 1986023,
     "filename": "langpack/macos/lang/uz/getLangPack.json",
-    "last_check": "2026-12-13 14:43:11",
-    "version": 3031236
+    "last_check": "2026-12-13 14:52:03",
+    "version": 3031264
   },
   "method:langpack.getLangPack@macos/vi": {
     "hash": "0036f4f9b46cd5b6d328854b3556cf218e3d85a9873118309e038d14116bd63d",
