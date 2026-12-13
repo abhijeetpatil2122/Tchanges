@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "c7cf09674a24b055158962334aaf75fc711c61a30e4b97d79cdeabeed48cdd06",
+    "hash": "b368f65e721a701439f4721e84b2a3916376c342232f723a2e2dcc81679ab2ee",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-12 09:12:20"
+    "last_check": "2026-12-13 07:06:39"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "6997a69d5d6f58feb8d2ab92c0c08a5ac20ca3cebab1417d252083f60333a43e",
@@ -216,11 +216,11 @@
     "version": 62720825
   },
   "method:langpack.getLangPack@android/vi": {
-    "hash": "423aab7d27bf99bcefb1ef0543fa081ad77fbbefd193af9a4b1bc4a296874a1f",
-    "size": 1719760,
+    "hash": "6efa33e2e5eeadc05c0c00f51e98c4f236470ca41a06a19ad589f67c01971e12",
+    "size": 1721785,
     "filename": "langpack/android/lang/vi/getLangPack.json",
-    "last_check": "2026-12-12 09:12:20",
-    "version": 62891822
+    "last_check": "2026-12-13 07:06:39",
+    "version": 62900899
   },
   "method:langpack.getLangPack@android/zh-hans": {
     "hash": "c4c213e47d968dc3766e96e7e5a4d266b2733d22fc33dab682ec93f9039e925d",
@@ -474,10 +474,10 @@
     "version": 1682809
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "5ffd1a724e57bd46828806ec282e59325e0c8ea7112f3845defe6e15facffcf1",
+    "hash": "586de21fbde76830d5c5e9f0ca749dd86efe9a6ff2d4a086891a8380612b9067",
     "size": 22608,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-12 21:14:56"
+    "last_check": "2026-12-13 07:06:39"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "28897646cf0b9d873ad491123984b6e20ab82aed24d7905ccc546a7e93551966",
@@ -690,11 +690,11 @@
     "version": 23495027
   },
   "method:langpack.getLangPack@ios/vi": {
-    "hash": "4ac72a244feadbd475e626f45008c1683e5b7080080b7ccdab1256658761ba55",
-    "size": 1837830,
+    "hash": "34045bb33d353dcda9961c8466ed802470063ce2bcaa160d0dad5e4f5031eb43",
+    "size": 1838956,
     "filename": "langpack/ios/lang/vi/getLangPack.json",
-    "last_check": "2026-12-12 09:12:20",
-    "version": 23492991
+    "last_check": "2026-12-13 07:06:39",
+    "version": 23501191
   },
   "method:langpack.getLangPack@ios/zh-hans": {
     "hash": "7a49c8f58e935be5a21e362fb70601ce14262259f5401bd7e73c88b66940e0df",
@@ -711,10 +711,10 @@
     "version": 23499478
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "80f52175967ed9b51e5c01555c6ee40b262f31c03e8499df2ec1424ea3c29e18",
+    "hash": "82dcdf75f32b4436c0c50bfa44fa87ce4196fd9131e63b2fd6f4c73ebd5b370a",
     "size": 22602,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-13 07:00:47"
+    "last_check": "2026-12-13 07:06:39"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "1b5f61fcd8466878d5e162910c6b6151b4c73424977e8178f911b3c91d22b3e4",
@@ -808,11 +808,11 @@
     "version": 2489735
   },
   "method:langpack.getLangPack@macos/ms": {
-    "hash": "0896503afb5a6e14c44cfa3dd572f3acd4c6beefd528a09aabf70c8db3b168a5",
-    "size": 1537994,
+    "hash": "56afc48eeb5b009d450b472dfeb2132e1fc9c3fffb23e7ce754f32b4e5b684dc",
+    "size": 1551849,
     "filename": "langpack/macos/lang/ms/getLangPack.json",
-    "last_check": "2026-12-13 07:00:47",
-    "version": 3030545
+    "last_check": "2026-12-13 07:06:39",
+    "version": 3030552
   },
   "method:langpack.getLangPack@macos/nb": {
     "hash": "2b9d626786f9dd5f696315198f292a323c2a6a58d525bc4bd62c8a9354f593de",
@@ -1624,11 +1624,11 @@
     "version": 6439463
   },
   "method:langpack.getLangPack@tdesktop/vi": {
-    "hash": "bf0b78de3104ed32b7765f2b89abf05731cd95eb242e6abbe619f119ed8bf20c",
-    "size": 1393067,
+    "hash": "a15bd1c5b5b580e7b6f5331bb65e97749cf6728c0ae0489ef7e99d19012a7b7b",
+    "size": 1393051,
     "filename": "langpack/tdesktop/lang/vi/getLangPack.json",
-    "last_check": "2026-12-12 09:12:20",
-    "version": 6439453
+    "last_check": "2026-12-13 07:06:39",
+    "version": 6439868
   },
   "method:langpack.getLangPack@tdesktop/hu": {
     "hash": "4f4bc7f126e6a826634e94ae19b2088886ff26639136000418510b2a6ab2d0b1",
