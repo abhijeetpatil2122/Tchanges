@@ -1617,11 +1617,11 @@
     "version": 6425600
   },
   "method:langpack.getLangPack@tdesktop/ta": {
-    "hash": "6257ed8f2a7918cd722172d4649fb5880dda9009acb9c0fe36936ede8e3886f4",
-    "size": 1952963,
+    "hash": "b8f6ed749cbcbb75509dda322eae7ea0f68f40ef9f8dc61ecd87763c4aa0fdf3",
+    "size": 1952929,
     "filename": "langpack/tdesktop/lang/ta/getLangPack.json",
-    "last_check": "2026-12-14 18:30:03",
-    "version": 6456171
+    "last_check": "2026-12-14 19:30:22",
+    "version": 6456540
   },
   "method:langpack.getLangPack@tdesktop/vi": {
     "hash": "ea5ccc67ce97e44d597c61f6a184d61ac1c3f34f0feb23fc07c86e0e377d9ffa",
