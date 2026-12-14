@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "4f1704f3096305ce014838e14efced31b7d0a362c936c6c6906ad6d3ce8c9331",
+    "hash": "2871dc7a7c158dbaa1eb2d9db71886452fb4fc7c8bf5a8902d77f3eff54f12ee",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-14 14:46:26"
+    "last_check": "2026-12-14 18:21:19"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "6997a69d5d6f58feb8d2ab92c0c08a5ac20ca3cebab1417d252083f60333a43e",
@@ -90,11 +90,11 @@
     "version": 62902570
   },
   "method:langpack.getLangPack@android/hu": {
-    "hash": "0bf1b931719060cb474d3dea21fa5d1b06c1f0d396853af65e3b4d03d8445ccc",
-    "size": 1724922,
+    "hash": "8f47d828eae58783870510dc9c2c507033357c3dec4baca09bea91049ebc1c61",
+    "size": 1732194,
     "filename": "langpack/android/lang/hu/getLangPack.json",
-    "last_check": "2026-12-10 12:54:52",
-    "version": 62853221
+    "last_check": "2026-12-14 18:21:19",
+    "version": 62935785
   },
   "method:langpack.getLangPack@android/id": {
     "hash": "13d67e56408ed2e11be68d5fe5f295fa84c215e4f1ffce6c083e0c55b52c6d60",
@@ -711,10 +711,10 @@
     "version": 23499478
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "5cde4af95333b86c543cec9ada00ecbbc3d74991422732e4ef4135a412bf6ef6",
+    "hash": "fb8be61d517da88c9ae4e23200c2609157bc03a5311925a5c13ddcc942f9fe36",
     "size": 22604,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-14 17:59:52"
+    "last_check": "2026-12-14 18:21:19"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "1b5f61fcd8466878d5e162910c6b6151b4c73424977e8178f911b3c91d22b3e4",
@@ -773,11 +773,11 @@
     "version": 2589331
   },
   "method:langpack.getLangPack@macos/he": {
-    "hash": "a33f058147574a5eb0799a0ef88cbb6814029a3d2bdb7dbe2b49f8c41a8ea004",
-    "size": 1855716,
+    "hash": "037d4872fb75a141720f5bbc0154650dad96708206d4f620a7b7196d99b50665",
+    "size": 1950517,
     "filename": "langpack/macos/lang/he/getLangPack.json",
-    "last_check": "2026-12-13 06:33:29",
-    "version": 3030523
+    "last_check": "2026-12-14 18:21:19",
+    "version": 3032278
   },
   "method:langpack.getLangPack@macos/hr": {
     "hash": "d596c0fbc821e85b4d4aafb07625e1e4ff35df55ea825093e3981e234c0ff262",
