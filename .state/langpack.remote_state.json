@@ -474,10 +474,10 @@
     "version": 1682809
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "4e956f6ec02b3e4f724396ba9a9ef9dd48cd46dfa8a1c925c54cfb4950da3eb2",
+    "hash": "f109347423f0a6cd3b662c275a6bd516c4d95c8c88ac93ada080670308329df6",
     "size": 22608,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-14 14:41:49"
+    "last_check": "2026-12-14 18:12:07"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "28897646cf0b9d873ad491123984b6e20ab82aed24d7905ccc546a7e93551966",
@@ -564,11 +564,11 @@
     "version": 23503514
   },
   "method:langpack.getLangPack@ios/hu": {
-    "hash": "6a2c44c4b887144e2b491d10a932b5cb90da7798e2045ffa36f4d346a81bb48b",
-    "size": 1818506,
+    "hash": "e0cee8f7ba82a3849bc7aa6c651f8e51ba5bf65ec87eef7fd11dd6b05ea30a04",
+    "size": 1818712,
     "filename": "langpack/ios/lang/hu/getLangPack.json",
-    "last_check": "2026-11-26 04:37:23",
-    "version": 22594703
+    "last_check": "2026-12-14 18:12:07",
+    "version": 23551953
   },
   "method:langpack.getLangPack@ios/id": {
     "hash": "404c61d7bc91d432c0af8ae2764ba304f7cb3800e72f6d699e5bda0ca059806c",
@@ -1073,10 +1073,10 @@
     "version": 6439568
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "d2024758cf5356ee3ce6d07bd823c2991fc420ab520ba7deb58b2d5ad83d886e",
+    "hash": "461633f504b05fe39551d69b5bf7f4a3f444c0e7618c2f3daa943105235708fe",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-13 22:28:49"
+    "last_check": "2026-12-14 18:12:07"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "e619b4b99c1f18f4414125bcbb7bca63eaff3928b3fb4810724def1b44fbb73f",
@@ -1163,11 +1163,11 @@
     "version": 460041
   },
   "method:langpack.getLangPack@weba/hu": {
-    "hash": "b2309831c5b9f9cdf8228540935726e3014513300bcc69643aa817dade11bc73",
-    "size": 363692,
+    "hash": "c0c1cd690c02654e37b0cec07712e5940be73537a1fb933da33a3bd906f9f6e8",
+    "size": 367679,
     "filename": "langpack/weba/lang/hu/getLangPack.json",
-    "last_check": "2026-12-10 12:42:37",
-    "version": 414330
+    "last_check": "2026-12-14 18:12:07",
+    "version": 462972
   },
   "method:langpack.getLangPack@weba/id": {
     "hash": "888fc2d309955ce192b4cb4a222c67d58df3c91290f583410f357b78c818d5a6",
@@ -1289,10 +1289,10 @@
     "version": 459787
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "341a5bd16fb78275815922d97b2bf588d509210d3997188c997ebe8c15d6880f",
+    "hash": "9f37c8923b5de9877c3f56f5fe1dfca7d6b1dd0af1a46e6a4808f29922f449df",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-14 17:08:21"
+    "last_check": "2026-12-14 18:12:07"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "e2357fbd64bba4c3807d8d7e19e7d01e7b77ffe7bc4c95e827b720996481f2bf",
@@ -1372,11 +1372,11 @@
     "version": 404521
   },
   "method:langpack.getLangPack@webk/hu": {
-    "hash": "11153561db6f57ec365d0ea89ef45deba378b6bba8e4da8885ed12633a0f256c",
-    "size": 526129,
+    "hash": "777a0388d02db862b4f9a49dd0ab4fd9d713f47d0534c3c45a0fcee104122701",
+    "size": 529587,
     "filename": "langpack/webk/lang/hu/getLangPack.json",
-    "last_check": "2026-12-04 10:02:00",
-    "version": 396962
+    "last_check": "2026-12-14 18:12:07",
+    "version": 409608
   },
   "method:langpack.getLangPack@webk/id": {
     "hash": "3ac7d7c7c3d6e9121021aafe17798f20df4f3154dad66b04eb230437e473d749",
@@ -1477,11 +1477,11 @@
     "version": 399409
   },
   "method:langpack.getLangPack@webk/uz": {
-    "hash": "dbe7ca68445fcbc7e7dbb18645dff433199ed335da3020e2edffd66610f3dc89",
-    "size": 713320,
+    "hash": "73fcdcd3e686fb4a5c8a7a5a530ac41f2bcbd6620a924589cf4e7bad0d1dce90",
+    "size": 728778,
     "filename": "langpack/webk/lang/uz/getLangPack.json",
-    "last_check": "2026-12-14 10:15:48",
-    "version": 409236
+    "last_check": "2026-12-14 18:12:07",
+    "version": 409609
   },
   "method:langpack.getLangPack@webk/zh-hans": {
     "hash": "1ed777dd95a30e4ff65f951d1d26dbd70f9e7b2db8c661213f0307291d0bbd23",
