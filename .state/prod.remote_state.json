@@ -36,16 +36,16 @@
     "last_check": "2026-12-11 07:58:18"
   },
   "https://ads.telegram.org": {
-    "hash": "049d22df1e938831939d2d8bb743fcc6afc191f17d6c639f52dcfc0c515f3996",
+    "hash": "71ece266ff29c857835b8cd1829076e191751da5f721778ed28d780cdbce36b6",
     "size": 12188,
     "filename": "data-repository/production/html/ads.html",
-    "last_check": "2026-12-14 11:28:36"
+    "last_check": "2026-12-14 15:06:32"
   },
   "https://ads.telegram.org/tos": {
-    "hash": "1c67296cfb18b3d4d48eb2b695eb0a75b7c1fe0bafebbd770f92cc386dcc4ce7",
+    "hash": "87791b9d868e2fa669eed8680079369ae5caedf23d6c9c488e4fd1a392c5c9dd",
     "size": 37710,
     "filename": "data-repository/production/html/ads_tos.html",
-    "last_check": "2026-12-14 11:28:36"
+    "last_check": "2026-12-14 15:06:32"
   },
   "https://ads.telegram.org/guidelines": {
     "hash": "3bf4025d0a2e3620a09a769e663a89e68a56b70f252bf3da3698e1d4359484ca",
