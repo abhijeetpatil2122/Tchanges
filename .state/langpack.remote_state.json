@@ -704,11 +704,11 @@
     "version": 23505388
   },
   "method:langpack.getLangPack@ios/zh-hant": {
-    "hash": "0924e9982bbfda90f739ad09aabcb2b65471b728de23196d57d3cd406d9850de",
-    "size": 1841661,
+    "hash": "af9831cc41f0954605b2bffc41f90e37aa903236f9b4a2925216a8bb495c2b2a",
+    "size": 1843583,
     "filename": "langpack/ios/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-13 01:04:13",
-    "version": 23499478
+    "last_check": "2026-12-14 18:35:52",
+    "version": 23552098
   },
   "method:langpack.getLanguages@macos": {
     "hash": "fb8be61d517da88c9ae4e23200c2609157bc03a5311925a5c13ddcc942f9fe36",
@@ -1282,17 +1282,17 @@
     "version": 460330
   },
   "method:langpack.getLangPack@weba/zh-hant": {
-    "hash": "ba218886de7b705185cd23f3a902d41ae0d6aebdceef2ab05103b43a81ded984",
-    "size": 650803,
+    "hash": "d95a51f5d08450fcefca96149fc559d2e2bef0e06f14e5ee1405ccf92dec467d",
+    "size": 651450,
     "filename": "langpack/weba/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-13 01:04:13",
-    "version": 459787
+    "last_check": "2026-12-14 18:35:52",
+    "version": 463069
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "9f37c8923b5de9877c3f56f5fe1dfca7d6b1dd0af1a46e6a4808f29922f449df",
+    "hash": "2eb1f9b00078e4940c417ed2f861af33cda4c66ca94a2e07478e2a5114c3c728",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-14 18:12:07"
+    "last_check": "2026-12-14 18:35:52"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "e2357fbd64bba4c3807d8d7e19e7d01e7b77ffe7bc4c95e827b720996481f2bf",
@@ -1491,11 +1491,11 @@
     "version": 404667
   },
   "method:langpack.getLangPack@webk/zh-hant": {
-    "hash": "60af4125e887247812c13377e14925ad6f6d16bf4c651504a548792a5782e6c4",
-    "size": 822473,
+    "hash": "45401cf0805c7f97571b7ebc733251bc6e2964482472704659aa5259f62d36a8",
+    "size": 824548,
     "filename": "langpack/webk/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-13 01:04:13",
-    "version": 404465
+    "last_check": "2026-12-14 18:35:52",
+    "version": 409614
   },
   "method:langpack.getLangPack@tdesktop/bg": {
     "hash": "dc32df1d87629f70ac96f4ad9afc749c8727cc7fae9ffd9eddddc4d3f1853525",
