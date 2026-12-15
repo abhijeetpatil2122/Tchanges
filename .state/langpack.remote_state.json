@@ -1017,11 +1017,11 @@
     "version": 6425610
   },
   "method:langpack.getLangPack@tdesktop/pt-br": {
-    "hash": "7aec407cecf28a9c1149c40e858ec3abfa2926edb28b85b8d9a6864395c601ee",
-    "size": 1408092,
+    "hash": "ec03fef3dc6d3369a34d6a5045784b36633b9dc49c688346c198b6642480fb06",
+    "size": 1410124,
     "filename": "langpack/tdesktop/lang/pt-br/getLangPack.json",
-    "last_check": "2026-12-09 22:38:53",
-    "version": 6430346
+    "last_check": "2026-12-15 18:31:25",
+    "version": 6546179
   },
   "method:langpack.getLangPack@tdesktop/ro": {
     "hash": "5b18a17339c26017c843f47a7165582b8d3173588081db3b412ff4985912549c",
