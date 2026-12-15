@@ -892,10 +892,10 @@
     "version": 3032945
   },
   "method:langpack.getLanguages@tdesktop": {
-    "hash": "54f7fc0eed20192f4b620e13abe81a437aa3224769c6a065f30ac94107aa04af",
-    "size": 20254,
+    "hash": "d3a310063eb3716b213767f19a49fbb17ffa445800906802181f69565c917231",
+    "size": 21904,
     "filename": "langpack/tdesktop/getLanguages.json",
-    "last_check": "2026-12-15 14:53:01"
+    "last_check": "2026-12-15 18:22:19"
   },
   "method:langpack.getLangPack@tdesktop/be": {
     "hash": "b64cd446d3248e6796d7620a8d7f4db8702fb635151518d57f9bd2ecb183daac",
@@ -2336,5 +2336,40 @@
     "filename": "langpack/tdesktop/lang/kn/getLangPack.json",
     "last_check": "2026-12-15 14:53:01",
     "version": 6509817
+  },
+  "method:langpack.getLangPack@tdesktop/am": {
+    "hash": "29a9f7a283b4bb08e7607b9efa5cb9034f29ff4ec19c604b09535880f05f7fb2",
+    "size": 1498968,
+    "filename": "langpack/tdesktop/lang/am/getLangPack.json",
+    "last_check": "2026-12-15 18:22:19",
+    "version": 6545210
+  },
+  "method:langpack.getLangPack@tdesktop/km": {
+    "hash": "cedb07d3188253363572cef08e259c9690e649f9fc646c161fa608ab3c1a317a",
+    "size": 1764061,
+    "filename": "langpack/tdesktop/lang/km/getLangPack.json",
+    "last_check": "2026-12-15 18:22:19",
+    "version": 6545209
+  },
+  "method:langpack.getLangPack@tdesktop/mt": {
+    "hash": "92c6b61ab9eabade7e180ac9371b127faa1a22ae7d298b98275d95fd85c2633b",
+    "size": 1413233,
+    "filename": "langpack/tdesktop/lang/mt/getLangPack.json",
+    "last_check": "2026-12-15 18:22:19",
+    "version": 6545207
+  },
+  "method:langpack.getLangPack@tdesktop/tg": {
+    "hash": "9eb6cfe04df6e1d9cf7ac075ef74833deeadf477c6a327b803e6101adc9b2472",
+    "size": 1575805,
+    "filename": "langpack/tdesktop/lang/tg/getLangPack.json",
+    "last_check": "2026-12-15 18:22:19",
+    "version": 6545208
+  },
+  "method:langpack.getLangPack@tdesktop/tk": {
+    "hash": "9de7ad6b7a3101325b446ce46482a0fd381bb8dc2cadbab268816dac19766ab3",
+    "size": 1330017,
+    "filename": "langpack/tdesktop/lang/tk/getLangPack.json",
+    "last_check": "2026-12-15 18:22:19",
+    "version": 6545211
   }
 }
