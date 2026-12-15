@@ -585,11 +585,11 @@
     "version": 23504248
   },
   "method:langpack.getLangPack@ios/kk": {
-    "hash": "e763aa380b66d0a7abd65f7a369587e3dc03b395d5d97a6e5aa1665b9da26995",
-    "size": 2128391,
+    "hash": "7ea8fed62172a5c45b7808f2444f65ea5c98cc9b59034da0027e9f4b08982c55",
+    "size": 2128413,
     "filename": "langpack/ios/lang/kk/getLangPack.json",
-    "last_check": "2026-12-12 04:35:16",
-    "version": 23492251
+    "last_check": "2026-12-15 16:42:06",
+    "version": 23570729
   },
   "method:langpack.getLangPack@ios/ko": {
     "hash": "d5b00e894891aedf43248dcfc16ad7e5696e9a8b869159a48ec9281df999a435",
@@ -975,11 +975,11 @@
     "version": 6456883
   },
   "method:langpack.getLangPack@tdesktop/kk": {
-    "hash": "8e918c2a5cc59d6ecf080d16ff4a20ed340f3c685b71c76d86a52b72aedcb3dc",
-    "size": 1571150,
+    "hash": "dd0b5864a6b037637188523e5640bff0f1583e800c1c69a8e6a0cfb84b581363",
+    "size": 1571172,
     "filename": "langpack/tdesktop/lang/kk/getLangPack.json",
-    "last_check": "2026-12-09 13:00:19",
-    "version": 6425768
+    "last_check": "2026-12-15 16:42:06",
+    "version": 6545075
   },
   "method:langpack.getLangPack@tdesktop/ko": {
     "hash": "91776f17ac171ca98d209287d720c50e428136d034f0380a378035522eceb959",
@@ -1289,10 +1289,10 @@
     "version": 463360
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "8fad4e213b9c1f715c70866f711afca17a25b0138b20ec34cdaef579934146e7",
+    "hash": "9b07205fbb097931705e590559589bd51badbcceeff3f50093e394bcdb6ebc98",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-15 15:13:56"
+    "last_check": "2026-12-15 16:42:06"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "e2357fbd64bba4c3807d8d7e19e7d01e7b77ffe7bc4c95e827b720996481f2bf",
@@ -1393,11 +1393,11 @@
     "version": 410119
   },
   "method:langpack.getLangPack@webk/kk": {
-    "hash": "add280fa1b205f9fedcbbba8781b55af046fa1997f7a4cfb5cdd3a16d9447f9d",
-    "size": 964386,
+    "hash": "92d72785dee99e948fc996becd91b1d60f36e72cdaa74ba44ea70206be9fd9c4",
+    "size": 980574,
     "filename": "langpack/webk/lang/kk/getLangPack.json",
-    "last_check": "2026-12-13 16:56:20",
-    "version": 404985
+    "last_check": "2026-12-15 16:42:06",
+    "version": 411003
   },
   "method:langpack.getLangPack@webk/ko": {
     "hash": "ee2b6716f444a9945ff7750c26409a35b24868f80f3546f08692ec3552adbff7",
