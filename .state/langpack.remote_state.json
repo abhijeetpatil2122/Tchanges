@@ -1066,11 +1066,11 @@
     "version": 6425583
   },
   "method:langpack.getLangPack@tdesktop/zh-hant": {
-    "hash": "266240affc361a8035ff7bc289da80c8caca7cdef323935787a59ff45bedd7fb",
-    "size": 1330925,
+    "hash": "e1f0b6c4f893ff12363316951a907fcd99c74423f4482a6ab3a6136814593232",
+    "size": 1332788,
     "filename": "langpack/tdesktop/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-15 01:13:20",
-    "version": 6456894
+    "last_check": "2026-12-15 18:52:12",
+    "version": 6547002
   },
   "method:langpack.getLanguages@weba": {
     "hash": "c68266dc503062dae3a211166035b7833cdeb9eebdd4823a64b56ad3aee7893c",
