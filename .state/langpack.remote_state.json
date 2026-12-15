@@ -975,11 +975,11 @@
     "version": 6456883
   },
   "method:langpack.getLangPack@tdesktop/kk": {
-    "hash": "dd0b5864a6b037637188523e5640bff0f1583e800c1c69a8e6a0cfb84b581363",
-    "size": 1571172,
+    "hash": "bf8fefb0d9e7819406730bfcccd298002720671a5f7db3a40e08a3abb441dcca",
+    "size": 1573113,
     "filename": "langpack/tdesktop/lang/kk/getLangPack.json",
-    "last_check": "2026-12-15 16:42:06",
-    "version": 6545075
+    "last_check": "2026-12-15 18:25:08",
+    "version": 6545392
   },
   "method:langpack.getLangPack@tdesktop/ko": {
     "hash": "91776f17ac171ca98d209287d720c50e428136d034f0380a378035522eceb959",
