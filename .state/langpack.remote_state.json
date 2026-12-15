@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "c851f517127272fe4f075b73627b69a6e56701f95e119337d9c10e00ad31ff2b",
+    "hash": "72a2ae4d0ce34a037fdca36acd6fbef9e16991d91f2f89c3dee01bda9d48a4f0",
     "size": 12312,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-14 20:49:18"
+    "last_check": "2026-12-15 05:42:12"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "6997a69d5d6f58feb8d2ab92c0c08a5ac20ca3cebab1417d252083f60333a43e",
@@ -216,11 +216,11 @@
     "version": 62905475
   },
   "method:langpack.getLangPack@android/vi": {
-    "hash": "2f833ecb608d44b16197bdf2d12914448601dd0804cc0b3f98999d9d17ac9fa0",
-    "size": 1723721,
+    "hash": "8ba69a4d699c0856e0423f68e54f53171e8274f5c13a21ce95d32b9922284e0d",
+    "size": 1724449,
     "filename": "langpack/android/lang/vi/getLangPack.json",
-    "last_check": "2026-12-14 14:41:49",
-    "version": 62930195
+    "last_check": "2026-12-15 05:42:12",
+    "version": 62953873
   },
   "method:langpack.getLangPack@android/zh-hans": {
     "hash": "e91705a483864a12dc7f0262baeda5f8aba2412a39c8a58be7c02fe998fdb8b6",
@@ -474,10 +474,10 @@
     "version": 1682809
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "6515c801f335f55fa7965794a1893fcd0ed200249aa088738e726f3e6452aef3",
+    "hash": "2b0eef4c201f391eb1bd5b7d368f4d54051f8493f86e3069ea94a34e791d6d3c",
     "size": 22608,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-14 20:49:18"
+    "last_check": "2026-12-15 05:42:12"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "28897646cf0b9d873ad491123984b6e20ab82aed24d7905ccc546a7e93551966",
@@ -690,11 +690,11 @@
     "version": 23508477
   },
   "method:langpack.getLangPack@ios/vi": {
-    "hash": "3ff27d024a8f572d9170d6ef29c3e1de47ef4ec31be6fc7ac40a6093e1ccda02",
-    "size": 1841451,
+    "hash": "3df25cbbc7fd2aae205e835756afd727a7952ef2e8561a93b7b95bfae97a0d30",
+    "size": 1841685,
     "filename": "langpack/ios/lang/vi/getLangPack.json",
-    "last_check": "2026-12-14 14:41:49",
-    "version": 23550009
+    "last_check": "2026-12-15 05:42:12",
+    "version": 23559042
   },
   "method:langpack.getLangPack@ios/zh-hans": {
     "hash": "8156913eabd04f309b5de7afaa3cebfff1827f7f94956433284959bb7bf921e7",
@@ -1624,11 +1624,11 @@
     "version": 6456540
   },
   "method:langpack.getLangPack@tdesktop/vi": {
-    "hash": "ea5ccc67ce97e44d597c61f6a184d61ac1c3f34f0feb23fc07c86e0e377d9ffa",
-    "size": 1393030,
+    "hash": "4f51ff457975e7c4034d677900b363c0b485246f65ccf8ddd0444e06b62abb31",
+    "size": 1393019,
     "filename": "langpack/tdesktop/lang/vi/getLangPack.json",
-    "last_check": "2026-12-14 14:41:49",
-    "version": 6456029
+    "last_check": "2026-12-15 05:42:12",
+    "version": 6456978
   },
   "method:langpack.getLangPack@tdesktop/hu": {
     "hash": "4f4bc7f126e6a826634e94ae19b2088886ff26639136000418510b2a6ab2d0b1",
