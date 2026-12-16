@@ -474,10 +474,10 @@
     "version": 1682809
   },
   "method:langpack.getLanguages@ios": {
-    "hash": "bfb861044dddf5bd0e976a5545aaa3ef9fe70f3fdb8c0903426eb99e8df79c26",
+    "hash": "16a563f8a7780d3b149822ea3edad5d89937fd2dd2e3c8bebc00603d304d5533",
     "size": 23356,
     "filename": "langpack/ios/getLanguages.json",
-    "last_check": "2026-12-16 13:03:35"
+    "last_check": "2026-12-16 13:27:20"
   },
   "method:langpack.getLangPack@ios/ar": {
     "hash": "28897646cf0b9d873ad491123984b6e20ab82aed24d7905ccc546a7e93551966",
@@ -515,11 +515,11 @@
     "version": 23268992
   },
   "method:langpack.getLangPack@ios/en": {
-    "hash": "12a2808ecbd54ec54c4b75aa5ab032b6e8729365d6e9946ce742c2b870ccdbc3",
-    "size": 1863905,
+    "hash": "7607ee9e84e421277fb78554dd21bcb5df629f3d5d4cef461074122e7d28b382",
+    "size": 1869290,
     "filename": "langpack/ios/lang/en/getLangPack.json",
-    "last_check": "2026-12-07 15:36:54",
-    "version": 23388583
+    "last_check": "2026-12-16 13:27:20",
+    "version": 23575719
   },
   "method:langpack.getLangPack@ios/es": {
     "hash": "b14021dbb57242b82cb300e911e9eb63c9d8d66473b833a7654ec7beed008e4f",
@@ -613,18 +613,18 @@
     "version": 23573482
   },
   "method:langpack.getLangPack@ios/nl": {
-    "hash": "105be42c78d726d87c36d266a06f40217535925e376f46985bd8ed5e66a992c9",
-    "size": 1919100,
+    "hash": "e1906c7f94e70820888f64ed4766ff189eb2e789c37cc48c28c8a53747c4c5c2",
+    "size": 1925047,
     "filename": "langpack/ios/lang/nl/getLangPack.json",
-    "last_check": "2026-12-07 10:51:22",
-    "version": 23373771
+    "last_check": "2026-12-16 13:27:20",
+    "version": 23575725
   },
   "method:langpack.getLangPack@ios/pl": {
-    "hash": "b4e103aa58365eda8ebe059d17e0441b74770a9b9b79ac258c9bf6939cc3b60e",
-    "size": 1917837,
+    "hash": "70d1467db5585e9f49c4ad21bb86419c8cdd8c26cbaaf0549b82b91e742ee30b",
+    "size": 1917955,
     "filename": "langpack/ios/lang/pl/getLangPack.json",
-    "last_check": "2026-12-08 22:18:33",
-    "version": 23411048
+    "last_check": "2026-12-16 13:27:20",
+    "version": 23575722
   },
   "method:langpack.getLangPack@ios/pt-br": {
     "hash": "7c3ccad59ddfbe93fa722c879acd51afa3c4be40c76126d2c4e2b31cc60622b4",
@@ -690,11 +690,11 @@
     "version": 23508477
   },
   "method:langpack.getLangPack@ios/vi": {
-    "hash": "edf4b8d8749630d1145f5abe3aa25cf57cc084d9b9fa3b19525987f2e5c3f9be",
-    "size": 1844428,
+    "hash": "7c2b647aafca69a4a5d89c1a7f8e402b3d64867bae7cef2c768fe730975b8061",
+    "size": 1844429,
     "filename": "langpack/ios/lang/vi/getLangPack.json",
-    "last_check": "2026-12-15 15:41:25",
-    "version": 23569737
+    "last_check": "2026-12-16 13:27:20",
+    "version": 23575721
   },
   "method:langpack.getLangPack@ios/zh-hans": {
     "hash": "8156913eabd04f309b5de7afaa3cebfff1827f7f94956433284959bb7bf921e7",
@@ -1694,11 +1694,11 @@
     "version": 23010812
   },
   "method:langpack.getLangPack@ios/lt": {
-    "hash": "39febe195d95aece9f3242f883db031a6c978042f75bc39606dcc5091772ec03",
-    "size": 1999419,
+    "hash": "7050789d77dd4133d9193822735c2fd92c2a527511285a1d88f025f0dc3e42c8",
+    "size": 1999550,
     "filename": "langpack/ios/lang/lt/getLangPack.json",
-    "last_check": "2026-11-30 13:17:26",
-    "version": 23011013
+    "last_check": "2026-12-16 13:27:20",
+    "version": 23575713
   },
   "method:langpack.getLangPack@ios/my": {
     "hash": "1606e9d762231a50b8cb756dbd0dc7d911a19d99c9bc0c6c3b0f83014c0edd25",
@@ -1771,11 +1771,11 @@
     "version": 23123106
   },
   "method:langpack.getLangPack@ios/sq": {
-    "hash": "fac425d13911330c73a4b37cae3744443de3868908e60c324dc961fba6371e17",
-    "size": 1928432,
+    "hash": "020d62a53f233e6fa4f4ea270a7ffd570358b13472aa7747412b8e5bbd7efbb3",
+    "size": 1928563,
     "filename": "langpack/ios/lang/sq/getLangPack.json",
-    "last_check": "2026-12-03 09:32:04",
-    "version": 23123109
+    "last_check": "2026-12-16 13:27:20",
+    "version": 23575715
   },
   "method:langpack.getLangPack@ios/af": {
     "hash": "e395c3620ace14cec8fd302520d2297e9556f9e6cfb783b42801b91d70c63af0",
