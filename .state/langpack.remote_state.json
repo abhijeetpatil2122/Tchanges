@@ -2247,11 +2247,11 @@
     "version": 3030459
   },
   "method:langpack.getLangPack@macos/ta": {
-    "hash": "a6a5ed1e98b5390e7f0af985e2eec94b6c76adb6bd0b5b4b3bb9fca992f054a4",
-    "size": 2699180,
+    "hash": "6ea407758596d2f25ec8b3946f6b595124ab03b8a6b6fd0791cd940b334132ee",
+    "size": 2699186,
     "filename": "langpack/macos/lang/ta/getLangPack.json",
-    "last_check": "2026-12-16 07:58:37",
-    "version": 3033499
+    "last_check": "2026-12-16 12:29:47",
+    "version": 3033536
   },
   "method:langpack.getLangPack@macos/tg": {
     "hash": "d1c45f58506f1309d8a53b6036c7b116c5105ff86d2b98c9bd83a84fcec00f1f",
