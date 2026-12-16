@@ -36,10 +36,10 @@
     "last_check": "2026-11-11 23:27:51"
   },
   "https://a-tpromote.stel.com": {
-    "hash": "9fab21ba07ef0ea4bef9f360efabdec11f4b334f601097d5a72f7ddf3776b285",
-    "size": 12072,
+    "hash": "43252778709a7a1cf2952ed26213afabb51be5e7ae7f4fd53b3d34c4a0255329",
+    "size": 12063,
     "filename": "data-repository/test/html/variant-a/tpromote.html",
-    "last_check": "2026-10-28 19:31:33"
+    "last_check": "2026-12-16 18:17:02"
   },
   "https://a-tpromote.stel.com/auth": {
     "hash": "8e99393c2cd67d05cd886a04473fa0eeb033b05ab5f23ff9e919ef12475be33c",
@@ -48,16 +48,16 @@
     "last_check": "2026-10-28 19:31:33"
   },
   "https://a-tpromote.stel.com/tos": {
-    "hash": "60ecd80e9410853fcc62916deb2036b7f7f03ad38aeb759c655a3dd1e12f4f7c",
-    "size": 34152,
+    "hash": "5a7c020d63eacf1baeafb3367577f2f4dba8294b44fa04f0e90c0876b8a56aab",
+    "size": 34143,
     "filename": "data-repository/test/html/variant-a/ads_tos.html",
-    "last_check": "2026-10-28 19:31:33"
+    "last_check": "2026-12-16 18:17:02"
   },
   "https://a-tpromote.stel.com/guidelines": {
-    "hash": "79837e76b37c748c6c9e5bb3b9692534542749a3236ff8a94fb27c4dc05c5fa1",
-    "size": 25580,
+    "hash": "1eac083d77ed56b5d84286135a4949bab6d9aa850303f99cee3283ce7e60e9de",
+    "size": 25571,
     "filename": "data-repository/test/html/variant-a/ads-guidelines.html",
-    "last_check": "2026-10-28 19:31:33"
+    "last_check": "2026-12-16 18:17:02"
   },
   "https://a-comments.stel.com": {
     "hash": "f8460c0a6790c6089962d02c42dc9e51058f2c3cfd278b19cd3dd9474ad87def",
