@@ -1848,11 +1848,11 @@
     "version": 6550820
   },
   "method:langpack.getLangPack@ios/eo": {
-    "hash": "0e16e62406f8f72aa53fede5079626bd27c4e172ae77523ac503e30d3a7c172b",
-    "size": 1910223,
+    "hash": "d72370f3b49e7a8da5101c8466fdb5b67defcbcf580a35b1255f1f6799905405",
+    "size": 1910233,
     "filename": "langpack/ios/lang/eo/getLangPack.json",
-    "last_check": "2026-12-17 06:55:24",
-    "version": 23640239
+    "last_check": "2026-12-17 08:53:05",
+    "version": 23665744
   },
   "method:langpack.getLangPack@ios/ku": {
     "hash": "7e4697b624780de09ce22115c411b5f43f765920345d10342e9388cfadfda673",
