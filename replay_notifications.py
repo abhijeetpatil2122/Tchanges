@@ -79,7 +79,7 @@ async def replay(env: str, sha: str, repo: Path, repo_url: str):
             kwargs["updated_names"] = filenames
         else:
             extra_sections.append(
-                main._rich_file_list([f"`{name}`" for name in filenames])
+                main._rich_file_list(filenames)
             )
 
         blocks = main._rich_notification_blocks(
