@@ -2397,12 +2397,11 @@ def _rich_buttons(buttons: list[dict]) -> dict:
 
 
 def _rich_file_list(items: list[str]) -> dict:
-    """Render every filename in a compact nested list without arbitrary truncation."""
+    """Render every filename as a plain-text bullet in a compact expandable quote."""
     list_items = []
-    # One filename per native list item gives every path its own bullet.
+    # Keep filenames as ordinary text; code styling makes the notification denser.
     for item in items:
-        parsed = _rich_markup(item)
-        list_items.append({"blocks": [_rich_paragraph(parsed)]})
+        list_items.append({"blocks": [_rich_paragraph(str(item))]})
 
     return {
         "type": "expandable_blockquote",
@@ -2486,12 +2485,12 @@ def _rich_notification_blocks(
     extra_sections: Optional[list[dict]] = None,
     error_text: Optional[str] = None,
 ) -> list[dict]:
-    """Build the structured Telegram Rich Message notification UI."""
+    """Build the compact structured Telegram Rich Message notification UI."""
     updated_names = updated_names or []
     new_names = new_names or []
 
-    # Use RichTextButton (inline rich text), not the separate "buttons"
-    # block. DisabledButton makes this a visual, non-interactive server chip.
+    # Use RichTextButton (inline rich text), not a separate buttons block.
+    # DisabledButton keeps the environment chip visual and non-interactive.
     server_label = None
     server_style = None
     if environment:
@@ -2501,9 +2500,17 @@ def _rich_notification_blocks(
         elif normalized_environment in {"prod", "production", "production server"}:
             server_label, server_style = "Production Server", "primary"
 
-    display_title = title
-    if server_label:
-        display_title = f"{title} — {server_label}"
+    if updated_names and new_names:
+        file_count = len(updated_names) + len(new_names)
+        heading = f"{file_count} file" + ("" if file_count == 1 else "s") + " changed"
+    elif updated_names:
+        file_count = len(updated_names)
+        heading = f"{file_count} file" + ("" if file_count == 1 else "s") + " updated"
+    elif new_names:
+        file_count = len(new_names)
+        heading = f"{file_count} new file" + ("" if file_count == 1 else "s")
+    else:
+        heading = title
 
     blocks: list[dict] = []
     if server_label:
@@ -2515,7 +2522,9 @@ def _rich_notification_blocks(
                 "disabled": {},
             },
         }]))
-    blocks.append(_rich_heading(display_title, 1))
+
+    # The environment is already identified by the chip, so it is not repeated.
+    blocks.append(_rich_heading(heading, 3))
 
     if error_text:
         blocks.extend([
@@ -2525,26 +2534,19 @@ def _rich_notification_blocks(
         ])
     else:
         if updated_names or new_names:
-            if updated_names:
-                count_label = f"Updated: {len(updated_names)} file" + ("s" if len(updated_names) != 1 else "")
-            else:
-                count_label = f"New: {len(new_names)} file" + ("s" if len(new_names) != 1 else "")
-            blocks.append({"type": "footer", "text": count_label})
             blocks.append(_rich_divider())
 
         show_section_headings = bool(updated_names and new_names)
 
         if updated_names:
             if show_section_headings:
-                blocks.append(_rich_heading("🔄 Updated Files", 3))
-            # Include every changed filename. The sender enforces Telegram's
-            # documented 32,768-character / 500-block message limits.
-            blocks.append(_rich_file_list([f"`{name}`" for name in updated_names]))
+                blocks.append(_rich_heading("Updated Files", 3))
+            blocks.append(_rich_file_list(updated_names))
 
         if new_names:
             if show_section_headings:
-                blocks.append(_rich_heading("🆕 New Files", 3))
-            blocks.append(_rich_file_list([f"`{name}`" for name in new_names]))
+                blocks.append(_rich_heading("New Files", 3))
+            blocks.append(_rich_file_list(new_names))
 
         if extra_sections:
             blocks.extend(extra_sections)
@@ -2557,8 +2559,7 @@ def _rich_notification_blocks(
                     ai_items.append(line)
         if not ai_items:
             ai_items = ["AI summary unavailable for this run because the Gemini service did not return a usable response."]
-        # Render AI points as a native ordered Rich Message list. Each item
-        # remains a paragraph so supported RichText entities stay intact.
+        # Keep the existing pair of collapsed detail sections unchanged.
         ai_summary_blocks = [_rich_list(ai_items, ordered=True)]
         blocks.append(_rich_details("AI Summary", ai_summary_blocks))
 
@@ -2572,21 +2573,22 @@ def _rich_notification_blocks(
                 }],
             ))
 
-        if commit_url:
-            blocks.append(
-                _rich_buttons([{
-                    "text": "View Commit",
-                    "style": "success",
+    # Keep the channel attribution and commit action together in one quiet footer.
+    footer_text = [{"type": "bold", "text": "@BotApiNews"}]
+    if commit_url:
+        footer_text.extend([
+            " • ",
+            {
+                "type": "button",
+                "button": {
+                    "text": "Commit",
+                    "style": "primary",
                     "url": commit_url,
-                }])
-            )
-
-    blocks.append({
-        "type": "footer",
-        "text": {"type": "bold", "text": "@BotApiNews"},
-    })
+                },
+            },
+        ])
+    blocks.append({"type": "footer", "text": footer_text})
     return blocks
-
 
 def _change_notification_batches(
     new_names: Optional[list[str]] = None,

@@ -165,7 +165,7 @@ class AiComposeTonesTests(unittest.TestCase):
 
 class TelegramMethodSafetyTests(unittest.TestCase):
     def test_file_list_uses_current_nested_expandable_blockquote_schema(self):
-        block = main._rich_file_list(["`main.py`", "`config.json`"])
+        block = main._rich_file_list(["main.py", "config.json"])
         self.assertEqual(block["type"], "expandable_blockquote")
         self.assertNotIn("text", block)
         self.assertEqual(len(block["blocks"]), 1)
@@ -175,8 +175,8 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         first = nested_list["items"][0]["blocks"][0]
         second = nested_list["items"][1]["blocks"][0]
         self.assertEqual(first["type"], "paragraph")
-        self.assertEqual(first["text"], {"type": "code", "text": "main.py"})
-        self.assertEqual(second["text"], {"type": "code", "text": "config.json"})
+        self.assertEqual(first["text"], "main.py")
+        self.assertEqual(second["text"], "config.json")
 
     def test_file_list_includes_every_filename_without_more_placeholder(self):
         names = [f"file_{index}.json" for index in range(75)]
@@ -197,13 +197,13 @@ class TelegramMethodSafetyTests(unittest.TestCase):
 
     def test_each_changed_file_is_rendered_as_its_own_bullet(self):
         names = ["one.css", "two.css", "three.js", "four.js", "five.js"]
-        block = main._rich_file_list([f"`{name}`" for name in names])
+        block = main._rich_file_list(names)
         items = block["blocks"][0]["items"]
         self.assertEqual(len(items), len(names))
         rendered = [item["blocks"][0]["text"] for item in items]
         self.assertEqual(
             rendered,
-            [{"type": "code", "text": name} for name in names],
+            names,
         )
 
     def test_python_list_ai_summary_is_normalized(self):
@@ -282,12 +282,13 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertIn("changed-a.json", str(updated_blocks))
         self.assertNotIn("new-a.json", str(updated_blocks))
 
-    def test_server_inline_rich_text_button_heading_and_file_count_footer(self):
+    def test_compact_rich_notification_layout(self):
         test_blocks = main._rich_notification_blocks(
-            title="🔄 Updated Files",
+            title="Updated Files",
             environment="test",
             updated_names=["one.json", "two.json"],
             ai_text="Explains both changes.",
+            commit_url="https://github.com/example/data/commit/abc123",
         )
         expected_test_button = {
             "type": "button",
@@ -301,46 +302,61 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             "type": "paragraph",
             "text": [expected_test_button],
         })
-        self.assertEqual(
-            test_blocks[1],
-            {
-                "type": "heading",
-                "text": "🔄 Updated Files — Test Server",
-                "size": 1,
-            },
-        )
-        self.assertEqual(
-            test_blocks[2],
-            {"type": "footer", "text": "Updated: 2 files"},
-        )
-        self.assertEqual(test_blocks[3]["type"], "divider")
-        self.assertEqual(test_blocks[4]["type"], "expandable_blockquote")
-        self.assertFalse(any(block.get("type") == "buttons" for block in test_blocks[:2]))
+        self.assertEqual(test_blocks[1], {
+            "type": "heading",
+            "text": "2 files updated",
+            "size": 3,
+        })
+        self.assertEqual(test_blocks[2], {"type": "divider"})
+        self.assertEqual(test_blocks[3]["type"], "expandable_blockquote")
+        file_items = test_blocks[3]["blocks"][0]["items"]
+        self.assertEqual([item["blocks"][0]["text"] for item in file_items], ["one.json", "two.json"])
+        self.assertEqual([block["summary"] for block in test_blocks if block["type"] == "details"], ["AI Summary"])
+        self.assertEqual(test_blocks[-1], {
+            "type": "footer",
+            "text": [
+                {"type": "bold", "text": "@BotApiNews"},
+                " • ",
+                {
+                    "type": "button",
+                    "button": {
+                        "text": "Commit",
+                        "style": "primary",
+                        "url": "https://github.com/example/data/commit/abc123",
+                    },
+                },
+            ],
+        })
+        self.assertFalse(any(block.get("type") == "buttons" for block in test_blocks))
 
         production_blocks = main._rich_notification_blocks(
-            title="🆕 New Files",
+            title="New Files",
             environment="production",
             new_names=["new.json"],
             ai_text="Explains the new resource.",
         )
-        self.assertEqual(production_blocks[0]["text"][0], {
-            "type": "button",
-            "button": {
-                "text": "Production Server",
-                "style": "primary",
-                "disabled": {},
-            },
+        self.assertEqual(production_blocks[1], {
+            "type": "heading",
+            "text": "1 new file",
+            "size": 3,
         })
-        self.assertEqual(
-            production_blocks[1]["text"],
-            "🆕 New Files — Production Server",
-        )
-        self.assertEqual(
-            production_blocks[2],
-            {"type": "footer", "text": "New: 1 file"},
-        )
-        self.assertFalse(any(block.get("type") == "buttons" for block in production_blocks[:2]))
+        self.assertEqual(production_blocks[-1], {
+            "type": "footer",
+            "text": [{"type": "bold", "text": "@BotApiNews"}],
+        })
 
+    def test_mixed_file_counts_use_changed_heading(self):
+        blocks = main._rich_notification_blocks(
+            title="Changes",
+            updated_names=["updated.json"],
+            new_names=["new.json", "another-new.json"],
+            ai_text="Summary",
+        )
+        self.assertEqual(blocks[0], {
+            "type": "heading",
+            "text": "3 files changed",
+            "size": 3,
+        })
     def test_inline_rich_text_button_is_counted_in_message_character_limit(self):
         blocks = [
             main._rich_paragraph([{
