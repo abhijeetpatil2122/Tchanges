@@ -711,10 +711,10 @@
     "version": 23572900
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "e5cff1bac9f732a94b69b90c920aae895f5cd14651236ad9985666b5c719338c",
+    "hash": "857cb70f6139e323fd7912d97372dd285901b65b5a817d4abc99b0cf88ecc105",
     "size": 22616,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-18 00:13:08"
+    "last_check": "2026-12-18 07:15:05"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "1b5f61fcd8466878d5e162910c6b6151b4c73424977e8178f911b3c91d22b3e4",
@@ -724,11 +724,11 @@
     "version": 2608917
   },
   "method:langpack.getLangPack@macos/ca": {
-    "hash": "779188914e6d6d1e7c8c40c77d781ed5ef8845f7e6865c448efa8cd10aa4c219",
-    "size": 1311847,
+    "hash": "17751d5fbf8350bad2cd6a8ff46043fcadd29d2bd608e29e12f7b56ec6b671b5",
+    "size": 1312399,
     "filename": "langpack/macos/lang/ca/getLangPack.json",
-    "last_check": "2026-11-26 04:37:23",
-    "version": 2471494
+    "last_check": "2026-12-18 07:15:05",
+    "version": 3035030
   },
   "method:langpack.getLangPack@macos/cs": {
     "hash": "c5f5463bd1e9fcbb286fb6986650d83716350446e793fe31981b7533a0a72862",
@@ -905,11 +905,11 @@
     "version": 6550773
   },
   "method:langpack.getLangPack@tdesktop/ca": {
-    "hash": "63fb53eeea778fc8d4e8faab3f5f4284d35e4b2142c981fb6518c2ea0e5caf8f",
-    "size": 1413399,
+    "hash": "38c66935e2fe83ccb4ab78acfff651bd260f40c9359e6665db8963b71d14ca81",
+    "size": 1413397,
     "filename": "langpack/tdesktop/lang/ca/getLangPack.json",
-    "last_check": "2026-12-18 07:00:37",
-    "version": 6574827
+    "last_check": "2026-12-18 07:15:05",
+    "version": 6574834
   },
   "method:langpack.getLangPack@tdesktop/cs": {
     "hash": "2db0d6d2b69dfcb26994a11ac1439d7396dd39667ab0325cf9df4d52e680dc92",
@@ -1073,10 +1073,10 @@
     "version": 6550892
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "b9b1d7f9dee06c288af61fb3c2507bf2445ac37aa5d3a46ffe64ffc58910a131",
+    "hash": "8df09f0df0e359f54a05d11b57cec5f8bf2d78dbcbe1133aeb5a2c4985514309",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-18 07:11:08"
+    "last_check": "2026-12-18 07:15:05"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "03292ff3c339611fee77d1a575b4523a6b30bbde306d964e83df4c68054da896",
@@ -1093,11 +1093,11 @@
     "version": 459588
   },
   "method:langpack.getLangPack@weba/ca": {
-    "hash": "5b7b062ece9d922f3e281565b6cc61ecd4c3de9c51f4656065417f1d9bc741ae",
-    "size": 594425,
+    "hash": "a22be04c181b225f2c6e3be4d7dfb592ec4404ea97cbc2a89c37cf1ccdf56f71",
+    "size": 647717,
     "filename": "langpack/weba/lang/ca/getLangPack.json",
-    "last_check": "2026-12-18 07:11:08",
-    "version": 465475
+    "last_check": "2026-12-18 07:15:05",
+    "version": 465479
   },
   "method:langpack.getLangPack@weba/cs": {
     "hash": "4423595302861ccf207499f3aafe402229294770d464db68bfac3f65006dfe67",
@@ -1289,10 +1289,10 @@
     "version": 463360
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "9f11ce5e3cba03f0e2dd31535d20cec1bcdd3096233b5cf4b3cfa243053b127c",
+    "hash": "9cdb426fdd2184472c217f29dcbca96de35eeb00a649601de8120d48b45c5213",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-18 07:00:37"
+    "last_check": "2026-12-18 07:15:05"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "9f4c5380174ccfa2a789982ac9687f867e4beb1ae525c6b6adb0967f4c38ed93",
@@ -1309,11 +1309,11 @@
     "version": 398276
   },
   "method:langpack.getLangPack@webk/ca": {
-    "hash": "4610008319150ff80ddaed7f85b1b857007f2f950debedc19d657a92fde453b0",
-    "size": 854379,
+    "hash": "fdec430380d401f0ea0c583ff45e49f28b245051fd58373da4fc216e3e59fcfe",
+    "size": 854863,
     "filename": "langpack/webk/lang/ca/getLangPack.json",
-    "last_check": "2026-12-18 07:00:37",
-    "version": 412911
+    "last_check": "2026-12-18 07:15:05",
+    "version": 412917
   },
   "method:langpack.getLangPack@webk/cs": {
     "hash": "038fa3cdc73942f43dd2c353d6d07857fa0c714949b796600b9cfeaa568791d9",
