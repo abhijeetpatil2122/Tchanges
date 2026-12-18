@@ -1617,11 +1617,11 @@
     "version": 6550796
   },
   "method:langpack.getLangPack@tdesktop/ta": {
-    "hash": "4aa724f5bff23e23c439eb29c69b86d8162b78307fdf443cfcf04986bb25d87e",
-    "size": 1956275,
+    "hash": "547fb88c368ca0b57f0e9851610c4d9d26b080435ac374468ed99e6e06d76806",
+    "size": 1956267,
     "filename": "langpack/tdesktop/lang/ta/getLangPack.json",
-    "last_check": "2026-12-17 18:39:22",
-    "version": 6573685
+    "last_check": "2026-12-18 12:56:57",
+    "version": 6575054
   },
   "method:langpack.getLangPack@tdesktop/vi": {
     "hash": "d56f77d6697bfab9329c40576efca51358692cb75c22a48fb5f45eaaab443d8c",
@@ -2247,11 +2247,11 @@
     "version": 3030459
   },
   "method:langpack.getLangPack@macos/ta": {
-    "hash": "de785d89119a4d4cbfdfea83a2491bed7fb9346fd7df52eddb0cfa93d539ec5a",
-    "size": 2699823,
+    "hash": "459981c384e0047e62d67a1da250df00467b30149f8b2827048231e6c0bf188f",
+    "size": 2699870,
     "filename": "langpack/macos/lang/ta/getLangPack.json",
-    "last_check": "2026-12-18 12:31:59",
-    "version": 3035330
+    "last_check": "2026-12-18 12:56:57",
+    "version": 3035436
   },
   "method:langpack.getLangPack@macos/tg": {
     "hash": "d1c45f58506f1309d8a53b6036c7b116c5105ff86d2b98c9bd83a84fcec00f1f",
