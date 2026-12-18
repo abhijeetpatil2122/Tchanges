@@ -372,10 +372,10 @@
     "last_check": "2026-11-10 17:42:25"
   },
   "method:help.getAppConfig": {
-    "hash": "f644c09f33b62ac72d2a5a7a227301b1c09ee33f6472754f006a7fe06b74f031",
-    "size": 76428,
+    "hash": "18b4de9df8e37ec53d1d52e5aca31aa7bc04a39f5621adb6033873882a155573",
+    "size": 76781,
     "filename": "data-repository/test/config/help.getAppConfig.json",
-    "last_check": "2026-12-18 10:28:14"
+    "last_check": "2026-12-18 23:02:34"
   },
   "method:help.getCountriesList": {
     "hash": "d5e192a108ef6725e9a5d6ee1ee9ee6852ed18ddc2af93623562d5dd48ef697d",
