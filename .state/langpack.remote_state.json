@@ -1897,11 +1897,11 @@
     "version": 23640296
   },
   "method:langpack.getLangPack@tdesktop/gl": {
-    "hash": "f6fdf6636648a5a11d7673fa86dc29ba0c0795202c1a9172ead516a02a84f463",
-    "size": 1377039,
+    "hash": "0973af64158071766e4b2b2d352138048ed745fb60df1189db8e881e2415103a",
+    "size": 1377040,
     "filename": "langpack/tdesktop/lang/gl/getLangPack.json",
-    "last_check": "2026-12-18 04:15:42",
-    "version": 6574806
+    "last_check": "2026-12-18 19:07:13",
+    "version": 6575603
   },
   "method:langpack.getLangPack@ios/hy": {
     "hash": "7abd5ac5d6c2146b47ac332904e665b6b0602cb457b3d969c88db1754e952715",
