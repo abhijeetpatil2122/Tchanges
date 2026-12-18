@@ -82,6 +82,7 @@ async def replay(env: str, sha: str, repo: Path, repo_url: str):
                 main._rich_file_list(filenames)
             )
 
+        diff_text = main._git_notification_diff(env, sha, filenames)
         blocks = main._rich_notification_blocks(
             title=(
                 f"{len(filenames)} file" + ("" if len(filenames) == 1 else "s") + " removed"
@@ -89,6 +90,7 @@ async def replay(env: str, sha: str, repo: Path, repo_url: str):
             ),
             environment="production" if env == "prod" else "test",
             ai_text=ai_text,
+            diff_text=diff_text,
             commit_url=f"{base_url}/commit/{sha}",
             extra_sections=extra_sections,
             **kwargs,
