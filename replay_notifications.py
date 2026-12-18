@@ -83,7 +83,10 @@ async def replay(env: str, sha: str, repo: Path, repo_url: str):
             )
 
         blocks = main._rich_notification_blocks(
-            title=title,
+            title=(
+                f"{len(filenames)} file" + ("" if len(filenames) == 1 else "s") + " removed"
+                if change_type == "removed" else title
+            ),
             environment="production" if env == "prod" else "test",
             ai_text=ai_text,
             commit_url=f"{base_url}/commit/{sha}",
