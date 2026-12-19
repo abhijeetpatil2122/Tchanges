@@ -180,7 +180,7 @@ class CustomTlRequestTests(unittest.TestCase):
                 {"currency": "EUR", "rate": 8.88},
             ],
         }
-        encode = lambda value: (main.json.dumps(value) + "\\n").encode()
+        encode = lambda value: (main.json.dumps(value) + "\n").encode()
         self.assertEqual(
             main.normalize_telegram_method_for_compare(encode(first)),
             main.normalize_telegram_method_for_compare(encode(second)),
@@ -200,7 +200,7 @@ class CustomTlRequestTests(unittest.TestCase):
             {"_": "types.VoipModel", "version": 1, "languages": ["en"],
              "document": {"id": 11, "access_hash": 999, "file_reference": "b"}}
         ]
-        encode = lambda value: (main.json.dumps(value) + "\\n").encode()
+        encode = lambda value: (main.json.dumps(value) + "\n").encode()
         self.assertEqual(
             main.normalize_telegram_method_for_compare(encode(first)),
             main.normalize_telegram_method_for_compare(encode(second)),
