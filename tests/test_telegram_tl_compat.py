@@ -311,7 +311,9 @@ class AgentProvidersTlTests(unittest.TestCase):
         encoded = (
             Int(telegram_tl.AGENT_PROVIDERS_ID, signed=False)
             + Long(123456)
-            + Vector([provider], provider_type)
+            + Int(Vector.ID, signed=False)
+            + Int(1)
+            + provider.write()
         )
         decoded = TLObject.read(BytesIO(encoded))
         payload = main.pyrogram_raw_to_dict(decoded)
