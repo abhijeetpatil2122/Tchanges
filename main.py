@@ -701,7 +701,13 @@ def build_telegram_method_request(
         GetAppConfig, GetCdnConfig, GetConfig, GetCountriesList, GetInviteText,
         GetPassportConfig, GetPremiumPromo, GetPromoData, GetTimezonesList,
     )
-    from pyrogram.raw.functions.messages import GetTranscriptionModels
+    from pyrogram.raw.functions.messages import (
+        GetShareThemeBackdrops,
+        GetTranscriptionModels,
+        GetVoipModels,
+    )
+    from pyrogram.raw.functions.feed import GetInterestCategories
+    from pyrogram.raw.functions.payments import GetCurrencyRates
     from pyrogram.raw.functions.langpack import GetDifference, GetLangPack, GetLanguages
 
     default_lang_pack, default_lang_code = telegram_lang_settings()
@@ -719,6 +725,14 @@ def build_telegram_method_request(
         "help.getPromoData": lambda: GetPromoData(),
         # Global transcription model catalog; version=1 returns the current list.
         "messages.getTranscriptionModels": lambda: GetTranscriptionModels(version=1),
+        # Global share-theme catalogue; hash=0 requests the complete list.
+        "messages.getShareThemeBackdrops": lambda: GetShareThemeBackdrops(hash=0),
+        # Global interest catalogue; selected account-specific choices are scrubbed.
+        "feed.getInterestCategories": lambda: GetInterestCategories(hash=0),
+        # Global VoIP model catalogue; the invocation path probes the int32 ceiling.
+        "messages.getVoipModels": lambda: GetVoipModels(version=1),
+        # Public GRAM/fiat rates; the currency set is tracked, not volatile values.
+        "wallet.getCurrencyRates": lambda: GetCurrencyRates(),
         # This method exists in the pinned source build; its response is scrubbed
         # to keep only the global default tones before it is committed.
         "aicompose.getTones": lambda: _build_aicompose_get_tones_request(),
@@ -757,6 +771,10 @@ _TRANSCRIPTION_MODELS_STATE = {
     "test": {"version": 1, "checked_at": 0.0},
 }
 _TRANSCRIPTION_MODELS_PROBE_CEILING = 2**31 - 1
+_VOIP_MODELS_STATE = {
+    "prod": {"version": 1, "checked_at": 0.0},
+    "test": {"version": 1, "checked_at": 0.0},
+}
 
 
 def _transcription_models_key(models) -> tuple[int, int]:
@@ -808,6 +826,19 @@ async def _invoke_transcription_models(tg_client, env: str):
     )
 
 
+async def _invoke_voip_models(tg_client, env: str):
+    """Version-aware polling for the global VoIP model catalogue."""
+    from pyrogram.raw.functions.messages import GetVoipModels
+
+    return await _invoke_versioned_models(
+        tg_client,
+        env,
+        _VOIP_MODELS_STATE,
+        GetVoipModels,
+        f"{env} VoIP",
+    )
+
+
 async def invoke_telegram_method(
     tg_client,
     method_name: str,
@@ -819,6 +850,8 @@ async def invoke_telegram_method(
     """Выполняет method:* запрос и возвращает raw-результат Pyrogram."""
     if method_name == "messages.getTranscriptionModels":
         return await _invoke_transcription_models(tg_client, env)
+    if method_name == "messages.getVoipModels":
+        return await _invoke_voip_models(tg_client, env)
     if method_name == "messages.getMapIndex":
         return await _invoke_map_index(tg_client, env)
     return await tg_client.invoke(
@@ -1058,11 +1091,30 @@ def normalize_telegram_method_for_compare(content: bytes) -> bytes:
             json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\n"
         ).encode("utf-8")
 
+    # CurrencyRates values fluctuate frequently; track only which currencies
+    # Telegram currently exposes, not the live exchange-rate numbers.
+    if isinstance(payload, dict) and payload.get("_") in (
+        "types.CurrencyRates",
+        "types.payments.CurrencyRates",
+    ):
+        rates = payload.get("rates")
+        if isinstance(rates, list):
+            payload = dict(payload)
+            payload["_"] = "types.CurrencyRates"
+            payload["rates"] = [
+                item.get("currency") if isinstance(item, dict) else item
+                for item in rates
+            ]
+        return (
+            json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\\n"
+        ).encode("utf-8")
+
     # messages.getTranscriptionModels: file_reference и access_hash — handles
     # файлов, могут меняться без изменения списка моделей. Для сравнения их
     # выкидываем и сортируем модели по стабильным полям.
     if isinstance(payload, list) and payload and all(
-        isinstance(item, dict) and item.get("_") == "types.TranscriptionModel"
+        isinstance(item, dict)
+        and item.get("_") in ("types.TranscriptionModel", "types.VoipModel")
         for item in payload
     ):
         cleaned = []
@@ -1078,6 +1130,7 @@ def normalize_telegram_method_for_compare(content: bytes) -> bytes:
 
         cleaned.sort(
             key=lambda item: (
+                item.get("_", ""),
                 item.get("version", 0),
                 (item.get("document") or {}).get("id", 0),
                 tuple(item.get("languages") or []),
