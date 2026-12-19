@@ -200,9 +200,15 @@ def register_agent_provider_types():
 
             @staticmethod
             def read(b, *args):
+                hash_value = Long.read(b)
+                vector_id = Int.read(b, signed=False)
+                if vector_id != Vector.ID:
+                    raise ValueError(
+                        f"Invalid agent.providers vector constructor: 0x{vector_id:08x}"
+                    )
                 return Providers(
-                    hash=Long.read(b),
-                    providers=TLObject.read(b, provider_type),
+                    hash=hash_value,
+                    providers=Vector.read(b, provider_type),
                 )
 
             def write(self):
