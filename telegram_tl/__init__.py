@@ -5,10 +5,10 @@ The pinned Kurigram schema and advertised connection layer remain unchanged.
 """
 import asyncio
 
-ONRAMP_PROVIDERS_CRC = b"\\xdc\\x00\\x3e\\x3f"
+ONRAMP_PROVIDERS_CRC = b"\xdc\x00\x3e\x3f"
 ONRAMP_CRYPTO_CURRENCY = "gram"
-GET_BACKUP_HOLDER_DCS_CRC = b"\\x94\\xd4\\x79\\xd1"
-GET_MAP_INDEX_CRC = b"\\x10\\x46\\xa5\\xb6"
+GET_BACKUP_HOLDER_DCS_CRC = b"\x94\xd4\x79\xd1"
+GET_MAP_INDEX_CRC = b"\x10\x46\xa5\xb6"
 MAP_INDEX_ID = 0x5D6F1E18
 MAP_INDEX_FALLBACK_VERSION = 20261130
 
