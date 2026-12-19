@@ -1135,11 +1135,11 @@
     "version": 465637
   },
   "method:langpack.getLangPack@weba/fi": {
-    "hash": "2de3102ff4b1cc11d628079b181c0258e3c336d6980622f3a1665c38418d1e55",
-    "size": 700798,
+    "hash": "1432fc678c6388a20cafe2fc44ee3c86a409570320ffff081bccf8448a7e3a57",
+    "size": 701121,
     "filename": "langpack/weba/lang/fi/getLangPack.json",
-    "last_check": "2026-12-19 19:34:36",
-    "version": 466858
+    "last_check": "2026-12-19 22:59:51",
+    "version": 466880
   },
   "method:langpack.getLangPack@weba/fr": {
     "hash": "eb857852991632f214ba64c456ef15dd9cab81933ae087d34d658a6722e69014",
