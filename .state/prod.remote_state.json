@@ -114,10 +114,10 @@
     "last_check": "2026-12-04 20:02:07"
   },
   "method:help.getAppConfig": {
-    "hash": "0fd609249283c26218a029ba2bafa0a4e7644a10611c966ceeac1cefd986a84a",
-    "size": 89396,
+    "hash": "93c55eba7be811cbe4b7340016048ebf79d052162d4f7037f091e9fff149a8dc",
+    "size": 89746,
     "filename": "data-repository/production/config/help.getAppConfig.json",
-    "last_check": "2026-12-19 17:06:15"
+    "last_check": "2026-12-19 18:09:47"
   },
   "method:help.getCountriesList": {
     "hash": "71fb5c9a05920f235feb34ebe6b649e6d95875556c1c73a0d64c8b0bdd1cc95c",
@@ -840,10 +840,10 @@
     "last_check": "2026-12-19 04:26:22"
   },
   "method:payments.getOnrampProviders": {
-    "hash": "16da5abe754d1b1dd7ff5d38ed0ff5ad82fafe7402223b390d1f6806fbfa941c",
-    "size": 248,
+    "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "size": 3,
     "filename": "data-repository/production/json/payments.getOnrampProviders.json",
-    "last_check": "2026-12-19 04:26:22"
+    "last_check": "2026-12-19 18:09:47"
   },
   "method:messages.getShareThemeBackdrops": {
     "hash": "cf831b1ec1aaf6b4e78b54c0a5ac536b7a0d6976f053fd68ed40d781476e6708",
