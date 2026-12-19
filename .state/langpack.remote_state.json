@@ -1456,11 +1456,11 @@
     "version": 412528
   },
   "method:langpack.getLangPack@webk/sr": {
-    "hash": "5916034a57945a126df83b68877323198bbe597c20e9fe7c9e6cc890822842f6",
-    "size": 1056099,
+    "hash": "e5e941a033eb3b0523996fe3843fcab0f2c9d1a4a9a78bdaba6d984c7d0d2a97",
+    "size": 1056111,
     "filename": "langpack/webk/lang/sr/getLangPack.json",
-    "last_check": "2026-12-19 23:35:55",
-    "version": 415254
+    "last_check": "2026-12-19 23:46:21",
+    "version": 415256
   },
   "method:langpack.getLangPack@webk/tr": {
     "hash": "1986b21382c350205193050a895c68eaea0b753590b69e4e7b9252522e23dac8",
