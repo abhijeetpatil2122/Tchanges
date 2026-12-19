@@ -206,9 +206,12 @@ def register_agent_provider_types():
                 )
 
             def write(self):
-                return Int(AGENT_PROVIDERS_ID, signed=False) + Long(self.hash) + Vector(
-                    self.providers, provider_type
+                vector = (
+                    Int(Vector.ID, signed=False)
+                    + Int(len(self.providers))
+                    + b"".join(provider.write() for provider in self.providers)
                 )
+                return Int(AGENT_PROVIDERS_ID, signed=False) + Long(self.hash) + vector
 
         Providers.ID = AGENT_PROVIDERS_ID
         Providers.__name__ = "Providers"
