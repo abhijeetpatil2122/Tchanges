@@ -1055,7 +1055,7 @@ def normalize_telegram_method_for_compare(content: bytes) -> bytes:
                 document.pop("access_hash", None)
                 payload[section] = document
         return (
-            json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\\n"
+            json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\n"
         ).encode("utf-8")
 
     # messages.getTranscriptionModels: file_reference и access_hash — handles
