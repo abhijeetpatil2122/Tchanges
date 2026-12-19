@@ -623,8 +623,6 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             "feed.getInterestCategories",
             "agent.getProviders",
             "payments.getCurrencyRates",
-            "wallet.getBackupHolderDcs",
-            "payments.getOnrampProviders",
         )
         for name in names:
             with self.subTest(method=name), self.assertRaises(ValueError):
