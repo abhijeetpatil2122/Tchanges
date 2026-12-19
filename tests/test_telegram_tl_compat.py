@@ -1,0 +1,194 @@
+import copy
+import unittest
+from types import SimpleNamespace
+from unittest.mock import AsyncMock
+
+from pyrogram.raw.core import Int, String
+import telegram_tl
+import main
+
+
+class CustomTlRequestTests(unittest.TestCase):
+    def test_onramp_request_wire_format_is_unchanged(self):
+        request = telegram_tl.build_onramp_providers_request()
+        self.assertEqual(
+            bytes(request),
+            telegram_tl.ONRAMP_PROVIDERS_CRC
+            + Int(1)
+            + String(telegram_tl.ONRAMP_CRYPTO_CURRENCY),
+        )
+
+    def test_backup_holder_request_wire_format_is_unchanged(self):
+        request = telegram_tl.build_backup_holder_dcs_request()
+        self.assertEqual(bytes(request), telegram_tl.GET_BACKUP_HOLDER_DCS_CRC)
+
+    def test_map_index_request_uses_constructor_and_int32_version(self):
+        request = telegram_tl.build_map_index_request(20261219)
+        self.assertEqual(
+            bytes(request),
+            telegram_tl.GET_MAP_INDEX_CRC + Int(20261219),
+        )
+
+    def test_map_index_constructor_is_registered_and_decodes_documents(self):
+        from pyrogram import raw
+
+        map_type = telegram_tl.register_map_index_type()
+        self.assertEqual(map_type.ID, telegram_tl.MAP_INDEX_ID)
+        document = raw.types.Document(
+            id=123,
+            access_hash=456,
+            file_reference=b"ref",
+            date=100,
+            mime_type="application/octet-stream",
+            size=10,
+            dc_id=4,
+            attributes=[],
+        )
+        decoded = map_type(index=document, style=document, glyphs=document)
+        payload = main.pyrogram_raw_to_dict(decoded)
+        self.assertEqual(payload["_"], "MapIndex")
+        self.assertEqual(payload["index"]["id"], 123)
+
+    def test_map_version_is_read_from_app_config(self):
+        app_config = SimpleNamespace(
+            config=SimpleNamespace(
+                value=[
+                    SimpleNamespace(key="other", value=SimpleNamespace(value="x")),
+                    SimpleNamespace(key="map_version", value=SimpleNamespace(value="20261219")),
+                ]
+            )
+        )
+        self.assertEqual(telegram_tl.extract_map_version(app_config), 20261219)
+
+    def test_invalid_map_version_is_ignored(self):
+        app_config = SimpleNamespace(
+            config=SimpleNamespace(
+                value=[SimpleNamespace(key="map_version", value="not-an-int")]
+            )
+        )
+        self.assertIsNone(telegram_tl.extract_map_version(app_config))
+
+    def test_custom_registry_exposes_expected_methods(self):
+        self.assertEqual(
+            set(telegram_tl.REQUEST_BUILDERS),
+            {
+                "wallet.getBackupHolderDcs",
+                "payments.getOnrampProviders",
+                "messages.getMapIndex",
+            },
+        )
+
+    def test_main_builder_routes_map_index_to_custom_registry(self):
+        request = main.build_telegram_method_request("messages.getMapIndex")
+        self.assertEqual(
+            bytes(request),
+            telegram_tl.GET_MAP_INDEX_CRC
+            + Int(telegram_tl.MAP_INDEX_FALLBACK_VERSION),
+        )
+
+    def test_main_builder_keeps_existing_custom_methods_available(self):
+        self.assertEqual(
+            bytes(main.build_telegram_method_request("wallet.getBackupHolderDcs")),
+            telegram_tl.GET_BACKUP_HOLDER_DCS_CRC,
+        )
+        self.assertEqual(
+            bytes(main.build_telegram_method_request("payments.getOnrampProviders")),
+            telegram_tl.ONRAMP_PROVIDERS_CRC
+            + Int(1)
+            + String(telegram_tl.ONRAMP_CRYPTO_CURRENCY),
+        )
+
+    def test_map_index_comparison_ignores_rotating_document_handles(self):
+        payload_a = {
+            "_": "types.MapIndex",
+            "index": {"_": "types.Document", "id": 1, "access_hash": 10, "file_reference": "a", "size": 20},
+            "style": {"_": "types.Document", "id": 2, "access_hash": 11, "file_reference": "b", "size": 30},
+            "glyphs": {"_": "types.Document", "id": 3, "access_hash": 12, "file_reference": "c", "size": 40},
+        }
+        payload_b = copy.deepcopy(payload_a)
+        for number, key in enumerate(("index", "style", "glyphs"), start=100):
+            payload_b[key]["access_hash"] = number
+            payload_b[key]["file_reference"] = f"rotated-{number}"
+
+        encode = lambda value: (main.json.dumps(value) + "\n").encode()
+        self.assertEqual(
+            main.normalize_telegram_method_for_compare(encode(payload_a)),
+            main.normalize_telegram_method_for_compare(encode(payload_b)),
+        )
+        payload_b["glyphs"]["size"] = 999
+        self.assertNotEqual(
+            main.normalize_telegram_method_for_compare(encode(payload_a)),
+            main.normalize_telegram_method_for_compare(encode(payload_b)),
+        )
+
+    def test_need_doc_invalid_is_treated_as_unavailable(self):
+        self.assertTrue(main.is_telegram_method_unavailable(RuntimeError("500 NEED_DOC_INVALID")))
+
+    def test_existing_layer_advertisement_is_unchanged(self):
+        import pyrogram.raw.all as raw_all
+        import pyrogram.session.session as session_module
+
+        self.assertEqual(raw_all.layer, 239)
+        self.assertEqual(session_module.layer, 239)
+
+
+class MapIndexInvocationTests(unittest.IsolatedAsyncioTestCase):
+    async def test_invocation_uses_latest_app_config_version_and_sends_once(self):
+        original_state = copy.deepcopy(telegram_tl._MAP_INDEX_STATE)
+        try:
+            telegram_tl._MAP_INDEX_STATE["test"] = {"version": telegram_tl.MAP_INDEX_FALLBACK_VERSION}
+            session = SimpleNamespace(
+                is_started=SimpleNamespace(wait=AsyncMock()),
+                WAIT_TIMEOUT=1,
+                send=AsyncMock(return_value="map-response"),
+            )
+            client = SimpleNamespace(
+                session=session,
+                no_updates=False,
+                invoke=AsyncMock(
+                    return_value=SimpleNamespace(
+                        config=SimpleNamespace(
+                            value=[
+                                SimpleNamespace(
+                                    key="map_version",
+                                    value=SimpleNamespace(value=20261219),
+                                )
+                            ]
+                        )
+                    )
+                ),
+            )
+            result = await telegram_tl.invoke_map_index(client, "test")
+            self.assertEqual(result, "map-response")
+            self.assertEqual(session.send.await_count, 1)
+            sent = session.send.await_args.args[0]
+            self.assertEqual(bytes(sent), telegram_tl.GET_MAP_INDEX_CRC + Int(20261219))
+        finally:
+            telegram_tl._MAP_INDEX_STATE.clear()
+            telegram_tl._MAP_INDEX_STATE.update(original_state)
+
+    async def test_app_config_failure_uses_safe_fallback_version(self):
+        original_state = copy.deepcopy(telegram_tl._MAP_INDEX_STATE)
+        try:
+            telegram_tl._MAP_INDEX_STATE["prod"] = {"version": 20261130}
+            session = SimpleNamespace(
+                is_started=SimpleNamespace(wait=AsyncMock()),
+                WAIT_TIMEOUT=1,
+                send=AsyncMock(return_value="fallback-response"),
+            )
+            client = SimpleNamespace(
+                session=session,
+                no_updates=False,
+                invoke=AsyncMock(side_effect=RuntimeError("config unavailable")),
+            )
+            result = await telegram_tl.invoke_map_index(client, "prod")
+            self.assertEqual(result, "fallback-response")
+            sent = session.send.await_args.args[0]
+            self.assertEqual(bytes(sent), telegram_tl.GET_MAP_INDEX_CRC + Int(20261130))
+        finally:
+            telegram_tl._MAP_INDEX_STATE.clear()
+            telegram_tl._MAP_INDEX_STATE.update(original_state)
+
+
+if __name__ == "__main__":
+    unittest.main()
