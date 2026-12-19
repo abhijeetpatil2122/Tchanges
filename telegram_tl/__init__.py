@@ -208,7 +208,7 @@ def register_agent_provider_types():
                     )
                 return Providers(
                     hash=hash_value,
-                    providers=Vector.read(b, provider_type),
+                    providers=Vector.read(b, TLObject),
                 )
 
             def write(self):
