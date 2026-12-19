@@ -378,10 +378,10 @@
     "last_check": "2026-12-18 23:02:34"
   },
   "method:help.getCountriesList": {
-    "hash": "d5e192a108ef6725e9a5d6ee1ee9ee6852ed18ddc2af93623562d5dd48ef697d",
-    "size": 80300,
-    "filename": "data-repository/test/json/help.getCountriesList.json",
-    "last_check": "2026-11-26 07:23:13"
+    "hash": "71fb5c9a05920f235feb34ebe6b649e6d95875556c1c73a0d64c8b0bdd1cc95c",
+    "size": 73124,
+    "filename": "data-repository/test/config/help.getCountriesList.json",
+    "last_check": "2026-12-19 04:25:50"
   },
   "method:help.getTimezonesList": {
     "hash": "334950b838251c44e7113fb821d083012fc32dc8e8d48c15bce1d4385cdc14d4",
@@ -3136,5 +3136,29 @@
     "size": 6344,
     "filename": "data-repository/test/js/variant-y/games.js",
     "last_check": "2026-12-11 07:58:31"
+  },
+  "method:wallet.getCurrencyRates": {
+    "hash": "83129a12431a09813264bc00251ee819b6037d37d9055e69a5cd42e7201df26d",
+    "size": 8974,
+    "filename": "data-repository/test/json/wallet.getCurrencyRates.json",
+    "last_check": "2026-12-19 04:25:50"
+  },
+  "method:payments.getOnrampProviders": {
+    "hash": "16da5abe754d1b1dd7ff5d38ed0ff5ad82fafe7402223b390d1f6806fbfa941c",
+    "size": 248,
+    "filename": "data-repository/test/json/payments.getOnrampProviders.json",
+    "last_check": "2026-12-19 04:25:50"
+  },
+  "method:messages.getShareThemeBackdrops": {
+    "hash": "cf831b1ec1aaf6b4e78b54c0a5ac536b7a0d6976f053fd68ed40d781476e6708",
+    "size": 18643,
+    "filename": "data-repository/test/json/messages.getShareThemeBackdrops.json",
+    "last_check": "2026-12-19 04:25:50"
+  },
+  "method:messages.getVoipModels": {
+    "hash": "1c8929eb05ebdf7836493887332c324e434c027b40dca04a759366c95abafff1",
+    "size": 556,
+    "filename": "data-repository/test/json/messages.getVoipModels.json",
+    "last_check": "2026-12-19 04:25:50"
   }
 }
