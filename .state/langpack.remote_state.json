@@ -933,11 +933,11 @@
     "version": 6550767
   },
   "method:langpack.getLangPack@tdesktop/es": {
-    "hash": "ad19f42ec3c34c5bb9f8935e912b4563a22cc28d33c00d695aa3d3d874078452",
-    "size": 1410099,
+    "hash": "17a83d98d2e75cacf0a76e2703b7703ea7ca39ca62664b0c72048af3d62ae6ba",
+    "size": 1409616,
     "filename": "langpack/tdesktop/lang/es/getLangPack.json",
-    "last_check": "2026-12-19 21:00:39",
-    "version": 6614709
+    "last_check": "2026-12-19 21:13:01",
+    "version": 6614791
   },
   "method:langpack.getLangPack@tdesktop/fi": {
     "hash": "5233cdb4b53b5333fc30c5384e0a440094c430103b71c35ba5269ab7c7c112ff",
