@@ -285,6 +285,15 @@ class MapIndexInvocationTests(unittest.IsolatedAsyncioTestCase):
 
 
 class AgentProvidersTlTests(unittest.TestCase):
+    def test_main_builder_routes_agent_get_providers_to_compatibility_request(self):
+        from pyrogram.raw.core import Long
+
+        request = main.build_telegram_method_request("agent.getProviders")
+        self.assertEqual(
+            bytes(request),
+            telegram_tl.GET_AGENT_PROVIDERS_CRC + Long(0),
+        )
+
     def test_agent_get_providers_request_uses_verified_constructor_and_hash(self):
         from pyrogram.raw.core import Long
 
