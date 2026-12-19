@@ -16,7 +16,8 @@ method:langpack.getLangPack
 # messages.getShareThemeBackdrops
 # feed.getInterestCategories
 method:messages.getTranscriptionModels messages.getTranscriptionModels.json
-# agent.getProviders
+# agent.getProviders is a public catalogue probe; Telegram may return AGENT_NOT_AVAILABLE.
+method:agent.getProviders agent.getProviders.json
 # payments.getCurrencyRates
 # wallet.getBackupHolderDcs
 # payments.getOnrampProviders
