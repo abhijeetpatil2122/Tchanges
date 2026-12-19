@@ -232,3 +232,10 @@ https://themes.telegram.org/css/themes.css
 
 # Layer 240: global map resource index (index/style/glyphs Documents).
 method:messages.getMapIndex messages.getMapIndex.json
+# Additional read-only global methods from the updated TL schema.
+method:wallet.getCurrencyRates wallet.getCurrencyRates.json
+method:wallet.getBackupHolderDcs wallet.getBackupHolderDcs.json
+method:payments.getOnrampProviders payments.getOnrampProviders.json
+method:messages.getShareThemeBackdrops messages.getShareThemeBackdrops.json
+method:feed.getInterestCategories feed.getInterestCategories.json
+method:messages.getVoipModels messages.getVoipModels.json
