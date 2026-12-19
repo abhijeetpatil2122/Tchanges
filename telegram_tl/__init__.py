@@ -177,7 +177,7 @@ def register_agent_provider_types():
                 flags = 1 if self.models_searchable else 0
                 if self.icon_emoji_id is not None:
                     flags |= 1 << 1
-                payload = Int(flags)
+                payload = Int(AGENT_PROVIDER_ID, signed=False) + Int(flags)
                 payload += String(self.id) + String(self.title)
                 payload += String(self.vendor) + String(self.key_url)
                 if self.icon_emoji_id is not None:
@@ -202,7 +202,7 @@ def register_agent_provider_types():
             def read(b, *args):
                 return Providers(
                     hash=Long.read(b),
-                    providers=Vector.read(b, provider_type),
+                    providers=TLObject.read(b, provider_type),
                 )
 
             def write(self):
