@@ -46,7 +46,7 @@ class CustomTlRequestTests(unittest.TestCase):
         )
         decoded = map_type(index=document, style=document, glyphs=document)
         payload = main.pyrogram_raw_to_dict(decoded)
-        self.assertEqual(payload["_"], "MapIndex")
+        self.assertEqual(payload["_"], "types.MapIndex")
         self.assertEqual(payload["index"]["id"], 123)
 
     def test_map_version_is_read_from_app_config(self):
