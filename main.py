@@ -1045,7 +1045,7 @@ def normalize_telegram_method_for_compare(content: bytes) -> bytes:
 
     # messages.getMapIndex returns three Documents. Ignore rotating download
     # handles while preserving stable document metadata and IDs.
-    if isinstance(payload, dict) and payload.get("_") == "types.MapIndex":
+    if isinstance(payload, dict) and payload.get("_") in ("MapIndex", "types.MapIndex"):
         payload = dict(payload)
         for section in ("index", "style", "glyphs"):
             document = payload.get(section)
