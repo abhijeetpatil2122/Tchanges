@@ -1,5 +1,6 @@
 import copy
 import unittest
+from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import AsyncMock
 
@@ -160,7 +161,7 @@ class CustomTlRequestTests(unittest.TestCase):
             with self.subTest(env=env):
                 resources = {
                     line.split()[0].removeprefix("method:")
-                    for line in open(path, encoding="utf-8")
+                    for line in Path(path).read_text(encoding="utf-8").splitlines()
                     if line.startswith("method:")
                 }
                 self.assertTrue(expected.issubset(resources))
