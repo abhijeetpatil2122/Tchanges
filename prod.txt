@@ -16,7 +16,8 @@ method:langpack.getLangPack
 # messages.getShareThemeBackdrops
 # feed.getInterestCategories
 method:messages.getTranscriptionModels messages.getTranscriptionModels.json
-# agent.getProviders
+# agent.getProviders is a public catalogue probe; Telegram may return AGENT_NOT_AVAILABLE.
+method:agent.getProviders agent.getProviders.json
 # payments.getCurrencyRates
 # wallet.getBackupHolderDcs
 # payments.getOnrampProviders
@@ -229,3 +230,13 @@ https://telegram.org/js/ogvjs/ogv-decoder-audio-vorbis.js
 https://tsf.telegram.org/css/health.css
 https://tsf.telegram.org/js/billboard.js
 https://themes.telegram.org/css/themes.css
+
+# Layer 240: global map resource index (index/style/glyphs Documents).
+method:messages.getMapIndex messages.getMapIndex.json
+# Additional read-only global methods from the updated TL schema.
+method:wallet.getCurrencyRates wallet.getCurrencyRates.json
+method:wallet.getBackupHolderDcs wallet.getBackupHolderDcs.json
+method:payments.getOnrampProviders payments.getOnrampProviders.json
+method:messages.getShareThemeBackdrops messages.getShareThemeBackdrops.json
+method:feed.getInterestCategories feed.getInterestCategories.json
+method:messages.getVoipModels messages.getVoipModels.json

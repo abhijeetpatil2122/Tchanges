@@ -603,6 +603,10 @@ class TelegramMethodSafetyTests(unittest.TestCase):
             "help.getTimezonesList",
             "help.getPremiumPromo",
             "help.getPromoData",
+            "messages.getShareThemeBackdrops",
+            "feed.getInterestCategories",
+            "messages.getVoipModels",
+            "wallet.getCurrencyRates",
             "aicompose.getTones",
             "langpack.getLanguages",
             "langpack.getLangPack",
@@ -619,12 +623,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
 
     def test_unsupported_newer_methods_fail_closed(self):
         names = (
-            "messages.getShareThemeBackdrops",
-            "feed.getInterestCategories",
-            "agent.getProviders",
-            "payments.getCurrencyRates",
-            "wallet.getBackupHolderDcs",
-            "payments.getOnrampProviders",
+            "agent.getModels",
         )
         for name in names:
             with self.subTest(method=name), self.assertRaises(ValueError):

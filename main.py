@@ -677,47 +677,17 @@ TONCENTER_DC_SHIFT_METHODS = (
 )
 
 
-# payments.getOnrampProviders#3f3e00dc в kurigram 234 отсутствует (метод из
-# слоя 236+), поэтому запрос собираем по CRC из схемы:
-#   payments.getOnrampProviders#3f3e00dc
-#       flags:# crypto_currency:flags.0?string = Vector<onrampProviderInfo>;
-ONRAMP_PROVIDERS_CRC = b"\xdc\x00\x3e\x3f"
-# Крипта для вызова: ответ getOnrampProviders единственный —
-# [{"id": "wallet", "crypto_currencies": ["gram", "usdt"], ...}].
-ONRAMP_CRYPTO_CURRENCY = "gram"
-
-# wallet.getBackupHolderDcs#d179d494 — тоже слой 236+, kurigram 234 не знает.
-#   wallet.getBackupHolderDcs#d179d494 = Vector<wallet.HolderDc>;
-GET_BACKUP_HOLDER_DCS_CRC = b"\x94\xd4\x79\xd1"
-
-
-def _build_get_backup_holder_dcs_request():
-    """TL-запрос wallet.getBackupHolderDcs, собранный вручную (нет в слое 234)."""
-    from pyrogram.raw.core import TLObject
-
-    class GetBackupHolderDcs(TLObject):
-        def __bytes__(self):
-            return GET_BACKUP_HOLDER_DCS_CRC
-
-        def write(self, *args, **kwargs):
-            return bytes(self)
-
-    return GetBackupHolderDcs()
-
-
-def _build_get_onramp_providers_request():
-    """TL-запрос payments.getOnrampProviders, собранный вручную (нет в слое 234)."""
-    from pyrogram.raw.core import Int, String, TLObject
-
-    class GetOnrampProviders(TLObject):
-        def __bytes__(self):
-            # flags.0 = 1 → crypto_currency присутствует
-            return ONRAMP_PROVIDERS_CRC + Int(1) + String(ONRAMP_CRYPTO_CURRENCY)
-
-        def write(self, *args, **kwargs):
-            return bytes(self)
-
-    return GetOnrampProviders()
+# Custom TL methods are isolated in telegram_tl so future schema additions
+# have one registry and do not require editing the core method builder.
+from telegram_tl import (
+    ONRAMP_PROVIDERS_CRC,
+    ONRAMP_CRYPTO_CURRENCY,
+    GET_BACKUP_HOLDER_DCS_CRC,
+    build_backup_holder_dcs_request as _build_get_backup_holder_dcs_request,
+    build_onramp_providers_request as _build_get_onramp_providers_request,
+    build_custom_request as _build_custom_tl_request,
+    invoke_map_index as _invoke_map_index,
+)
 
 
 def build_telegram_method_request(
@@ -731,7 +701,13 @@ def build_telegram_method_request(
         GetAppConfig, GetCdnConfig, GetConfig, GetCountriesList, GetInviteText,
         GetPassportConfig, GetPremiumPromo, GetPromoData, GetTimezonesList,
     )
-    from pyrogram.raw.functions.messages import GetTranscriptionModels
+    from pyrogram.raw.functions.messages import (
+        GetShareThemeBackdrops,
+        GetTranscriptionModels,
+        GetVoipModels,
+    )
+    from pyrogram.raw.functions.feed import GetInterestCategories
+    from pyrogram.raw.functions.payments import GetCurrencyRates
     from pyrogram.raw.functions.langpack import GetDifference, GetLangPack, GetLanguages
 
     default_lang_pack, default_lang_code = telegram_lang_settings()
@@ -749,9 +725,27 @@ def build_telegram_method_request(
         "help.getPromoData": lambda: GetPromoData(),
         # Global transcription model catalog; version=1 returns the current list.
         "messages.getTranscriptionModels": lambda: GetTranscriptionModels(version=1),
+        # Global share-theme catalogue; hash=0 requests the complete list.
+        "messages.getShareThemeBackdrops": lambda: GetShareThemeBackdrops(hash=0),
+        # Global interest catalogue; selected account-specific choices are scrubbed.
+        "feed.getInterestCategories": lambda: GetInterestCategories(hash=0),
+        # Global VoIP model catalogue; the invocation path probes the int32 ceiling.
+        "messages.getVoipModels": lambda: GetVoipModels(version=1),
+        # Public GRAM/fiat rates; the currency set is tracked, not volatile values.
+        "wallet.getCurrencyRates": lambda: GetCurrencyRates(),
         # This method exists in the pinned source build; its response is scrubbed
         # to keep only the global default tones before it is committed.
         "aicompose.getTones": lambda: _build_aicompose_get_tones_request(),
+        # Custom methods absent from the pinned generated schema.
+        "payments.getOnrampProviders": lambda: _build_get_onramp_providers_request(),
+        "wallet.getBackupHolderDcs": lambda: _build_get_backup_holder_dcs_request(),
+        "messages.getMapIndex": lambda: _build_custom_tl_request(
+            "messages.getMapIndex"
+        ),
+        # Layer 235 public AI-provider catalogue; response types are registered by the custom builder.
+        "agent.getProviders": lambda: _build_custom_tl_request(
+            "agent.getProviders"
+        ),
         # Custom per-platform langpack worker is retained.
         "langpack.getLanguages": lambda: GetLanguages(lang_pack=lang_pack),
         "langpack.getLangPack": lambda: GetLangPack(lang_pack=lang_pack, lang_code=lang_code),
@@ -781,6 +775,10 @@ _TRANSCRIPTION_MODELS_STATE = {
     "test": {"version": 1, "checked_at": 0.0},
 }
 _TRANSCRIPTION_MODELS_PROBE_CEILING = 2**31 - 1
+_VOIP_MODELS_STATE = {
+    "prod": {"version": 1, "checked_at": 0.0},
+    "test": {"version": 1, "checked_at": 0.0},
+}
 
 
 def _transcription_models_key(models) -> tuple[int, int]:
@@ -832,6 +830,19 @@ async def _invoke_transcription_models(tg_client, env: str):
     )
 
 
+async def _invoke_voip_models(tg_client, env: str):
+    """Version-aware polling for the global VoIP model catalogue."""
+    from pyrogram.raw.functions.messages import GetVoipModels
+
+    return await _invoke_versioned_models(
+        tg_client,
+        env,
+        _VOIP_MODELS_STATE,
+        GetVoipModels,
+        f"{env} VoIP",
+    )
+
+
 async def invoke_telegram_method(
     tg_client,
     method_name: str,
@@ -843,6 +854,10 @@ async def invoke_telegram_method(
     """Выполняет method:* запрос и возвращает raw-результат Pyrogram."""
     if method_name == "messages.getTranscriptionModels":
         return await _invoke_transcription_models(tg_client, env)
+    if method_name == "messages.getVoipModels":
+        return await _invoke_voip_models(tg_client, env)
+    if method_name == "messages.getMapIndex":
+        return await _invoke_map_index(tg_client, env)
     return await tg_client.invoke(
         build_telegram_method_request(method_name, lang_pack, lang_code, from_version)
     )
@@ -1065,11 +1080,45 @@ def normalize_telegram_method_for_compare(content: bytes) -> bytes:
             "utf-8"
         )
 
+    # messages.getMapIndex returns three Documents. Ignore rotating download
+    # handles while preserving stable document metadata and IDs.
+    if isinstance(payload, dict) and payload.get("_") in ("MapIndex", "types.MapIndex"):
+        payload = dict(payload)
+        for section in ("index", "style", "glyphs"):
+            document = payload.get(section)
+            if isinstance(document, dict):
+                document = dict(document)
+                document.pop("file_reference", None)
+                document.pop("access_hash", None)
+                payload[section] = document
+        return (
+            json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\n"
+        ).encode("utf-8")
+
+    # CurrencyRates values fluctuate frequently; track only which currencies
+    # Telegram currently exposes, not the live exchange-rate numbers.
+    if isinstance(payload, dict) and payload.get("_") in (
+        "types.CurrencyRates",
+        "types.payments.CurrencyRates",
+    ):
+        rates = payload.get("rates")
+        if isinstance(rates, list):
+            payload = dict(payload)
+            payload["_"] = "types.CurrencyRates"
+            payload["rates"] = [
+                item.get("currency") if isinstance(item, dict) else item
+                for item in rates
+            ]
+        return (
+            json.dumps(payload, ensure_ascii=False, sort_keys=True) + "\n"
+        ).encode("utf-8")
+
     # messages.getTranscriptionModels: file_reference и access_hash — handles
     # файлов, могут меняться без изменения списка моделей. Для сравнения их
     # выкидываем и сортируем модели по стабильным полям.
     if isinstance(payload, list) and payload and all(
-        isinstance(item, dict) and item.get("_") == "types.TranscriptionModel"
+        isinstance(item, dict)
+        and item.get("_") in ("types.TranscriptionModel", "types.VoipModel")
         for item in payload
     ):
         cleaned = []
@@ -1085,6 +1134,7 @@ def normalize_telegram_method_for_compare(content: bytes) -> bytes:
 
         cleaned.sort(
             key=lambda item: (
+                item.get("_", ""),
                 item.get("version", 0),
                 (item.get("document") or {}).get("id", 0),
                 tuple(item.get("languages") or []),
@@ -1291,7 +1341,12 @@ async def fetch_telegram_method_content(
     ).encode("utf-8")
 
 
-TELEGRAM_METHOD_UNAVAILABLE_CODES = ("WALLET_UNAVAILABLE", "AGENT_NOT_AVAILABLE")
+TELEGRAM_METHOD_UNAVAILABLE_CODES = (
+    "WALLET_UNAVAILABLE",
+    "AGENT_NOT_AVAILABLE",
+    # Test DCs may not host the map document bundle yet.
+    "NEED_DOC_INVALID",
+)
 
 
 def is_telegram_method_unavailable(error: Exception) -> bool:

@@ -1,5 +1,5 @@
 httpx>=0.27,<1
 httpx-socks>=0.9,<1
 tenacity>=9,<10
-kurigram @ git+https://github.com/kurigram-org/kurigram.git@5475f359bab6ee71834c5f3369d9a3287e70a172
+kurigram @ git+https://github.com/kurigram-org/kurigram.git@9b3431b50ba749ed5b8ba142892ad4abc5d006ea
 TgCrypto>=1.2,<2
