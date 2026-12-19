@@ -229,3 +229,6 @@ https://telegram.org/js/ogvjs/ogv-decoder-audio-vorbis.js
 https://tsf.telegram.org/css/health.css
 https://tsf.telegram.org/js/billboard.js
 https://themes.telegram.org/css/themes.css
+
+# Layer 240: global map resource index (index/style/glyphs Documents).
+method:messages.getMapIndex messages.getMapIndex.json
