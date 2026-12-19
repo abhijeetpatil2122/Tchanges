@@ -1261,11 +1261,11 @@
     "version": 412829
   },
   "method:langpack.getLangPack@weba/uk": {
-    "hash": "49f659c52077657c891f48bfc0fdc3051687eb0c3cf11b69c0f72551fcb87997",
-    "size": 837626,
+    "hash": "f2674d59168e692d35de1ef37e5f978283e1d419b6d7129bfb85c571e96610c4",
+    "size": 836894,
     "filename": "langpack/weba/lang/uk/getLangPack.json",
-    "last_check": "2026-12-12 02:39:43",
-    "version": 454037
+    "last_check": "2026-12-19 02:07:18",
+    "version": 465637
   },
   "method:langpack.getLangPack@weba/uz": {
     "hash": "2d3b7189b85f22428032a13d2ddc87734f6f48d571bafa86b1c1d7e38bf7c726",
