@@ -132,10 +132,10 @@
     "last_check": "2026-11-26 07:22:59"
   },
   "method:help.getPromoData": {
-    "hash": "5ca4de8592fe347202a31b0875d51c80616479ae507686f0dc3f19e75a55eeaa",
-    "size": 191,
+    "hash": "15a79baee4ae522ea073eaeaf2dde5759f310f235d1479baff48b784854d5a19",
+    "size": 64,
     "filename": "data-repository/production/config/help.getPromoData.json",
-    "last_check": "2026-12-19 04:18:27"
+    "last_check": "2026-12-19 09:02:22"
   },
   "https://webappcontent.telegram.org/css/bot-stickers.css": {
     "hash": "22214c3a5778a20e890042c508133d70e5bb1eb05d29a2041a4edef9052e5f8f",
