@@ -742,6 +742,10 @@ def build_telegram_method_request(
         "messages.getMapIndex": lambda: _build_custom_tl_request(
             "messages.getMapIndex"
         ),
+        # Layer 235 public AI-provider catalogue; response types are registered by the custom builder.
+        "agent.getProviders": lambda: _build_custom_tl_request(
+            "agent.getProviders"
+        ),
         # Custom per-platform langpack worker is retained.
         "langpack.getLanguages": lambda: GetLanguages(lang_pack=lang_pack),
         "langpack.getLangPack": lambda: GetLangPack(lang_pack=lang_pack, lang_code=lang_code),
