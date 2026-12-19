@@ -623,7 +623,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
 
     def test_unsupported_newer_methods_fail_closed(self):
         names = (
-            "agent.getProviders",
+            "agent.getModels",
         )
         for name in names:
             with self.subTest(method=name), self.assertRaises(ValueError):
