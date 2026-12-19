@@ -432,11 +432,11 @@
     "version": 1677371
   },
   "method:langpack.getLangPack@android_x/ta": {
-    "hash": "c49ccdd75b6f81b5a9763b5b6c89755259370a18f542dd61fb1141177ba9f844",
-    "size": 1045892,
+    "hash": "7f9a6120af508db34e159ffc00c3fecb83cd7a20cb3bd840820a1754c00c00d7",
+    "size": 1045977,
     "filename": "langpack/android_x/lang/ta/getLangPack.json",
-    "last_check": "2026-12-19 18:34:53",
-    "version": 1687643
+    "last_check": "2026-12-19 19:01:29",
+    "version": 1687650
   },
   "method:langpack.getLangPack@android_x/tr": {
     "hash": "90e8d813811c289ff54a5b3aceae5db8e77b92746191693c5dbbe8f0da8a68d0",
@@ -1617,11 +1617,11 @@
     "version": 6550796
   },
   "method:langpack.getLangPack@tdesktop/ta": {
-    "hash": "23e9d052dc8de79ca197d3106eb8a2a3bea25d98cfce002cb0c3bfaddef3133f",
-    "size": 1956723,
+    "hash": "6da5b974ff53ab39247773db6449e2d7a90f8d89ba9d49dec2b5f2946084297b",
+    "size": 1956729,
     "filename": "langpack/tdesktop/lang/ta/getLangPack.json",
-    "last_check": "2026-12-19 18:34:53",
-    "version": 6614106
+    "last_check": "2026-12-19 19:01:29",
+    "version": 6614132
   },
   "method:langpack.getLangPack@tdesktop/vi": {
     "hash": "a8151cacde8f1acc63b4a2aeb57a91b478a9937c2754d37ac972ad2eb2ef467c",
@@ -1666,11 +1666,11 @@
     "version": 23640295
   },
   "method:langpack.getLangPack@ios/ta": {
-    "hash": "fe0c4e1e4c80506be42dc8c98cb65bad07b62de07c7f383f1400b18c9f8856b4",
-    "size": 2641040,
+    "hash": "94f679e55eaba891a8845ec2597e0f055bcee764b25f5435693452e24d24beeb",
+    "size": 2641149,
     "filename": "langpack/ios/lang/ta/getLangPack.json",
-    "last_check": "2026-12-19 18:34:53",
-    "version": 23742251
+    "last_check": "2026-12-19 19:01:29",
+    "version": 23742386
   },
   "method:langpack.getLangPack@ios/fil": {
     "hash": "8ff446296f84867f0bc10a2eb9728c37062466606b4e551df8b91d34f2cba10e",
@@ -1792,11 +1792,11 @@
     "version": 23641021
   },
   "method:langpack.getLangPack@android/ta": {
-    "hash": "5b4c8d6755ecd740fd9586db5864338d033b69cd8077919e1e3227fac22d977c",
-    "size": 2486111,
+    "hash": "c97f30e4fc677bbba22856718ee069d620d1b51bc8aa4246144e89b5dd6a2a13",
+    "size": 2486107,
     "filename": "langpack/android/lang/ta/getLangPack.json",
-    "last_check": "2026-12-19 18:34:53",
-    "version": 63502924
+    "last_check": "2026-12-19 19:01:29",
+    "version": 63503302
   },
   "method:langpack.getLangPack@android/fil": {
     "hash": "ed3c7e9581be5be61a4fab9102234ea1f032b79d328de31612054d737991393b",
@@ -2247,11 +2247,11 @@
     "version": 3030459
   },
   "method:langpack.getLangPack@macos/ta": {
-    "hash": "1c9ef1e56120f9035826e814b703716f295067ac02c2fbfa750c430dfdcf8a27",
-    "size": 2699600,
+    "hash": "69cf0af79208dd86a02ab1cca79257c8111ef3bdee6908a7fe46b7422dd3fd06",
+    "size": 2699617,
     "filename": "langpack/macos/lang/ta/getLangPack.json",
-    "last_check": "2026-12-19 18:34:53",
-    "version": 3037215
+    "last_check": "2026-12-19 19:01:29",
+    "version": 3037302
   },
   "method:langpack.getLangPack@macos/tg": {
     "hash": "d1c45f58506f1309d8a53b6036c7b116c5105ff86d2b98c9bd83a84fcec00f1f",
