@@ -6,10 +6,10 @@
     "last_check": "2026-12-08 04:36:02"
   },
   "https://a-tfragment.stel.com/js/auction.js": {
-    "hash": "fa171f64312125d130dd75a34b4bfee2e71e09ad4e696ca4d809e466f411b1a4",
-    "size": 200884,
+    "hash": "57fe23d39f78ea3f687867ed650611735bfba7ebedbfa098eb68125135a31b24",
+    "size": 201506,
     "filename": "data-repository/test/js/variant-a/auction.js",
-    "last_check": "2026-12-19 17:18:11"
+    "last_check": "2026-12-19 18:01:16"
   },
   "https://a-twebappcontent.stel.com/stickers": {
     "hash": "3bde3153bbaa57e24bc761c1ebd35ec7d819dce72e2d75b95b22c84d1672597d",
@@ -72,10 +72,10 @@
     "last_check": "2026-11-12 12:13:50"
   },
   "https://a-twebappcontent.stel.com/js/main-aj.js": {
-    "hash": "a6ec3afe3866be823b4e8da6eb3fe99c5ce9861c4364cb5ae0dcaea98f83e984",
-    "size": 39725,
+    "hash": "230c2cf39277831fdba567e85231c4213809eed6bd5327f3b734d35c1d13c682",
+    "size": 39685,
     "filename": "data-repository/test/js/variant-a/main-aj.js",
-    "last_check": "2026-12-19 17:18:11"
+    "last_check": "2026-12-19 18:01:16"
   },
   "https://a-tgateway.stel.com": {
     "hash": "b350ea5800a79c355ce51b0394ccad589e4cd94ac20e3b95cdefb4ba2f6c247d",
@@ -2412,16 +2412,16 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "e601967802acdd0d081cdb2f990cfbf35be780e1a7d0897c82a0d1872c5d386b",
-    "size": 268759,
+    "hash": "bf3df15685d0a6702539a2a10ebf4f503f732cc28c46d7558d03969cc04204dc",
+    "size": 242669,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-12-19 17:18:11"
+    "last_check": "2026-12-19 18:01:16"
   },
   "https://a-tpromote.stel.com/css/promote.css": {
-    "hash": "2cb9cc97da6092cf111fffa661f57c0cf75ed86297adc3e85ef4dfafb4b82f11",
-    "size": 207170,
+    "hash": "696bb93e041803ac7f83917bac1291402ad296e34033300e548bf08027efe586",
+    "size": 206460,
     "filename": "data-repository/test/css/variant-a/promote.css",
-    "last_check": "2026-12-19 17:18:11"
+    "last_check": "2026-12-19 18:01:16"
   },
   "https://l-tpromote.stel.com/css/promote.css": {
     "hash": "2cb9cc97da6092cf111fffa661f57c0cf75ed86297adc3e85ef4dfafb4b82f11",
