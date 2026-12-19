@@ -124,6 +124,98 @@ class CustomTlRequestTests(unittest.TestCase):
     def test_need_doc_invalid_is_treated_as_unavailable(self):
         self.assertTrue(main.is_telegram_method_unavailable(RuntimeError("500 NEED_DOC_INVALID")))
 
+    def test_layer237_schema_methods_are_available(self):
+        from pyrogram.raw.functions.messages import GetShareThemeBackdrops, GetVoipModels
+        from pyrogram.raw.functions.feed import GetInterestCategories
+        from pyrogram.raw.functions.payments import GetCurrencyRates
+
+        self.assertIsInstance(
+            main.build_telegram_method_request("messages.getShareThemeBackdrops"),
+            GetShareThemeBackdrops,
+        )
+        self.assertIsInstance(
+            main.build_telegram_method_request("feed.getInterestCategories"),
+            GetInterestCategories,
+        )
+        self.assertIsInstance(
+            main.build_telegram_method_request("messages.getVoipModels"),
+            GetVoipModels,
+        )
+        self.assertIsInstance(
+            main.build_telegram_method_request("wallet.getCurrencyRates"),
+            GetCurrencyRates,
+        )
+
+    def test_global_method_resources_are_enabled_in_both_manifests(self):
+        expected = {
+            "wallet.getCurrencyRates",
+            "wallet.getBackupHolderDcs",
+            "payments.getOnrampProviders",
+            "messages.getShareThemeBackdrops",
+            "feed.getInterestCategories",
+            "messages.getVoipModels",
+            "messages.getMapIndex",
+        }
+        for env, path in (("prod", "prod.txt"), ("test", "test.txt")):
+            with self.subTest(env=env):
+                resources = {
+                    line.split()[0].removeprefix("method:")
+                    for line in open(path, encoding="utf-8")
+                    if line.startswith("method:")
+                }
+                self.assertTrue(expected.issubset(resources))
+
+    def test_currency_rates_comparison_ignores_live_rate_values(self):
+        first = {
+            "_": "types.payments.CurrencyRates",
+            "rates": [
+                {"currency": "USD", "rate": 1.23},
+                {"currency": "EUR", "rate": 1.11},
+            ],
+        }
+        second = {
+            "_": "types.payments.CurrencyRates",
+            "rates": [
+                {"currency": "USD", "rate": 9.99},
+                {"currency": "EUR", "rate": 8.88},
+            ],
+        }
+        encode = lambda value: (main.json.dumps(value) + "\\n").encode()
+        self.assertEqual(
+            main.normalize_telegram_method_for_compare(encode(first)),
+            main.normalize_telegram_method_for_compare(encode(second)),
+        )
+        second["rates"].append({"currency": "GBP", "rate": 1.0})
+        self.assertNotEqual(
+            main.normalize_telegram_method_for_compare(encode(first)),
+            main.normalize_telegram_method_for_compare(encode(second)),
+        )
+
+    def test_voip_model_comparison_ignores_document_handles(self):
+        first = [
+            {"_": "types.VoipModel", "version": 1, "languages": ["en"],
+             "document": {"id": 11, "access_hash": 100, "file_reference": "a"}}
+        ]
+        second = [
+            {"_": "types.VoipModel", "version": 1, "languages": ["en"],
+             "document": {"id": 11, "access_hash": 999, "file_reference": "b"}}
+        ]
+        encode = lambda value: (main.json.dumps(value) + "\\n").encode()
+        self.assertEqual(
+            main.normalize_telegram_method_for_compare(encode(first)),
+            main.normalize_telegram_method_for_compare(encode(second)),
+        )
+
+    def test_feed_interest_categories_scrubs_account_selection(self):
+        payload = {
+            "_": "types.feed.InterestCategories",
+            "categories": [{"id": 1, "title": "Technology"}],
+            "selected": [1, 2],
+        }
+        cleaned = main.sanitize_telegram_method_payload(payload)
+        self.assertIn("categories", cleaned)
+        self.assertNotIn("selected", cleaned)
+
     def test_existing_layer_advertisement_is_unchanged(self):
         import pyrogram.raw.all as raw_all
         import pyrogram.session.session as session_module
