@@ -12,6 +12,12 @@ GET_MAP_INDEX_CRC = b"\x10\x46\xa5\xb6"
 MAP_INDEX_ID = 0x5D6F1E18
 MAP_INDEX_FALLBACK_VERSION = 20261130
 
+# Layer 235 AI-provider catalogue (compatible with the pinned Layer 237 client).
+GET_AGENT_PROVIDERS_CRC = b"\x13\x74\x0e\xce"  # agent.getProviders#ce0e7413
+AGENT_PROVIDER_ID = 0x47327C87
+AGENT_PROVIDERS_ID = 0x872297F2
+AGENT_PROVIDERS_NOT_MODIFIED_ID = 0x43F756AD
+
 _MAP_INDEX_TYPE = None
 _MAP_INDEX_STATE = {
     "prod": {"version": MAP_INDEX_FALLBACK_VERSION},
@@ -132,11 +138,120 @@ async def invoke_map_index(client, env):
     return await _send_once(client, build_map_index_request(state["version"]))
 
 
+
+def register_agent_provider_types():
+    """Register Layer 235 agent provider response types absent from pinned Kurigram."""
+    from pyrogram.raw.all import objects
+    from pyrogram.raw.core import Int, Long, String, TLObject, Vector
+
+    provider_type = objects.get(AGENT_PROVIDER_ID)
+    providers_type = objects.get(AGENT_PROVIDERS_ID)
+    not_modified_type = objects.get(AGENT_PROVIDERS_NOT_MODIFIED_ID)
+
+    if provider_type is None:
+        class Provider(TLObject):
+            QUALNAME = "types.agent.Provider"
+            __slots__ = ["models_searchable", "id", "title", "vendor", "key_url", "icon_emoji_id"]
+
+            def __init__(self, id, title, vendor, key_url, models_searchable=False, icon_emoji_id=None):
+                self.models_searchable = bool(models_searchable)
+                self.id = id
+                self.title = title
+                self.vendor = vendor
+                self.key_url = key_url
+                self.icon_emoji_id = icon_emoji_id
+
+            @staticmethod
+            def read(b, *args):
+                flags = Int.read(b)
+                return Provider(
+                    models_searchable=bool(flags & (1 << 0)),
+                    id=String.read(b),
+                    title=String.read(b),
+                    vendor=String.read(b),
+                    key_url=String.read(b),
+                    icon_emoji_id=Long.read(b) if flags & (1 << 1) else None,
+                )
+
+            def write(self):
+                flags = 1 if self.models_searchable else 0
+                if self.icon_emoji_id is not None:
+                    flags |= 1 << 1
+                payload = Int(flags)
+                payload += String(self.id) + String(self.title)
+                payload += String(self.vendor) + String(self.key_url)
+                if self.icon_emoji_id is not None:
+                    payload += Long(self.icon_emoji_id)
+                return payload
+
+        Provider.ID = AGENT_PROVIDER_ID
+        Provider.__name__ = "Provider"
+        objects[AGENT_PROVIDER_ID] = Provider
+        provider_type = Provider
+
+    if providers_type is None:
+        class Providers(TLObject):
+            QUALNAME = "types.agent.Providers"
+            __slots__ = ["hash", "providers"]
+
+            def __init__(self, hash, providers):
+                self.hash = hash
+                self.providers = providers
+
+            @staticmethod
+            def read(b, *args):
+                return Providers(
+                    hash=Long.read(b),
+                    providers=Vector.read(b, provider_type),
+                )
+
+            def write(self):
+                return Int(AGENT_PROVIDERS_ID, signed=False) + Long(self.hash) + Vector(
+                    self.providers, provider_type
+                )
+
+        Providers.ID = AGENT_PROVIDERS_ID
+        Providers.__name__ = "Providers"
+        objects[AGENT_PROVIDERS_ID] = Providers
+        providers_type = Providers
+
+    if not_modified_type is None:
+        class ProvidersNotModified(TLObject):
+            QUALNAME = "types.agent.ProvidersNotModified"
+            __slots__ = []
+
+            @staticmethod
+            def read(b, *args):
+                return ProvidersNotModified()
+
+            def write(self):
+                return Int(AGENT_PROVIDERS_NOT_MODIFIED_ID, signed=False)
+
+        ProvidersNotModified.ID = AGENT_PROVIDERS_NOT_MODIFIED_ID
+        ProvidersNotModified.__name__ = "ProvidersNotModified"
+        objects[AGENT_PROVIDERS_NOT_MODIFIED_ID] = ProvidersNotModified
+        not_modified_type = ProvidersNotModified
+
+    return provider_type, providers_type, not_modified_type
+
+
+def build_agent_providers_request(hash=0):
+    """Build agent.getProviders(hash) and register its Layer 235 response schema."""
+    from pyrogram.raw.core import Long
+
+    register_agent_provider_types()
+    return _request_type(
+        "GetProviders",
+        GET_AGENT_PROVIDERS_CRC + Long(int(hash)),
+    )
+
+
 # Registry for methods that are not present in the pinned generated schema.
 REQUEST_BUILDERS = {
     "wallet.getBackupHolderDcs": build_backup_holder_dcs_request,
     "payments.getOnrampProviders": build_onramp_providers_request,
     "messages.getMapIndex": build_map_index_request,
+    "agent.getProviders": build_agent_providers_request,
 }
 
 
