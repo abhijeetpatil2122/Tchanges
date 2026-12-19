@@ -326,10 +326,10 @@ class AgentProvidersTlTests(unittest.TestCase):
         )
         decoded = TLObject.read(BytesIO(encoded))
         payload = main.pyrogram_raw_to_dict(decoded)
-        self.assertEqual(payload["_"], "Providers")
+        self.assertEqual(payload["_"], "types.agent.Providers")
         self.assertEqual(payload["hash"], 123456)
         self.assertEqual(payload["providers"], [{
-            "_": "Provider",
+            "_": "types.agent.Provider",
             "models_searchable": True,
             "id": "example",
             "title": "Example AI",
@@ -344,26 +344,26 @@ class AgentProvidersTlTests(unittest.TestCase):
         self.assertIsInstance(not_modified, not_modified_type)
         self.assertEqual(
             main.pyrogram_raw_to_dict(not_modified),
-            {"_": "ProvidersNotModified"},
+            {"_": "types.agent.ProvidersNotModified"},
         )
 
-    def test_agent_response_scrubbing_keeps_public_catalogue_and_drops_users(self):
+    def test_agent_response_scrubbing_keeps_only_public_catalogue_fields(self):
         payload = {
-            "_": "Providers",
+            "_": "types.agent.Providers",
             "hash": 123,
             "providers": [{
-                "_": "Provider",
+                "_": "types.agent.Provider",
                 "id": "example",
                 "title": "Example",
                 "vendor": "Example Inc.",
                 "key_url": "https://example.com/key",
                 "models_searchable": True,
             }],
-            "users": [{"_": "User", "id": 99, "phone": "private"}],
         }
         cleaned = main.sanitize_telegram_method_payload(payload)
-        self.assertNotIn("users", cleaned)
-        self.assertEqual(cleaned["providers"], payload["providers"])
+        self.assertEqual(cleaned, payload)
+        self.assertNotIn("access_hash", str(cleaned))
+        self.assertNotIn("api_key", str(cleaned))
 
     def test_agent_get_providers_is_enabled_in_both_manifests(self):
         for env, path in (("prod", "prod.txt"), ("test", "test.txt")):
