@@ -76,6 +76,7 @@ class CustomTlRequestTests(unittest.TestCase):
                 "wallet.getBackupHolderDcs",
                 "payments.getOnrampProviders",
                 "messages.getMapIndex",
+                "agent.getProviders",
             },
         )
 
@@ -281,6 +282,94 @@ class MapIndexInvocationTests(unittest.IsolatedAsyncioTestCase):
         finally:
             telegram_tl._MAP_INDEX_STATE.clear()
             telegram_tl._MAP_INDEX_STATE.update(original_state)
+
+
+class AgentProvidersTlTests(unittest.TestCase):
+    def test_agent_get_providers_request_uses_verified_constructor_and_hash(self):
+        from pyrogram.raw.core import Long
+
+        request = telegram_tl.build_agent_providers_request(hash=0)
+        self.assertEqual(
+            bytes(request),
+            telegram_tl.GET_AGENT_PROVIDERS_CRC + Long(0),
+        )
+        self.assertEqual(telegram_tl.GET_AGENT_PROVIDERS_CRC, b"\x13\x74\x0e\xce")
+
+    def test_agent_provider_response_types_decode_full_and_not_modified(self):
+        from io import BytesIO
+        from pyrogram.raw.core import Int, Long, TLObject, Vector
+
+        provider_type, _, not_modified_type = telegram_tl.register_agent_provider_types()
+        provider = provider_type(
+            id="example",
+            title="Example AI",
+            vendor="Example Inc.",
+            key_url="https://example.com/key",
+            models_searchable=True,
+            icon_emoji_id=987654321,
+        )
+        encoded = (
+            Int(telegram_tl.AGENT_PROVIDERS_ID, signed=False)
+            + Long(123456)
+            + Vector([provider], provider_type)
+        )
+        decoded = TLObject.read(BytesIO(encoded))
+        payload = main.pyrogram_raw_to_dict(decoded)
+        self.assertEqual(payload["_"], "Providers")
+        self.assertEqual(payload["hash"], 123456)
+        self.assertEqual(payload["providers"], [{
+            "_": "Provider",
+            "models_searchable": True,
+            "id": "example",
+            "title": "Example AI",
+            "vendor": "Example Inc.",
+            "key_url": "https://example.com/key",
+            "icon_emoji_id": 987654321,
+        }])
+
+        not_modified = TLObject.read(
+            BytesIO(Int(telegram_tl.AGENT_PROVIDERS_NOT_MODIFIED_ID, signed=False))
+        )
+        self.assertIsInstance(not_modified, not_modified_type)
+        self.assertEqual(
+            main.pyrogram_raw_to_dict(not_modified),
+            {"_": "ProvidersNotModified"},
+        )
+
+    def test_agent_response_scrubbing_keeps_public_catalogue_and_drops_users(self):
+        payload = {
+            "_": "Providers",
+            "hash": 123,
+            "providers": [{
+                "_": "Provider",
+                "id": "example",
+                "title": "Example",
+                "vendor": "Example Inc.",
+                "key_url": "https://example.com/key",
+                "models_searchable": True,
+            }],
+            "users": [{"_": "User", "id": 99, "phone": "private"}],
+        }
+        cleaned = main.sanitize_telegram_method_payload(payload)
+        self.assertNotIn("users", cleaned)
+        self.assertEqual(cleaned["providers"], payload["providers"])
+
+    def test_agent_get_providers_is_enabled_in_both_manifests(self):
+        for env, path in (("prod", "prod.txt"), ("test", "test.txt")):
+            with self.subTest(env=env):
+                resources = {
+                    line.split()[0].removeprefix("method:")
+                    for line in Path(path).read_text(encoding="utf-8").splitlines()
+                    if line.startswith("method:")
+                }
+                self.assertIn("agent.getProviders", resources)
+
+    def test_agent_not_available_remains_a_supported_optional_response(self):
+        self.assertTrue(
+            main.is_telegram_method_unavailable(
+                RuntimeError("400 AGENT_NOT_AVAILABLE")
+            )
+        )
 
 
 if __name__ == "__main__":
