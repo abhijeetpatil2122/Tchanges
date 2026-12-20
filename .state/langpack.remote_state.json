@@ -912,11 +912,11 @@
     "version": 6574834
   },
   "method:langpack.getLangPack@tdesktop/cs": {
-    "hash": "2db0d6d2b69dfcb26994a11ac1439d7396dd39667ab0325cf9df4d52e680dc92",
-    "size": 1512028,
+    "hash": "023c73b6f3a22ca970b35708de6950b4e95c29fdb23b8565819d537a00138538",
+    "size": 1512021,
     "filename": "langpack/tdesktop/lang/cs/getLangPack.json",
-    "last_check": "2026-12-15 20:23:21",
-    "version": 6550779
+    "last_check": "2026-12-20 16:07:07",
+    "version": 6616527
   },
   "method:langpack.getLangPack@tdesktop/de": {
     "hash": "32ef67e63922646e3b7798b9c205c58eaa55b4b836cac8c7a6bbe027d3e45add",
