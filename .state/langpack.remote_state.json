@@ -411,11 +411,11 @@
     "version": 1677318
   },
   "method:langpack.getLangPack@android_x/sk": {
-    "hash": "67932a6da344580f8a4526886f7abd5cab4a3090b17b74f60ff3a5df9f2d7394",
-    "size": 670436,
+    "hash": "f9c5ec0a3ce5c1f3ac68d6c1cac63d7dd4bedda3b56ddfc15d1350650f0f4e38",
+    "size": 670427,
     "filename": "langpack/android_x/lang/sk/getLangPack.json",
-    "last_check": "2026-12-13 18:59:46",
-    "version": 1683105
+    "last_check": "2026-12-20 02:17:56",
+    "version": 1687662
   },
   "method:langpack.getLangPack@android_x/sr": {
     "hash": "fad2034ce86ea9b6630b49f5f5f5698ff9b381add2ebdc788fc25f135a74b7b9",
