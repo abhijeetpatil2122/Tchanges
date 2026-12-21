@@ -840,10 +840,10 @@
     "last_check": "2026-12-19 04:26:22"
   },
   "method:payments.getOnrampProviders": {
-    "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "size": 3,
+    "hash": "16da5abe754d1b1dd7ff5d38ed0ff5ad82fafe7402223b390d1f6806fbfa941c",
+    "size": 248,
     "filename": "data-repository/production/json/payments.getOnrampProviders.json",
-    "last_check": "2026-12-19 18:09:47"
+    "last_check": "2026-12-21 08:23:02"
   },
   "method:messages.getShareThemeBackdrops": {
     "hash": "cf831b1ec1aaf6b4e78b54c0a5ac536b7a0d6976f053fd68ed40d781476e6708",
