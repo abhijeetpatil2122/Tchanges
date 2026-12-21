@@ -690,11 +690,11 @@
     "version": 23739880
   },
   "method:langpack.getLangPack@ios/vi": {
-    "hash": "4d61f603d7e4abfc3f7d502f3658b5e11ebc15dbe28efa4969b7ee5127026e48",
-    "size": 1933122,
+    "hash": "35798f86dc0cf802883a5cb0e2a21021aee76c62afc59e8dbe82edb1c7b74e34",
+    "size": 1933162,
     "filename": "langpack/ios/lang/vi/getLangPack.json",
-    "last_check": "2026-12-21 11:27:53",
-    "version": 23758159
+    "last_check": "2026-12-21 11:32:08",
+    "version": 23758165
   },
   "method:langpack.getLangPack@ios/zh-hans": {
     "hash": "9973592849a9d81cb8b7102afe227902ff0e9a39e7e94807f2841f1a022451b2",
