@@ -2289,11 +2289,11 @@
     "version": 3037466
   },
   "method:langpack.getLangPack@macos/vi": {
-    "hash": "63c5dd3f1f1a0d51f7fe735a9d2d75c9f3b993263b397297703883761ab64e4d",
-    "size": 1986177,
+    "hash": "6c0c1188b4aa3cd8064b7f7e82d67050e27dfabd578948a0648bc89e58972938",
+    "size": 1986167,
     "filename": "langpack/macos/lang/vi/getLangPack.json",
-    "last_check": "2026-12-21 15:13:16",
-    "version": 3038268
+    "last_check": "2026-12-21 15:16:31",
+    "version": 3038270
   },
   "method:langpack.getLangPack@tdesktop/gu": {
     "hash": "58e7ca13e4ca999a42f0cbc178a64b6e44fdfe3cb6fe764951c18302b1521cf7",
