@@ -223,11 +223,11 @@
     "version": 63523106
   },
   "method:langpack.getLangPack@android/zh-hans": {
-    "hash": "c2f9e9298d19a85d9ef06e73e5e133021055bccf38886efcf97f2ec489c72782",
-    "size": 1662799,
+    "hash": "ac97cb6cdb1295a19775d20f4e33e4e37d8a27fd01471226aaacb088f48fa444",
+    "size": 1662711,
     "filename": "langpack/android/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-21 19:23:41",
-    "version": 63524854
+    "last_check": "2026-12-21 19:54:20",
+    "version": 63525292
   },
   "method:langpack.getLangPack@android/zh-hant": {
     "hash": "5f90999aee310fe3fdfe38ebf0bf71107cd825d74162e26b7fc7c5585ff8c8b4",
