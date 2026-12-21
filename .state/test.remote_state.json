@@ -3156,9 +3156,9 @@
     "last_check": "2026-12-19 04:25:50"
   },
   "method:messages.getVoipModels": {
-    "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "size": 3,
+    "hash": "abdce65418cad8c930694193d54e82ebd19bcdf9c517cec3a1670a94f2dc3f11",
+    "size": 557,
     "filename": "data-repository/test/json/messages.getVoipModels.json",
-    "last_check": "2026-12-21 15:46:49"
+    "last_check": "2026-12-21 15:52:31"
   }
 }
