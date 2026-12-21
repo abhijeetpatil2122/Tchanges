@@ -669,11 +669,11 @@
     "version": 23640318
   },
   "method:langpack.getLangPack@ios/tr": {
-    "hash": "f207421331efdc8b26a094d43a3c6135083a06ffe04d51f0fc5f98f229a59cf8",
-    "size": 1955062,
+    "hash": "7fe4de0a2e282ab73c8ef55b578b393e6e9e667eb7225173a65bf33e3fe279fd",
+    "size": 1955059,
     "filename": "langpack/ios/lang/tr/getLangPack.json",
-    "last_check": "2026-12-17 07:13:33",
-    "version": 23640359
+    "last_check": "2026-12-21 14:06:51",
+    "version": 23758801
   },
   "method:langpack.getLangPack@ios/uk": {
     "hash": "d43d77e849488071b60e7b82ef40a40cacaf3cecdaf6033490f4b8313fbd302f",
@@ -711,10 +711,10 @@
     "version": 23572900
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "c991f8628912251baeb934e1074399d4209ca2b3dc6deece9fa31d7fa718f50d",
+    "hash": "44f185425867c622cd4c8272cb7d329ffbdc13d99c58f333c71279d0149a10a8",
     "size": 22616,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-21 05:27:37"
+    "last_check": "2026-12-21 14:06:51"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "1b5f61fcd8466878d5e162910c6b6151b4c73424977e8178f911b3c91d22b3e4",
@@ -864,11 +864,11 @@
     "version": 3038055
   },
   "method:langpack.getLangPack@macos/tr": {
-    "hash": "459152468458b91a1f8409cff5ad311442a7317c91cbc7fcc09a0866c0eba172",
-    "size": 871797,
+    "hash": "98b9b6c0243690eea701ffd35f1be3076f5eed5e90f84b2292e308f16a626e33",
+    "size": 888139,
     "filename": "langpack/macos/lang/tr/getLangPack.json",
-    "last_check": "2026-11-26 12:46:12",
-    "version": 2499371
+    "last_check": "2026-12-21 14:06:51",
+    "version": 3038215
   },
   "method:langpack.getLangPack@macos/uk": {
     "hash": "fc9e4e8d420459e4f94a1319cdcf2d53f936c5b7a8d2d6907997231745951c90",
@@ -1073,10 +1073,10 @@
     "version": 6614087
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "4c1b975827b1b72e70cc0789708b0a1f6e9a5369242278aeb83efaa16efb958e",
+    "hash": "d894776358742dbce8d71a854e63d3447befe9cdd663adfa267df4ef13295ba1",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-21 11:23:55"
+    "last_check": "2026-12-21 14:06:51"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "a9193a71b697f45ff25dbcfd2ea03ce36e5dc5e2eb5e6d814d750613e76976ea",
@@ -1254,11 +1254,11 @@
     "version": 467444
   },
   "method:langpack.getLangPack@weba/tr": {
-    "hash": "a5a45f74969e1514019cc13747d5fe5c77f7be16bd56ba106d5beb3546e8ad9b",
-    "size": 280540,
+    "hash": "273650cd7bbfe584f2a3b004a43248a7dbb9a059663377062565f4e242e936c8",
+    "size": 290414,
     "filename": "langpack/weba/lang/tr/getLangPack.json",
-    "last_check": "2026-12-19 02:11:02",
-    "version": 465637
+    "last_check": "2026-12-21 14:06:51",
+    "version": 467799
   },
   "method:langpack.getLangPack@weba/uk": {
     "hash": "f2674d59168e692d35de1ef37e5f978283e1d419b6d7129bfb85c571e96610c4",
@@ -1289,10 +1289,10 @@
     "version": 466709
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "e620535fe2ef98a602ec7b4c3c0a01fd530966a0cb00fd4d41fd4484ae2042d2",
+    "hash": "d62ec9752712f9ac612534347e0b8361539f35db3f0432daaba4989125e6fc40",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-21 11:23:55"
+    "last_check": "2026-12-21 14:06:51"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "86dcab627b1db47144a41afd6e414cde3e834a316df480823bfe5468c050570c",
@@ -1463,11 +1463,11 @@
     "version": 416061
   },
   "method:langpack.getLangPack@webk/tr": {
-    "hash": "1986b21382c350205193050a895c68eaea0b753590b69e4e7b9252522e23dac8",
-    "size": 353352,
+    "hash": "6a894c698f3900d90c158a85105214496caed4b54d63b33d1d91b8c17f8d8e38",
+    "size": 368436,
     "filename": "langpack/webk/lang/tr/getLangPack.json",
-    "last_check": "2026-11-26 12:46:12",
-    "version": 392697
+    "last_check": "2026-12-21 14:06:51",
+    "version": 416255
   },
   "method:langpack.getLangPack@webk/uk": {
     "hash": "e3b37cf5e0b67d83b30a4208c45bc63bd39328a118caacef9f689188eecdf2db",
