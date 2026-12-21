@@ -2412,10 +2412,10 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "8d6e742725cf0711d78834f6e9729109bb9cb0c7df604f35b5094fc3215ebdf3",
-    "size": 265578,
+    "hash": "3efac0ed9457974f2d598264a0e8b9c5c07f2fd12154af78e494a140aea8f1b8",
+    "size": 269111,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-12-21 12:18:40"
+    "last_check": "2026-12-21 13:58:16"
   },
   "https://a-tpromote.stel.com/css/promote.css": {
     "hash": "2cb9cc97da6092cf111fffa661f57c0cf75ed86297adc3e85ef4dfafb4b82f11",
@@ -3156,9 +3156,9 @@
     "last_check": "2026-12-19 04:25:50"
   },
   "method:messages.getVoipModels": {
-    "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "size": 3,
+    "hash": "23797e503156b564981ef87d47049b83b70e2e3e85d35ad0d9310b06b4998f14",
+    "size": 547,
     "filename": "data-repository/test/json/messages.getVoipModels.json",
-    "last_check": "2026-12-21 13:46:03"
+    "last_check": "2026-12-21 13:58:16"
   }
 }
