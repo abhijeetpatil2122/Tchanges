@@ -27,11 +27,11 @@
     "version": 63481255
   },
   "method:langpack.getLangPack@android/cs": {
-    "hash": "371a5f8f3eb5bbd79df73f584125049656653e56e48c18e7ff8dfc960c2bc7ff",
-    "size": 1858329,
+    "hash": "641b835f7382ffad34236d287ad4b64230d73aef1a65f556a66c868d0345ed84",
+    "size": 1858331,
     "filename": "langpack/android/lang/cs/getLangPack.json",
-    "last_check": "2026-12-21 14:17:07",
-    "version": 63522681
+    "last_check": "2026-12-21 20:51:31",
+    "version": 63525890
   },
   "method:langpack.getLangPack@android/de": {
     "hash": "1ff4e1c816e46d5972c14ce8589e80f3463cc98f6767ca1e8933b5d5d779d279",
