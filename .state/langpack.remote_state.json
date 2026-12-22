@@ -1841,11 +1841,11 @@
     "version": 6615303
   },
   "method:langpack.getLangPack@tdesktop/uz": {
-    "hash": "01ea8d24e39387d8283eb9b0e16d09bcb8ab772afa4b11ae744d2fa2c2d82665",
-    "size": 1437199,
+    "hash": "7b1cb69f629e59a8cf45b7a1de5ca739da396d754b9131f8935764307c83b99e",
+    "size": 1437248,
     "filename": "langpack/tdesktop/lang/uz/getLangPack.json",
-    "last_check": "2026-12-22 22:21:49",
-    "version": 6654456
+    "last_check": "2026-12-22 22:34:17",
+    "version": 6654595
   },
   "method:langpack.getLangPack@ios/eo": {
     "hash": "d72370f3b49e7a8da5101c8466fdb5b67defcbcf580a35b1255f1f6799905405",
