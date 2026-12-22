@@ -892,10 +892,10 @@
     "version": 3033295
   },
   "method:langpack.getLanguages@tdesktop": {
-    "hash": "e4b399d94ad19bb3685c198a428cc5b5ad7274efafb20647661ed339ccd7a6b2",
-    "size": 25552,
+    "hash": "2969acf90bfec7f5760968114c7478d1245e6698fd2549c4245d3eb74327de81",
+    "size": 25876,
     "filename": "langpack/tdesktop/getLanguages.json",
-    "last_check": "2026-12-22 00:22:41"
+    "last_check": "2026-12-22 01:17:31"
   },
   "method:langpack.getLangPack@tdesktop/be": {
     "hash": "e228d2e967f6397b7e69860de39d51a5107714d7e746b7bbd71f1f01fa084081",
@@ -2490,5 +2490,12 @@
     "filename": "langpack/tdesktop/lang/ar/getLangPack.json",
     "last_check": "2026-12-22 00:22:41",
     "version": 6631721
+  },
+  "method:langpack.getLangPack@tdesktop/ps": {
+    "hash": "5442da41e711bd7919e0d9ee667bf248f8398d59fd6fa71af0a44c0ebb63bb4d",
+    "size": 1498670,
+    "filename": "langpack/tdesktop/lang/ps/getLangPack.json",
+    "last_check": "2026-12-22 01:17:31",
+    "version": 6640522
   }
 }
