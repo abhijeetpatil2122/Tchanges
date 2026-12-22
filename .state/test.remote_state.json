@@ -2412,10 +2412,10 @@
     "last_check": "2026-11-26 14:48:53"
   },
   "https://a-tpromote.stel.com/js/promote.js": {
-    "hash": "dd93c25b65acf0fa786c621d859e19ccd4769999138f9cb3bc39aee481ebdb67",
-    "size": 269145,
+    "hash": "876463b68bc857d055ff0f431d88200891498eb688c9782b9afcd70e80c469d4",
+    "size": 270184,
     "filename": "data-repository/test/js/variant-a/promote.js",
-    "last_check": "2026-12-22 11:43:52"
+    "last_check": "2026-12-22 13:30:16"
   },
   "https://a-tpromote.stel.com/css/promote.css": {
     "hash": "2cb9cc97da6092cf111fffa661f57c0cf75ed86297adc3e85ef4dfafb4b82f11",
