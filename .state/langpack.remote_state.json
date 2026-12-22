@@ -697,11 +697,11 @@
     "version": 23758983
   },
   "method:langpack.getLangPack@ios/zh-hans": {
-    "hash": "cb062b3c5d6487d93660b9627110208184e8cb6186eef77e480e8a75de8941bf",
-    "size": 1842304,
+    "hash": "1458285203b4652cb06b7dd3d23f456c138df9387c7da1f82d900eac5a52231c",
+    "size": 1842311,
     "filename": "langpack/ios/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-21 19:19:40",
-    "version": 23759437
+    "last_check": "2026-12-22 04:27:34",
+    "version": 23761106
   },
   "method:langpack.getLangPack@ios/zh-hant": {
     "hash": "276c7a61d3a835f1c02cc250e0b04f699518c1a2d3c56f194c93a1794b75effd",
