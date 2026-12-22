@@ -1059,11 +1059,11 @@
     "version": 6551994
   },
   "method:langpack.getLangPack@tdesktop/zh-hans": {
-    "hash": "a80883abe61735fd5e4e380dcd3ce42a248b209d7af08f6156a07eaf770fe0c0",
-    "size": 1331148,
+    "hash": "c4a6fe42925140802eb1050c36b531cac3db03cc083f2fc5c2f25eb60fb110bd",
+    "size": 1331165,
     "filename": "langpack/tdesktop/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-21 19:23:41",
-    "version": 6628273
+    "last_check": "2026-12-22 04:31:48",
+    "version": 6649802
   },
   "method:langpack.getLangPack@tdesktop/zh-hant": {
     "hash": "ca2cbb882d94d50e2130cb713338c4926773bd69e28f041f97c71d6945c106b6",
