@@ -704,24 +704,24 @@
     "version": 23761106
   },
   "method:langpack.getLangPack@ios/zh-hant": {
-    "hash": "276c7a61d3a835f1c02cc250e0b04f699518c1a2d3c56f194c93a1794b75effd",
+    "hash": "b56a54b79bcec00e991015a0c94fa9cd6280f4e38fc72dda5c9fffdbc58502de",
     "size": 1843584,
     "filename": "langpack/ios/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-15 22:57:59",
-    "version": 23572900
+    "last_check": "2026-12-22 19:05:40",
+    "version": 23764492
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "6157b519082058159670c36ba598f8df325faf31ec98bff4ab0944a6fcfea264",
+    "hash": "9bdd971e822369eba32efcbbc3058ae23d88c15fca8dff3a1164aa13682e7735",
     "size": 22616,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-22 19:01:30"
+    "last_check": "2026-12-22 19:05:40"
   },
   "method:langpack.getLangPack@macos/be": {
-    "hash": "d5325d08c1ec92a0aee66cf650d6970a7e28e0c19c582cfdf65aae1f44f41560",
-    "size": 1968542,
+    "hash": "1a3d08ef71624dbc63c621b84cbb37b80ab10f6fda3dbf0baec0ff76c814b280",
+    "size": 2190526,
     "filename": "langpack/macos/lang/be/getLangPack.json",
-    "last_check": "2026-12-22 19:01:30",
-    "version": 3038652
+    "last_check": "2026-12-22 19:05:40",
+    "version": 3038666
   },
   "method:langpack.getLangPack@macos/ca": {
     "hash": "c0e0c2849836ef513b1d1c56bcb70017ebb755ca452282f5640caaeca6673f35",
@@ -892,10 +892,10 @@
     "version": 3033295
   },
   "method:langpack.getLanguages@tdesktop": {
-    "hash": "5223f0f5279b0704af266520838a0bf0c2f985595e36dc11b9e74d42f150978b",
+    "hash": "868bc10639f8847f52553578ded0845654c969482b94754492b0b258642a9a36",
     "size": 26232,
     "filename": "langpack/tdesktop/getLanguages.json",
-    "last_check": "2026-12-22 02:16:40"
+    "last_check": "2026-12-22 19:05:40"
   },
   "method:langpack.getLangPack@tdesktop/be": {
     "hash": "e228d2e967f6397b7e69860de39d51a5107714d7e746b7bbd71f1f01fa084081",
@@ -1066,11 +1066,11 @@
     "version": 6649802
   },
   "method:langpack.getLangPack@tdesktop/zh-hant": {
-    "hash": "ca2cbb882d94d50e2130cb713338c4926773bd69e28f041f97c71d6945c106b6",
-    "size": 1332807,
+    "hash": "03aee215d99ca7b46ee721e316310feb254dc697c6c9bb3a40b82a462777eecc",
+    "size": 1335333,
     "filename": "langpack/tdesktop/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-19 17:45:14",
-    "version": 6614087
+    "last_check": "2026-12-22 19:05:40",
+    "version": 6651700
   },
   "method:langpack.getLanguages@weba": {
     "hash": "8b17f81520fdd9693219946d988e3755994ba93d877c2f00f244256eb6a048e4",
