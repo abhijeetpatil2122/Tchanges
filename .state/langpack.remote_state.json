@@ -453,11 +453,11 @@
     "version": 1681804
   },
   "method:langpack.getLangPack@android_x/vi": {
-    "hash": "88e75c7fb5518d52deaf8bb70c1a9926e167094096f6f625aa935020adf9c359",
-    "size": 676274,
+    "hash": "a0ee9cb877b804ba6c05979bd1b0c3f7d94156d129a65bb65a42996270af74fb",
+    "size": 676279,
     "filename": "langpack/android_x/lang/vi/getLangPack.json",
-    "last_check": "2026-12-22 16:22:55",
-    "version": 1688800
+    "last_check": "2026-12-23 14:00:38",
+    "version": 1689096
   },
   "method:langpack.getLangPack@android_x/zh-hans": {
     "hash": "380a56900de795a10951d959d8a211f10a56c013ebf59cc4730a984acbc07a0f",
