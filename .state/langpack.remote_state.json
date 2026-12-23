@@ -1003,11 +1003,11 @@
     "version": 6655066
   },
   "method:langpack.getLangPack@tdesktop/nl": {
-    "hash": "d94553050408793fec3b6ce0e16c23d5a2f613acf9fb4d087329146592944966",
-    "size": 1416304,
+    "hash": "10e324ab132c55494a4202bafba3b60488d4fed9d197ed3268cee5b0e67887a6",
+    "size": 1418835,
     "filename": "langpack/tdesktop/lang/nl/getLangPack.json",
-    "last_check": "2026-12-23 09:06:45",
-    "version": 6656633
+    "last_check": "2026-12-23 09:10:46",
+    "version": 6656649
   },
   "method:langpack.getLangPack@tdesktop/pl": {
     "hash": "8415c8f301332d71838ce9d2dd77cbe9b82d13a8adaca98d583c5aaaaef069aa",
