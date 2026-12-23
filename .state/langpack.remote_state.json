@@ -711,10 +711,10 @@
     "version": 23764492
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "5330ce6ca1615c92e973a40737986728f847084b0fddd71e49f2ba271c1b26a0",
+    "hash": "cb99c6ebaaae811e044cd930ad2fffac2dec03e8b4f0d0f17636590d5f4c6dac",
     "size": 22616,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-23 22:21:33"
+    "last_check": "2026-12-23 22:34:01"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "04991d1010b8296280dbe7da34f521cef58fa50a0ce6801446e5ef495cf3a2a0",
@@ -752,11 +752,11 @@
     "version": 2526756
   },
   "method:langpack.getLangPack@macos/es": {
-    "hash": "afe1b00f727b688a3a9f9c35dd946917b89e82fcd43ec65ab2c4202a073a8944",
-    "size": 1840639,
+    "hash": "b816e93efb833acb7dbab7f0a12908ea6325d5fcd2b4b1e551c3a4fe36fd3529",
+    "size": 1846494,
     "filename": "langpack/macos/lang/es/getLangPack.json",
-    "last_check": "2026-12-23 22:21:33",
-    "version": 3039084
+    "last_check": "2026-12-23 22:34:01",
+    "version": 3039089
   },
   "method:langpack.getLangPack@macos/fi": {
     "hash": "68983331db14bd144a9775f45159465a85b0678a92378b8ee0426dab8fe93beb",
