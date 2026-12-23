@@ -711,10 +711,10 @@
     "version": 23764492
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "9b9cb17906dcb2605ac69f5046d68f2b4e974c105ad2b60d2f08d1bbc354a7b8",
+    "hash": "9df4177c2dcb08a6cb99d1872ef253caa965f09fde9360d4f4cba920768124f6",
     "size": 22616,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-23 21:36:59"
+    "last_check": "2026-12-23 21:45:33"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "04991d1010b8296280dbe7da34f521cef58fa50a0ce6801446e5ef495cf3a2a0",
@@ -752,11 +752,11 @@
     "version": 2526756
   },
   "method:langpack.getLangPack@macos/es": {
-    "hash": "47062279e9a3c4601f84f24a709551a6612fd79bffd43c50d59462ebc52a1e57",
-    "size": 1833917,
+    "hash": "07f3fa2d5cc273712ee4683659564fa6fac7ab1ef0fdab7f29d8dc3b2da4ac8a",
+    "size": 1836462,
     "filename": "langpack/macos/lang/es/getLangPack.json",
-    "last_check": "2026-12-23 21:36:59",
-    "version": 3039062
+    "last_check": "2026-12-23 21:45:33",
+    "version": 3039066
   },
   "method:langpack.getLangPack@macos/fi": {
     "hash": "68983331db14bd144a9775f45159465a85b0678a92378b8ee0426dab8fe93beb",
@@ -892,10 +892,10 @@
     "version": 3033295
   },
   "method:langpack.getLanguages@tdesktop": {
-    "hash": "a87e44f2a0cdd7dc067ac4001642c0c49e7879ec526f59dfd7249d3d57a71c3c",
+    "hash": "eca47d5c19568b57aaeff4d56072388c7a78acaaa80ec661b6b64397ca481321",
     "size": 26232,
     "filename": "langpack/tdesktop/getLanguages.json",
-    "last_check": "2026-12-23 19:31:50"
+    "last_check": "2026-12-23 21:45:33"
   },
   "method:langpack.getLangPack@tdesktop/be": {
     "hash": "e228d2e967f6397b7e69860de39d51a5107714d7e746b7bbd71f1f01fa084081",
@@ -1052,11 +1052,11 @@
     "version": 6656698
   },
   "method:langpack.getLangPack@tdesktop/uk": {
-    "hash": "099355f5022c2506bd8496a8b8b3561418769de31ee471135719723e6d31ef92",
-    "size": 1756494,
+    "hash": "dd989cc5eeb66fc9058e1e29bedc05f8c2e9ccabdd2b1d3965fce0934ee59c41",
+    "size": 1761717,
     "filename": "langpack/tdesktop/lang/uk/getLangPack.json",
-    "last_check": "2026-12-16 14:09:54",
-    "version": 6551994
+    "last_check": "2026-12-23 21:45:33",
+    "version": 6666889
   },
   "method:langpack.getLangPack@tdesktop/zh-hans": {
     "hash": "015c070d6e4438cfec30f5dadf9383a3a240e99075f152e12a0370da085faeb5",
