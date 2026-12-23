@@ -2233,11 +2233,11 @@
     "version": 3030458
   },
   "method:langpack.getLangPack@macos/sv": {
-    "hash": "fdb7673a99baa2780cad3081c9c116380c4e50d089ba8239536ff77a3b107681",
-    "size": 1945954,
+    "hash": "dda2d0282f3b0c5f0430d8be37a8eabd3064ac1014fa035931b758b7bf8458ae",
+    "size": 1945978,
     "filename": "langpack/macos/lang/sv/getLangPack.json",
-    "last_check": "2026-12-21 21:20:18",
-    "version": 3038303
+    "last_check": "2026-12-23 12:29:41",
+    "version": 3038916
   },
   "method:langpack.getLangPack@macos/sw": {
     "hash": "bd0d04d8a87d44f40f24ceec808536ea48f6621b0236045861aaae7ec948d032",
