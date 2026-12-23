@@ -1974,11 +1974,11 @@
     "version": 23640208
   },
   "method:langpack.getLangPack@ios/gl": {
-    "hash": "fbfc9a59ad8814f25c475918d7cba1252fcb309e9e0e87a2565fcf67a0f977d7",
-    "size": 1921859,
+    "hash": "c1da75da2a53b570716fc079c22ef4e63a8b40aff5be2eb13425af5038511e35",
+    "size": 1921860,
     "filename": "langpack/ios/lang/gl/getLangPack.json",
-    "last_check": "2026-12-23 12:37:19",
-    "version": 23776406
+    "last_check": "2026-12-23 12:39:42",
+    "version": 23776416
   },
   "method:langpack.getLangPack@ios/gu": {
     "hash": "2a9c1ffac4243aae5cd9811e28843f7de5dad197c34537de2859b3681fdbb0cc",
