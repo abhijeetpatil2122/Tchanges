@@ -1268,11 +1268,11 @@
     "version": 465637
   },
   "method:langpack.getLangPack@weba/uz": {
-    "hash": "085ee7294e9abbfa40fa2b2daf381faf3b1fd8ffb477e8a9aa95a4b925198038",
-    "size": 418753,
+    "hash": "21b6d7f82f03a53489c6d324c5b1a77a83951b61bde0ad6093e881bc845a7a08",
+    "size": 418801,
     "filename": "langpack/weba/lang/uz/getLangPack.json",
-    "last_check": "2026-12-24 13:52:59",
-    "version": 469115
+    "last_check": "2026-12-24 13:56:36",
+    "version": 469157
   },
   "method:langpack.getLangPack@weba/zh-hans": {
     "hash": "18d0a054131c24ca38fda0888e1ff1c03a4669e478395effe00ce330f4318a4f",
