@@ -209,11 +209,11 @@
     "version": 62887698
   },
   "method:langpack.getLangPack@android/uz": {
-    "hash": "2a7e9c267d700cbbda293b0ccf02d99b8f4465eeb0cc48d6c58ed5aab4633592",
+    "hash": "3c063874dafdc84778ff22961aee169f669a27d5175240afb00b5fbfc60e00f0",
     "size": 1786273,
     "filename": "langpack/android/lang/uz/getLangPack.json",
-    "last_check": "2026-12-24 14:13:03",
-    "version": 63597567
+    "last_check": "2026-12-24 14:43:46",
+    "version": 63597794
   },
   "method:langpack.getLangPack@android/vi": {
     "hash": "9b3ae66097251fb6c75e2b2c6960009b190d2058df9f3dce47a5f4f5508e2e81",
