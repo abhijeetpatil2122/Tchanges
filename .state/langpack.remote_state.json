@@ -1477,11 +1477,11 @@
     "version": 399409
   },
   "method:langpack.getLangPack@webk/uz": {
-    "hash": "4e2bf3ed755540453fbc9d7977237348231e7580bd78ec533b83665871811dbc",
-    "size": 742948,
+    "hash": "1dfffb30edbf93133b7e4274d18cb850cd79680d5ec99d193b91d03e1ec9e8b6",
+    "size": 742971,
     "filename": "langpack/webk/lang/uz/getLangPack.json",
-    "last_check": "2026-12-24 13:29:57",
-    "version": 417405
+    "last_check": "2026-12-24 13:34:02",
+    "version": 417410
   },
   "method:langpack.getLangPack@webk/zh-hans": {
     "hash": "3e148217fe9cc0908924f0b9c79fa0f00d15d9488373dd61959c0f2a7852058d",
