@@ -878,11 +878,11 @@
     "version": 2537866
   },
   "method:langpack.getLangPack@macos/zh-hans": {
-    "hash": "6692a6f9cdac1de427ce8e04949f89868aae4949c6442af807088d802b11c503",
-    "size": 1880942,
+    "hash": "608e310ceeab3e780552ee7ef526300762a8e0f50370f3619e33245ea190cf3b",
+    "size": 1880952,
     "filename": "langpack/macos/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-23 06:08:19",
-    "version": 3038805
+    "last_check": "2026-12-24 04:28:24",
+    "version": 3039124
   },
   "method:langpack.getLangPack@macos/zh-hant": {
     "hash": "2cbe9c618c3471f68e6d98e400eab305d6dd7be16a88127bf9e26b53d2e792d9",
