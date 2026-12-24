@@ -372,10 +372,10 @@
     "last_check": "2026-11-10 17:42:25"
   },
   "method:help.getAppConfig": {
-    "hash": "ca569d0d6ef1ae3847eb81d249050491e39220d1d4d38de0d6d3d7e7b19f5d5b",
-    "size": 76780,
+    "hash": "0214a4d134fafcb4b1ad5e3f8f0a6d9cc95c9fa7832e15ad31a5ddd1623fd7f4",
+    "size": 77170,
     "filename": "data-repository/test/config/help.getAppConfig.json",
-    "last_check": "2026-12-24 11:57:29"
+    "last_check": "2026-12-24 12:03:33"
   },
   "method:help.getCountriesList": {
     "hash": "71fb5c9a05920f235feb34ebe6b649e6d95875556c1c73a0d64c8b0bdd1cc95c",
@@ -3160,5 +3160,11 @@
     "size": 3,
     "filename": "data-repository/test/json/messages.getVoipModels.json",
     "last_check": "2026-12-21 16:11:12"
+  },
+  "method:feed.getInterestCategories": {
+    "hash": "b2b871422727d0d926cdb065a7e51be615a22066b6f7587227b73b2c2abf4cca",
+    "size": 1127,
+    "filename": "data-repository/test/json/feed.getInterestCategories.json",
+    "last_check": "2026-12-24 12:03:33"
   }
 }
