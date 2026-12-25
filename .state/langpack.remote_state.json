@@ -501,11 +501,11 @@
     "version": 23731460
   },
   "method:langpack.getLangPack@ios/cs": {
-    "hash": "b89ec551f4e9b2e9e4c9bd827b823a8fef5ea353bdb638ef098eccdab1114f1a",
-    "size": 2001916,
+    "hash": "dde575088f011ce9b684379b322e7db764fcf0410e5cfedfb54a6d91883d55ac",
+    "size": 2017817,
     "filename": "langpack/ios/lang/cs/getLangPack.json",
-    "last_check": "2026-12-25 13:33:50",
-    "version": 23795466
+    "last_check": "2026-12-25 18:40:30",
+    "version": 23801046
   },
   "method:langpack.getLangPack@ios/de": {
     "hash": "65e44d2a19e66fe3b9dfed6c9d3b5ac93b714c392dc17e2ac42531464afb65dd",
