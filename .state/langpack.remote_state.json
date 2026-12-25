@@ -1198,11 +1198,11 @@
     "version": 466920
   },
   "method:langpack.getLangPack@weba/ms": {
-    "hash": "51fca5f55ea4e043434f16dfc89afe0bcf3eab0a5818a44fef1b57120a8651d6",
-    "size": 672644,
+    "hash": "e39b5b6dd4149d68f1d16f77ffe57d797b54a10d15aaeda836759bd9156ea967",
+    "size": 672637,
     "filename": "langpack/weba/lang/ms/getLangPack.json",
-    "last_check": "2026-12-22 05:20:58",
-    "version": 468309
+    "last_check": "2026-12-25 23:52:26",
+    "version": 472367
   },
   "method:langpack.getLangPack@weba/nb": {
     "hash": "f035dc115295fae3a7bb52cee6669dd4d61754547e45a735c803ef64b82a25c3",
