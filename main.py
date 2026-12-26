@@ -2557,13 +2557,13 @@ def _rich_notification_blocks(
 
     if updated_names and new_names:
         file_count = len(updated_names) + len(new_names)
-        heading = f"{file_count} file" + ("" if file_count == 1 else "s") + " changed"
+        heading = f"🆕🔄 {file_count} files changed"
     elif updated_names:
         file_count = len(updated_names)
-        heading = f"{file_count} file" + ("" if file_count == 1 else "s") + " updated"
+        heading = f"🔄 {file_count} file" + ("" if file_count == 1 else "s") + " updated"
     elif new_names:
         file_count = len(new_names)
-        heading = f"{file_count} new file" + ("" if file_count == 1 else "s")
+        heading = f"🆕 {file_count} new file" + ("" if file_count == 1 else "s")
     else:
         heading = title
 
