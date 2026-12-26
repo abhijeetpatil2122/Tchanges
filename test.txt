@@ -1,4 +1,20 @@
 # DiscussBot — test environment without the t- prefix; mirror remains at a-comments.stel.com
+# ── New Telegram web assets synced from the private checker (test) ──
+https://bugs.stel.com/css/bugtracker-board.css
+https://bugs.stel.com/js/bugtracker-board.js
+https://bugs.stel.com/js/bugtracker-theme.js
+https://bugs.stel.com/js/bugtracker-view.js
+https://bugs.stel.com/resources/bugtracker-manifest.json
+https://translations.stel.com/css/translations-dark.css
+https://translations.stel.com/js/translations-theme.js
+https://my.stel.com/js/browser-theme.js
+https://ttelegram.stel.com/css/dashboard.css
+https://ttelegram.stel.com/css/premiumbot-web.css
+https://ttelegram.stel.com/js/captchafox.js
+https://ttelegram.stel.com/js/premiumbot-web-3d.js
+https://ttelegram.stel.com/js/premiumbot-web-host.js
+https://ttelegram.stel.com/js/premiumbot-web.js
+
 method:help.getAppConfig help.getAppConfig.json
 method:help.getConfig help.getConfig.json
 method:help.getCountriesList help.getCountriesList.json
