@@ -281,6 +281,8 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertNotIn("changed-a.json", str(new_blocks))
         self.assertIn("changed-a.json", str(updated_blocks))
         self.assertNotIn("new-a.json", str(updated_blocks))
+        self.assertEqual(new_blocks[0]["text"], "🆕 2 new files")
+        self.assertEqual(updated_blocks[0]["text"], "🔄 1 file updated")
 
     def test_compact_rich_notification_layout(self):
         test_blocks = main._rich_notification_blocks(
@@ -304,7 +306,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         })
         self.assertEqual(test_blocks[1], {
             "type": "heading",
-            "text": "2 files updated",
+            "text": "🔄 2 files updated",
             "size": 3,
         })
         self.assertEqual(test_blocks[2], {"type": "divider"})
@@ -337,7 +339,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         )
         self.assertEqual(production_blocks[1], {
             "type": "heading",
-            "text": "1 new file",
+            "text": "🆕 1 new file",
             "size": 3,
         })
         self.assertEqual(production_blocks[-1], {
@@ -354,7 +356,7 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         )
         self.assertEqual(blocks[0], {
             "type": "heading",
-            "text": "3 files changed",
+            "text": "🆕🔄 3 files changed",
             "size": 3,
         })
     def test_inline_rich_text_button_is_counted_in_message_character_limit(self):
