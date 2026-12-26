@@ -281,8 +281,8 @@ class TelegramMethodSafetyTests(unittest.TestCase):
         self.assertNotIn("changed-a.json", str(new_blocks))
         self.assertIn("changed-a.json", str(updated_blocks))
         self.assertNotIn("new-a.json", str(updated_blocks))
-        self.assertEqual(new_blocks[1]["text"], "🆕 2 new files")
-        self.assertEqual(updated_blocks[1]["text"], "🔄 1 file updated")
+        self.assertEqual(new_blocks[0]["text"], "🆕 2 new files")
+        self.assertEqual(updated_blocks[0]["text"], "🔄 1 file updated")
 
     def test_compact_rich_notification_layout(self):
         test_blocks = main._rich_notification_blocks(
