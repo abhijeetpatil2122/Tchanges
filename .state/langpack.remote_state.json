@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "15fe3d8131f4843df9da770bae29d18af9aa8b7aaed98b13acecc981a793d8c9",
+    "hash": "4cf4adfaece4bb360d9c8a46f82fe8ed5075dac64c80f7d82bcfd6e41eb5d93f",
     "size": 12975,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-26 10:52:02"
+    "last_check": "2026-12-26 15:09:16"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "2850c2405f994042ae208e70ba0df30200c98d3c6ef4b4f78010ada72d0bd93b",
@@ -118,11 +118,11 @@
     "version": 62851789
   },
   "method:langpack.getLangPack@android/ko": {
-    "hash": "3b6817e4d19f3dd274ee371e7bad9e3ff4d5a8b84bea6c0a55b9061ab8c8783b",
-    "size": 1786650,
+    "hash": "ca6c480841de8a36b6f738a516e1d1e11c649101d64809bbb932dae00d03396c",
+    "size": 1805864,
     "filename": "langpack/android/lang/ko/getLangPack.json",
-    "last_check": "2026-12-13 22:28:49",
-    "version": 62911225
+    "last_check": "2026-12-26 15:09:16",
+    "version": 63644026
   },
   "method:langpack.getLangPack@android/ms": {
     "hash": "8bce9207cd78d6a52a0eb76b492e55858e3ce3f7c7c03c84a539aa62cb78c310",
@@ -592,11 +592,11 @@
     "version": 23749036
   },
   "method:langpack.getLangPack@ios/ko": {
-    "hash": "3b50bca431f14ce8e016b8ae8cd64e6911074d7607035e32cba2083cc6e9510e",
-    "size": 1966632,
+    "hash": "3fa63d7889fa023d0d2d9653d7eb8732489309fc5cd76d1eee4750fef6fc179d",
+    "size": 1999294,
     "filename": "langpack/ios/lang/ko/getLangPack.json",
-    "last_check": "2026-12-17 06:58:25",
-    "version": 23640254
+    "last_check": "2026-12-26 15:09:16",
+    "version": 23810995
   },
   "method:langpack.getLangPack@ios/ms": {
     "hash": "f6d4d8d27291010d12e4633dd97b3d704849084861fb052ac3129ff4ba3fb7cb",
@@ -982,11 +982,11 @@
     "version": 6684694
   },
   "method:langpack.getLangPack@tdesktop/ko": {
-    "hash": "deced2683408be1b6fb3e58741fb9df6a63af2e710436c4f3d7a03b3d1a831f4",
-    "size": 1416357,
+    "hash": "0494a059f77ed91b7b928f4a9732d42d8284cac7981c95db47573a0fb0998996",
+    "size": 1419304,
     "filename": "langpack/tdesktop/lang/ko/getLangPack.json",
-    "last_check": "2026-12-15 20:23:21",
-    "version": 6550798
+    "last_check": "2026-12-26 15:09:16",
+    "version": 6685034
   },
   "method:langpack.getLangPack@tdesktop/ms": {
     "hash": "28a2f532e17845494a52ae89bb4191cc70aab7a1337635e5361f97ddfadd55cb",
@@ -1191,11 +1191,11 @@
     "version": 472482
   },
   "method:langpack.getLangPack@weba/ko": {
-    "hash": "ab2bf0a714c909ae65b402d0b3c0a0899f42382d126a3c1032740dc4e8269174",
-    "size": 718595,
+    "hash": "d7f612f3789ee25b1fc124891f57c4501bcdf1e30542d7f5d3fdeb9517487d38",
+    "size": 729799,
     "filename": "langpack/weba/lang/ko/getLangPack.json",
-    "last_check": "2026-12-26 12:35:57",
-    "version": 472482
+    "last_check": "2026-12-26 15:09:16",
+    "version": 473586
   },
   "method:langpack.getLangPack@weba/ms": {
     "hash": "4f825d95be532e2a2639c1e21a31444ad55015299a4a511428e275f549e0c81d",
@@ -1289,10 +1289,10 @@
     "version": 472482
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "85e811de30237e7330a55a36a51d86e0c923c9080eb6403e65e244809e2726e3",
+    "hash": "bbcf9258dd957d9500da1045f75a6b5305cd4addc4004fae99010c89da4bf054",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-26 15:05:21"
+    "last_check": "2026-12-26 15:09:16"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "b213e6fcd2d70695f1ca07de03ab078b7bcb52d41baefc5912e3c1256a3982b0",
@@ -1400,11 +1400,11 @@
     "version": 416288
   },
   "method:langpack.getLangPack@webk/ko": {
-    "hash": "b1b16d1250a543d2932e47f436dc4e4622e6898224db644c0d86ed1c45c86704",
-    "size": 907771,
+    "hash": "e4b2c6f1a9d10a276692de3f517cd406e439ba319f3bc48dde1c9fc113261fd6",
+    "size": 925025,
     "filename": "langpack/webk/lang/ko/getLangPack.json",
-    "last_check": "2026-12-20 00:16:58",
-    "version": 415268
+    "last_check": "2026-12-26 15:09:16",
+    "version": 420471
   },
   "method:langpack.getLangPack@webk/ms": {
     "hash": "f588b26d09e90bc9fa136b4ede738e11c9815f361be1e69707cddebdc653d1d5",
