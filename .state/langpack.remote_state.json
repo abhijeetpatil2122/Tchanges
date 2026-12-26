@@ -501,11 +501,11 @@
     "version": 23731460
   },
   "method:langpack.getLangPack@ios/cs": {
-    "hash": "dde575088f011ce9b684379b322e7db764fcf0410e5cfedfb54a6d91883d55ac",
-    "size": 2017817,
+    "hash": "a18f6578d9bc80b5b444bedc9d4f42f7f9e60ea15e19344e05ee129234217cdc",
+    "size": 2032902,
     "filename": "langpack/ios/lang/cs/getLangPack.json",
-    "last_check": "2026-12-25 18:40:30",
-    "version": 23801046
+    "last_check": "2026-12-26 17:14:26",
+    "version": 23823424
   },
   "method:langpack.getLangPack@ios/de": {
     "hash": "65e44d2a19e66fe3b9dfed6c9d3b5ac93b714c392dc17e2ac42531464afb65dd",
@@ -1100,11 +1100,11 @@
     "version": 472482
   },
   "method:langpack.getLangPack@weba/cs": {
-    "hash": "891f77d8f383bfa7e78c013c512d08cd8a3bc19f69f8dcd156d80422a49b5841",
-    "size": 752726,
+    "hash": "f13cfd4115fbc0a5b42f85fddcc30ca6631e2ba9274eb116994aa24c6cf777fa",
+    "size": 763301,
     "filename": "langpack/weba/lang/cs/getLangPack.json",
-    "last_check": "2026-12-26 13:00:32",
-    "version": 472841
+    "last_check": "2026-12-26 17:14:26",
+    "version": 473733
   },
   "method:langpack.getLangPack@weba/de": {
     "hash": "d4b9efd986b9fa4b30aac90d1dbc871cdd6bae446a08b57215be68d6027f2e87",
@@ -1247,11 +1247,11 @@
     "version": 472482
   },
   "method:langpack.getLangPack@weba/sr": {
-    "hash": "280392cb81237be1d09dacafa55bb1ddc9d576e20745c7e7d1ceee21ac75168e",
-    "size": 847389,
+    "hash": "b3c53e1be7f2f82f70bb5fcb55bacc8f3976bd1b1fc22d267c2452345dfbe5c7",
+    "size": 847688,
     "filename": "langpack/weba/lang/sr/getLangPack.json",
-    "last_check": "2026-12-26 17:11:57",
-    "version": 473729
+    "last_check": "2026-12-26 17:14:26",
+    "version": 473732
   },
   "method:langpack.getLangPack@weba/tr": {
     "hash": "6c6c54c52577321406bace02c86ebcda8c7913d86d945c5474dbc0122a36c6f3",
@@ -1289,10 +1289,10 @@
     "version": 472482
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "e4af6d234431b9d5e0d5b12fd2b482c2e25b8cfe3fae4cd226c6197b9a2df04d",
+    "hash": "eb75bddbe1ee797ed5717ec4719b29312a95dd6cef35d09701eae72094d33273",
     "size": 9612,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-26 16:12:42"
+    "last_check": "2026-12-26 17:14:26"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "b213e6fcd2d70695f1ca07de03ab078b7bcb52d41baefc5912e3c1256a3982b0",
@@ -1456,11 +1456,11 @@
     "version": 419792
   },
   "method:langpack.getLangPack@webk/sr": {
-    "hash": "c2f140141dd35e8a49a43f9a43652f98e529097d3ec4c165a6a18059d5292b3b",
-    "size": 1064005,
+    "hash": "f0fbb609c079776d9d12195c1081a0e160bbfa07551168a8f3edeb9e0df9842b",
+    "size": 1064508,
     "filename": "langpack/webk/lang/sr/getLangPack.json",
-    "last_check": "2026-12-26 03:42:53",
-    "version": 420228
+    "last_check": "2026-12-26 17:14:26",
+    "version": 445358
   },
   "method:langpack.getLangPack@webk/tr": {
     "hash": "e4a6055536b889bedb94b2bd80ae5bd466b7869e639521a0e11c7b802285f430",
