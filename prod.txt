@@ -1,4 +1,26 @@
 # DiscussBot — legacy test comments host, still live on stel.com
+# ── New Telegram web assets synced from the private checker (prod) ──
+https://bugs.telegram.org/css/bugtracker-board.css
+https://bugs.telegram.org/js/bugtracker-board.js
+https://bugs.telegram.org/js/bugtracker-theme.js
+https://bugs.telegram.org/js/bugtracker-view.js
+https://bugs.telegram.org/resources/bugtracker-manifest.json
+https://translations.telegram.org/css/translations-dark.css
+https://translations.telegram.org/js/translations-theme.js
+https://my.telegram.org/js/browser-theme.js
+https://oauth.telegram.org/.well-known/jwks.json
+https://telegram.org/css/dashboard.css
+https://telegram.org/css/premiumbot-web.css
+https://telegram.org/js/captchafox.js
+https://telegram.org/js/premiumbot-web-3d.js
+https://telegram.org/js/premiumbot-web-host.js
+https://telegram.org/js/premiumbot-web.js
+https://core.telegram.org/api/config.json
+https://core.telegram.org/api/errors.json
+https://corefork.telegram.org/api/config.json corefork-config.json
+https://corefork.telegram.org/bots/api.json corefork-bots-api.json
+https://corefork.telegram.org/bots/errors.json corefork-bots-errors.json
+
 method:help.getAppConfig help.getAppConfig.json
 method:help.getConfig help.getConfig.json
 method:help.getCountriesList help.getCountriesList.json
