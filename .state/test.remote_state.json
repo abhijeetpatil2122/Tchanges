@@ -3166,5 +3166,425 @@
     "size": 1127,
     "filename": "data-repository/test/json/feed.getInterestCategories.json",
     "last_check": "2026-12-24 12:03:33"
+  },
+  "https://b-bugs.stel.com/css/bugtracker-board.css": {
+    "hash": "a5944551e431cc411923ce55ec7399f523c0e328bbe4f7b4a1364f5d678a7ac5",
+    "size": 17076,
+    "filename": "data-repository/test/css/variant-b/bugtracker-board.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-bugs.stel.com/css/bugtracker-board.css": {
+    "hash": "a5944551e431cc411923ce55ec7399f523c0e328bbe4f7b4a1364f5d678a7ac5",
+    "size": 17076,
+    "filename": "data-repository/test/css/variant-i/bugtracker-board.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-bugs.stel.com/css/bugtracker-board.css": {
+    "hash": "a5944551e431cc411923ce55ec7399f523c0e328bbe4f7b4a1364f5d678a7ac5",
+    "size": 17076,
+    "filename": "data-repository/test/css/variant-l/bugtracker-board.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-bugs.stel.com/css/bugtracker-board.css": {
+    "hash": "a5944551e431cc411923ce55ec7399f523c0e328bbe4f7b4a1364f5d678a7ac5",
+    "size": 17076,
+    "filename": "data-repository/test/css/variant-a/bugtracker-board.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-bugs.stel.com/css/bugtracker-board.css": {
+    "hash": "a5944551e431cc411923ce55ec7399f523c0e328bbe4f7b4a1364f5d678a7ac5",
+    "size": 17076,
+    "filename": "data-repository/test/css/variant-y/bugtracker-board.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-bugs.stel.com/js/bugtracker-board.js": {
+    "hash": "3c3119f74fc6b0b5410e9b8ecb7f5592fe4520ada74834e1c7fb2f1cdeb59022",
+    "size": 44737,
+    "filename": "data-repository/test/js/variant-b/bugtracker-board.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-bugs.stel.com/js/bugtracker-board.js": {
+    "hash": "3c3119f74fc6b0b5410e9b8ecb7f5592fe4520ada74834e1c7fb2f1cdeb59022",
+    "size": 44737,
+    "filename": "data-repository/test/js/variant-i/bugtracker-board.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-bugs.stel.com/js/bugtracker-board.js": {
+    "hash": "3c3119f74fc6b0b5410e9b8ecb7f5592fe4520ada74834e1c7fb2f1cdeb59022",
+    "size": 44737,
+    "filename": "data-repository/test/js/variant-l/bugtracker-board.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-bugs.stel.com/js/bugtracker-board.js": {
+    "hash": "3c3119f74fc6b0b5410e9b8ecb7f5592fe4520ada74834e1c7fb2f1cdeb59022",
+    "size": 44737,
+    "filename": "data-repository/test/js/variant-a/bugtracker-board.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-bugs.stel.com/js/bugtracker-board.js": {
+    "hash": "3c3119f74fc6b0b5410e9b8ecb7f5592fe4520ada74834e1c7fb2f1cdeb59022",
+    "size": 44737,
+    "filename": "data-repository/test/js/variant-y/bugtracker-board.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-bugs.stel.com/js/bugtracker-theme.js": {
+    "hash": "a81aef2a9b9aaba5ac9844d5b502ae3fa76c265a893670157865852895c4eae7",
+    "size": 12145,
+    "filename": "data-repository/test/js/variant-b/bugtracker-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-bugs.stel.com/js/bugtracker-theme.js": {
+    "hash": "a81aef2a9b9aaba5ac9844d5b502ae3fa76c265a893670157865852895c4eae7",
+    "size": 12145,
+    "filename": "data-repository/test/js/variant-i/bugtracker-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-bugs.stel.com/js/bugtracker-theme.js": {
+    "hash": "a81aef2a9b9aaba5ac9844d5b502ae3fa76c265a893670157865852895c4eae7",
+    "size": 12145,
+    "filename": "data-repository/test/js/variant-l/bugtracker-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-bugs.stel.com/js/bugtracker-theme.js": {
+    "hash": "a81aef2a9b9aaba5ac9844d5b502ae3fa76c265a893670157865852895c4eae7",
+    "size": 12145,
+    "filename": "data-repository/test/js/variant-a/bugtracker-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-bugs.stel.com/js/bugtracker-theme.js": {
+    "hash": "a81aef2a9b9aaba5ac9844d5b502ae3fa76c265a893670157865852895c4eae7",
+    "size": 12145,
+    "filename": "data-repository/test/js/variant-y/bugtracker-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-bugs.stel.com/js/bugtracker-view.js": {
+    "hash": "8b5b0debfb9700922207ae0ade6137f35258983b5a7b1f9caa72b762f2bab0dc",
+    "size": 6227,
+    "filename": "data-repository/test/js/variant-b/bugtracker-view.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-bugs.stel.com/js/bugtracker-view.js": {
+    "hash": "8b5b0debfb9700922207ae0ade6137f35258983b5a7b1f9caa72b762f2bab0dc",
+    "size": 6227,
+    "filename": "data-repository/test/js/variant-i/bugtracker-view.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-bugs.stel.com/js/bugtracker-view.js": {
+    "hash": "8b5b0debfb9700922207ae0ade6137f35258983b5a7b1f9caa72b762f2bab0dc",
+    "size": 6227,
+    "filename": "data-repository/test/js/variant-l/bugtracker-view.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-bugs.stel.com/js/bugtracker-view.js": {
+    "hash": "8b5b0debfb9700922207ae0ade6137f35258983b5a7b1f9caa72b762f2bab0dc",
+    "size": 6227,
+    "filename": "data-repository/test/js/variant-a/bugtracker-view.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-bugs.stel.com/js/bugtracker-view.js": {
+    "hash": "8b5b0debfb9700922207ae0ade6137f35258983b5a7b1f9caa72b762f2bab0dc",
+    "size": 6227,
+    "filename": "data-repository/test/js/variant-y/bugtracker-view.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-bugs.stel.com/resources/bugtracker-manifest.json": {
+    "hash": "d13f8daa927934d55d8f9f17058d0f9728512228250445005f33380895c9ba5d",
+    "size": 486,
+    "filename": "data-repository/test/json/variant-b/bugtracker-manifest.json",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-bugs.stel.com/resources/bugtracker-manifest.json": {
+    "hash": "d13f8daa927934d55d8f9f17058d0f9728512228250445005f33380895c9ba5d",
+    "size": 486,
+    "filename": "data-repository/test/json/variant-i/bugtracker-manifest.json",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-bugs.stel.com/resources/bugtracker-manifest.json": {
+    "hash": "d13f8daa927934d55d8f9f17058d0f9728512228250445005f33380895c9ba5d",
+    "size": 486,
+    "filename": "data-repository/test/json/variant-l/bugtracker-manifest.json",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-bugs.stel.com/resources/bugtracker-manifest.json": {
+    "hash": "d13f8daa927934d55d8f9f17058d0f9728512228250445005f33380895c9ba5d",
+    "size": 486,
+    "filename": "data-repository/test/json/variant-a/bugtracker-manifest.json",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-bugs.stel.com/resources/bugtracker-manifest.json": {
+    "hash": "d13f8daa927934d55d8f9f17058d0f9728512228250445005f33380895c9ba5d",
+    "size": 486,
+    "filename": "data-repository/test/json/variant-y/bugtracker-manifest.json",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-translations.stel.com/css/translations-dark.css": {
+    "hash": "f5c086d0db5b97fe80ca783aa29cfd615eecd8936eceee2e267c14cdbab1e6a9",
+    "size": 18330,
+    "filename": "data-repository/test/css/variant-b/translations-dark.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-translations.stel.com/css/translations-dark.css": {
+    "hash": "f5c086d0db5b97fe80ca783aa29cfd615eecd8936eceee2e267c14cdbab1e6a9",
+    "size": 18330,
+    "filename": "data-repository/test/css/variant-i/translations-dark.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-translations.stel.com/css/translations-dark.css": {
+    "hash": "f5c086d0db5b97fe80ca783aa29cfd615eecd8936eceee2e267c14cdbab1e6a9",
+    "size": 18330,
+    "filename": "data-repository/test/css/variant-l/translations-dark.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-translations.stel.com/css/translations-dark.css": {
+    "hash": "f5c086d0db5b97fe80ca783aa29cfd615eecd8936eceee2e267c14cdbab1e6a9",
+    "size": 18330,
+    "filename": "data-repository/test/css/variant-a/translations-dark.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-translations.stel.com/css/translations-dark.css": {
+    "hash": "f5c086d0db5b97fe80ca783aa29cfd615eecd8936eceee2e267c14cdbab1e6a9",
+    "size": 18330,
+    "filename": "data-repository/test/css/variant-y/translations-dark.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-translations.stel.com/js/translations-theme.js": {
+    "hash": "dbf8df5154373699b74a95b70250105bb42a7e05318d3943db0fd5471178d5c1",
+    "size": 12376,
+    "filename": "data-repository/test/js/variant-b/translations-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-translations.stel.com/js/translations-theme.js": {
+    "hash": "dbf8df5154373699b74a95b70250105bb42a7e05318d3943db0fd5471178d5c1",
+    "size": 12376,
+    "filename": "data-repository/test/js/variant-i/translations-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-translations.stel.com/js/translations-theme.js": {
+    "hash": "dbf8df5154373699b74a95b70250105bb42a7e05318d3943db0fd5471178d5c1",
+    "size": 12376,
+    "filename": "data-repository/test/js/variant-l/translations-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-translations.stel.com/js/translations-theme.js": {
+    "hash": "dbf8df5154373699b74a95b70250105bb42a7e05318d3943db0fd5471178d5c1",
+    "size": 12376,
+    "filename": "data-repository/test/js/variant-a/translations-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-translations.stel.com/js/translations-theme.js": {
+    "hash": "dbf8df5154373699b74a95b70250105bb42a7e05318d3943db0fd5471178d5c1",
+    "size": 12376,
+    "filename": "data-repository/test/js/variant-y/translations-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-my.stel.com/js/browser-theme.js": {
+    "hash": "5be9497f41ae431f52e79962f1a61b4482ba55d43b5bdacd0a0ab6c339f070d5",
+    "size": 971,
+    "filename": "data-repository/test/js/variant-b/browser-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-my.stel.com/js/browser-theme.js": {
+    "hash": "5be9497f41ae431f52e79962f1a61b4482ba55d43b5bdacd0a0ab6c339f070d5",
+    "size": 971,
+    "filename": "data-repository/test/js/variant-i/browser-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-my.stel.com/js/browser-theme.js": {
+    "hash": "5be9497f41ae431f52e79962f1a61b4482ba55d43b5bdacd0a0ab6c339f070d5",
+    "size": 971,
+    "filename": "data-repository/test/js/variant-l/browser-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-my.stel.com/js/browser-theme.js": {
+    "hash": "5be9497f41ae431f52e79962f1a61b4482ba55d43b5bdacd0a0ab6c339f070d5",
+    "size": 971,
+    "filename": "data-repository/test/js/variant-a/browser-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-my.stel.com/js/browser-theme.js": {
+    "hash": "5be9497f41ae431f52e79962f1a61b4482ba55d43b5bdacd0a0ab6c339f070d5",
+    "size": 971,
+    "filename": "data-repository/test/js/variant-y/browser-theme.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-ttelegram.stel.com/css/dashboard.css": {
+    "hash": "ae6507d334843890130bcd5efc004e8219a882194cabd32594bf7e74584433e1",
+    "size": 6563,
+    "filename": "data-repository/test/css/variant-b/dashboard.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-ttelegram.stel.com/css/dashboard.css": {
+    "hash": "ae6507d334843890130bcd5efc004e8219a882194cabd32594bf7e74584433e1",
+    "size": 6563,
+    "filename": "data-repository/test/css/variant-i/dashboard.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-ttelegram.stel.com/css/dashboard.css": {
+    "hash": "ae6507d334843890130bcd5efc004e8219a882194cabd32594bf7e74584433e1",
+    "size": 6563,
+    "filename": "data-repository/test/css/variant-l/dashboard.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-ttelegram.stel.com/css/dashboard.css": {
+    "hash": "ae6507d334843890130bcd5efc004e8219a882194cabd32594bf7e74584433e1",
+    "size": 6563,
+    "filename": "data-repository/test/css/variant-a/dashboard.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-ttelegram.stel.com/css/dashboard.css": {
+    "hash": "ae6507d334843890130bcd5efc004e8219a882194cabd32594bf7e74584433e1",
+    "size": 6563,
+    "filename": "data-repository/test/css/variant-y/dashboard.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-ttelegram.stel.com/css/premiumbot-web.css": {
+    "hash": "77deb99f33387f03aaafd8b889f0ac0a3879125d6ef2acfe4e74d188238738a0",
+    "size": 28466,
+    "filename": "data-repository/test/css/variant-b/premiumbot-web.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-ttelegram.stel.com/css/premiumbot-web.css": {
+    "hash": "77deb99f33387f03aaafd8b889f0ac0a3879125d6ef2acfe4e74d188238738a0",
+    "size": 28466,
+    "filename": "data-repository/test/css/variant-i/premiumbot-web.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-ttelegram.stel.com/css/premiumbot-web.css": {
+    "hash": "77deb99f33387f03aaafd8b889f0ac0a3879125d6ef2acfe4e74d188238738a0",
+    "size": 28466,
+    "filename": "data-repository/test/css/variant-l/premiumbot-web.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-ttelegram.stel.com/css/premiumbot-web.css": {
+    "hash": "77deb99f33387f03aaafd8b889f0ac0a3879125d6ef2acfe4e74d188238738a0",
+    "size": 28466,
+    "filename": "data-repository/test/css/variant-a/premiumbot-web.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-ttelegram.stel.com/css/premiumbot-web.css": {
+    "hash": "77deb99f33387f03aaafd8b889f0ac0a3879125d6ef2acfe4e74d188238738a0",
+    "size": 28466,
+    "filename": "data-repository/test/css/variant-y/premiumbot-web.css",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-ttelegram.stel.com/js/captchafox.js": {
+    "hash": "c5fbf640f850aa807b079b316e75207354e624aa8838a46324725d97f9add1f7",
+    "size": 5322,
+    "filename": "data-repository/test/js/variant-b/captchafox.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-ttelegram.stel.com/js/captchafox.js": {
+    "hash": "c5fbf640f850aa807b079b316e75207354e624aa8838a46324725d97f9add1f7",
+    "size": 5322,
+    "filename": "data-repository/test/js/variant-i/captchafox.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-ttelegram.stel.com/js/captchafox.js": {
+    "hash": "c5fbf640f850aa807b079b316e75207354e624aa8838a46324725d97f9add1f7",
+    "size": 5322,
+    "filename": "data-repository/test/js/variant-l/captchafox.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-ttelegram.stel.com/js/captchafox.js": {
+    "hash": "c5fbf640f850aa807b079b316e75207354e624aa8838a46324725d97f9add1f7",
+    "size": 5322,
+    "filename": "data-repository/test/js/variant-a/captchafox.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-ttelegram.stel.com/js/captchafox.js": {
+    "hash": "c5fbf640f850aa807b079b316e75207354e624aa8838a46324725d97f9add1f7",
+    "size": 5322,
+    "filename": "data-repository/test/js/variant-y/captchafox.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-ttelegram.stel.com/js/premiumbot-web-3d.js": {
+    "hash": "7590ba85a527ff590ccd54c6fe57203378e98bd978beda219443de86b6b410b1",
+    "size": 54182,
+    "filename": "data-repository/test/js/variant-b/premiumbot-web-3d.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-ttelegram.stel.com/js/premiumbot-web-3d.js": {
+    "hash": "7590ba85a527ff590ccd54c6fe57203378e98bd978beda219443de86b6b410b1",
+    "size": 54182,
+    "filename": "data-repository/test/js/variant-i/premiumbot-web-3d.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-ttelegram.stel.com/js/premiumbot-web-3d.js": {
+    "hash": "7590ba85a527ff590ccd54c6fe57203378e98bd978beda219443de86b6b410b1",
+    "size": 54182,
+    "filename": "data-repository/test/js/variant-l/premiumbot-web-3d.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-ttelegram.stel.com/js/premiumbot-web-3d.js": {
+    "hash": "7590ba85a527ff590ccd54c6fe57203378e98bd978beda219443de86b6b410b1",
+    "size": 54182,
+    "filename": "data-repository/test/js/variant-a/premiumbot-web-3d.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-ttelegram.stel.com/js/premiumbot-web-3d.js": {
+    "hash": "7590ba85a527ff590ccd54c6fe57203378e98bd978beda219443de86b6b410b1",
+    "size": 54182,
+    "filename": "data-repository/test/js/variant-y/premiumbot-web-3d.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-ttelegram.stel.com/js/premiumbot-web-host.js": {
+    "hash": "0df199d72d414c3aad8326108b3299029893185f29ff719f41748329f99d7016",
+    "size": 10838,
+    "filename": "data-repository/test/js/variant-b/premiumbot-web-host.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-ttelegram.stel.com/js/premiumbot-web-host.js": {
+    "hash": "0df199d72d414c3aad8326108b3299029893185f29ff719f41748329f99d7016",
+    "size": 10838,
+    "filename": "data-repository/test/js/variant-i/premiumbot-web-host.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-ttelegram.stel.com/js/premiumbot-web-host.js": {
+    "hash": "0df199d72d414c3aad8326108b3299029893185f29ff719f41748329f99d7016",
+    "size": 10838,
+    "filename": "data-repository/test/js/variant-l/premiumbot-web-host.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-ttelegram.stel.com/js/premiumbot-web-host.js": {
+    "hash": "0df199d72d414c3aad8326108b3299029893185f29ff719f41748329f99d7016",
+    "size": 10838,
+    "filename": "data-repository/test/js/variant-a/premiumbot-web-host.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-ttelegram.stel.com/js/premiumbot-web-host.js": {
+    "hash": "0df199d72d414c3aad8326108b3299029893185f29ff719f41748329f99d7016",
+    "size": 10838,
+    "filename": "data-repository/test/js/variant-y/premiumbot-web-host.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://b-ttelegram.stel.com/js/premiumbot-web.js": {
+    "hash": "d361522bf7658856fb6e247fd27098cedef6790ea93963eb731c387a9b2a1fe2",
+    "size": 123882,
+    "filename": "data-repository/test/js/variant-b/premiumbot-web.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://i-ttelegram.stel.com/js/premiumbot-web.js": {
+    "hash": "d361522bf7658856fb6e247fd27098cedef6790ea93963eb731c387a9b2a1fe2",
+    "size": 123882,
+    "filename": "data-repository/test/js/variant-i/premiumbot-web.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://l-ttelegram.stel.com/js/premiumbot-web.js": {
+    "hash": "d361522bf7658856fb6e247fd27098cedef6790ea93963eb731c387a9b2a1fe2",
+    "size": 123882,
+    "filename": "data-repository/test/js/variant-l/premiumbot-web.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://a-ttelegram.stel.com/js/premiumbot-web.js": {
+    "hash": "d361522bf7658856fb6e247fd27098cedef6790ea93963eb731c387a9b2a1fe2",
+    "size": 123882,
+    "filename": "data-repository/test/js/variant-a/premiumbot-web.js",
+    "last_check": "2026-12-26 02:53:44"
+  },
+  "https://y-ttelegram.stel.com/js/premiumbot-web.js": {
+    "hash": "d361522bf7658856fb6e247fd27098cedef6790ea93963eb731c387a9b2a1fe2",
+    "size": 123882,
+    "filename": "data-repository/test/js/variant-y/premiumbot-web.js",
+    "last_check": "2026-12-26 02:53:44"
   }
 }

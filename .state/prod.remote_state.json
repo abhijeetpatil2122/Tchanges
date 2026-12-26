@@ -856,5 +856,125 @@
     "size": 550,
     "filename": "data-repository/production/json/messages.getVoipModels.json",
     "last_check": "2026-12-19 04:26:22"
+  },
+  "https://bugs.telegram.org/css/bugtracker-board.css": {
+    "hash": "a5944551e431cc411923ce55ec7399f523c0e328bbe4f7b4a1364f5d678a7ac5",
+    "size": 17076,
+    "filename": "data-repository/production/css/bugtracker-board.css",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://bugs.telegram.org/js/bugtracker-board.js": {
+    "hash": "3c3119f74fc6b0b5410e9b8ecb7f5592fe4520ada74834e1c7fb2f1cdeb59022",
+    "size": 44737,
+    "filename": "data-repository/production/js/bugtracker-board.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://bugs.telegram.org/js/bugtracker-theme.js": {
+    "hash": "a81aef2a9b9aaba5ac9844d5b502ae3fa76c265a893670157865852895c4eae7",
+    "size": 12145,
+    "filename": "data-repository/production/js/bugtracker-theme.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://bugs.telegram.org/js/bugtracker-view.js": {
+    "hash": "8b5b0debfb9700922207ae0ade6137f35258983b5a7b1f9caa72b762f2bab0dc",
+    "size": 6227,
+    "filename": "data-repository/production/js/bugtracker-view.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://bugs.telegram.org/resources/bugtracker-manifest.json": {
+    "hash": "d13f8daa927934d55d8f9f17058d0f9728512228250445005f33380895c9ba5d",
+    "size": 486,
+    "filename": "data-repository/production/json/bugtracker-manifest.json",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://translations.telegram.org/css/translations-dark.css": {
+    "hash": "f5c086d0db5b97fe80ca783aa29cfd615eecd8936eceee2e267c14cdbab1e6a9",
+    "size": 18330,
+    "filename": "data-repository/production/css/translations-dark.css",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://translations.telegram.org/js/translations-theme.js": {
+    "hash": "dbf8df5154373699b74a95b70250105bb42a7e05318d3943db0fd5471178d5c1",
+    "size": 12376,
+    "filename": "data-repository/production/js/translations-theme.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://my.telegram.org/js/browser-theme.js": {
+    "hash": "5be9497f41ae431f52e79962f1a61b4482ba55d43b5bdacd0a0ab6c339f070d5",
+    "size": 971,
+    "filename": "data-repository/production/js/browser-theme.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://oauth.telegram.org/.well-known/jwks.json": {
+    "hash": "ff43610c7cca372000fd6a9eed14695e8af9d70f65aabc00fdf5694588fe2e48",
+    "size": 1206,
+    "filename": "data-repository/production/json/jwks.json",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://telegram.org/css/dashboard.css": {
+    "hash": "ae6507d334843890130bcd5efc004e8219a882194cabd32594bf7e74584433e1",
+    "size": 6563,
+    "filename": "data-repository/production/css/dashboard.css",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://telegram.org/css/premiumbot-web.css": {
+    "hash": "77deb99f33387f03aaafd8b889f0ac0a3879125d6ef2acfe4e74d188238738a0",
+    "size": 28466,
+    "filename": "data-repository/production/css/premiumbot-web.css",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://telegram.org/js/captchafox.js": {
+    "hash": "c5fbf640f850aa807b079b316e75207354e624aa8838a46324725d97f9add1f7",
+    "size": 5322,
+    "filename": "data-repository/production/js/captchafox.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://telegram.org/js/premiumbot-web-3d.js": {
+    "hash": "7590ba85a527ff590ccd54c6fe57203378e98bd978beda219443de86b6b410b1",
+    "size": 54182,
+    "filename": "data-repository/production/js/premiumbot-web-3d.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://telegram.org/js/premiumbot-web-host.js": {
+    "hash": "0df199d72d414c3aad8326108b3299029893185f29ff719f41748329f99d7016",
+    "size": 10838,
+    "filename": "data-repository/production/js/premiumbot-web-host.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://telegram.org/js/premiumbot-web.js": {
+    "hash": "d361522bf7658856fb6e247fd27098cedef6790ea93963eb731c387a9b2a1fe2",
+    "size": 123882,
+    "filename": "data-repository/production/js/premiumbot-web.js",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://core.telegram.org/api/config.json": {
+    "hash": "a61dffcf44bbf22b47ca107a26f57800cb3c7f045c18ae1b0a98d757afb3e9a8",
+    "size": 232162,
+    "filename": "data-repository/production/json/config.json",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://core.telegram.org/api/errors.json": {
+    "hash": "fb7304a7f7e66a6750f9ca842dd1406ed3798eebd6f4f2d993924135848ee82e",
+    "size": 223094,
+    "filename": "data-repository/production/json/errors.json",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://corefork.telegram.org/api/config.json": {
+    "hash": "653a5986eb6bfe6a5c9a1e41f7702d8c95dabdf6f9a55774fd826de23e222f43",
+    "size": 439818,
+    "filename": "data-repository/production/json/corefork-config.json",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://corefork.telegram.org/bots/api.json": {
+    "hash": "3139e8d5ee5c6d1e69f671b469dd243a2364922912004085f8d13adf8d2d37b4",
+    "size": 1976865,
+    "filename": "data-repository/production/json/corefork-bots-api.json",
+    "last_check": "2026-12-26 02:54:06"
+  },
+  "https://corefork.telegram.org/bots/errors.json": {
+    "hash": "a0faaaeebd9afa519c8aaa56d20d9378c6e34ca5991c2275ee938e47c4067d81",
+    "size": 864142,
+    "filename": "data-repository/production/json/corefork-bots-errors.json",
+    "last_check": "2026-12-26 02:54:06"
   }
 }
