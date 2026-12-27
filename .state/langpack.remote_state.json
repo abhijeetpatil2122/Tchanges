@@ -1316,11 +1316,11 @@
     "version": 415164
   },
   "method:langpack.getLangPack@webk/cs": {
-    "hash": "b89ca6b9009bc34aef3149efe9a1c66a30e67c56711b24d87a7a06afe11354d7",
-    "size": 950094,
+    "hash": "f4712bd93ec9fd64171e7f03f03c2e3ad19d4d1aa51e23ff4448db289dd1b333",
+    "size": 950153,
     "filename": "langpack/webk/lang/cs/getLangPack.json",
-    "last_check": "2026-12-26 21:12:15",
-    "version": 458459
+    "last_check": "2026-12-27 10:30:53",
+    "version": 687637
   },
   "method:langpack.getLangPack@webk/de": {
     "hash": "e7abb6bf351f9aaf7273e97a2fe5ed2e245765f440fe4ecaf8a2e272a1b67c08",
