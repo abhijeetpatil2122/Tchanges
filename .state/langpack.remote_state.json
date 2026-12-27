@@ -480,11 +480,11 @@
     "last_check": "2026-12-22 00:38:40"
   },
   "method:langpack.getLangPack@ios/ar": {
-    "hash": "1c0b1b6431791c37952b84ec76bf139565948e746503f0be5345a79fc390fb7a",
-    "size": 2307250,
+    "hash": "90833c89c4350e99081a167cdb441614f0a53c2ed783328109c6f63b23e0693d",
+    "size": 2308412,
     "filename": "langpack/ios/lang/ar/getLangPack.json",
-    "last_check": "2026-12-26 09:34:36",
-    "version": 23808190
+    "last_check": "2026-12-27 08:39:40",
+    "version": 23848016
   },
   "method:langpack.getLangPack@ios/be": {
     "hash": "3289baffe0937b311fd5efe3df3f2faff41fe43da16d86d31d4ff161d9996187",
