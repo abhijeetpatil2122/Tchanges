@@ -1876,11 +1876,11 @@
     "version": 6550784
   },
   "method:langpack.getLangPack@tdesktop/eu": {
-    "hash": "6eb84c15a08d99e92f6b7cb905ba64a90d297454a614d53171563c88d59c8dc1",
+    "hash": "4c4c8f86f26493cd7a8ecce296f5575f3a529ad7c3e8e2ba8756e45d7bd62222",
     "size": 1388365,
     "filename": "langpack/tdesktop/lang/eu/getLangPack.json",
-    "last_check": "2026-12-27 21:50:54",
-    "version": 6690419
+    "last_check": "2026-12-27 21:55:02",
+    "version": 6690422
   },
   "method:langpack.getLangPack@ios/tk": {
     "hash": "26b8cf86895c48b1d871a1e40e6b2b86c54d10493187d7e5c424a247b72e0dca",
