@@ -1918,11 +1918,11 @@
     "version": 23640300
   },
   "method:langpack.getLangPack@ios/eu": {
-    "hash": "6ebe54e50dd2a43b16755d6eebbbdbbc4bc6e76498824c01cea55f03b4009b93",
-    "size": 1919430,
+    "hash": "c80181947c4952969dfe3ef4c5ce231f9e9dde005687880c764948419bb49083",
+    "size": 1919415,
     "filename": "langpack/ios/lang/eu/getLangPack.json",
-    "last_check": "2026-12-27 22:02:45",
-    "version": 23872870
+    "last_check": "2026-12-27 22:10:51",
+    "version": 23873503
   },
   "method:langpack.getLangPack@tdesktop/eo": {
     "hash": "1b2f03b2ba807346160ff27370b0d25975d0ad2ee638289887b6c0f70f0b3e10",
