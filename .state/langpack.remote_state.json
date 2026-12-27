@@ -1351,11 +1351,11 @@
     "version": 688113
   },
   "method:langpack.getLangPack@webk/fi": {
-    "hash": "b38e519fd50cfe1fab35c2bdde932b3a0caf5b6f90b48564da95071ac1c29672",
-    "size": 908624,
+    "hash": "f13ee203865291877208231852a6f759a35c1a08dafc29f08f4941c9da2da6e1",
+    "size": 909111,
     "filename": "langpack/webk/lang/fi/getLangPack.json",
-    "last_check": "2026-12-27 11:34:17",
-    "version": 689329
+    "last_check": "2026-12-27 11:37:39",
+    "version": 689375
   },
   "method:langpack.getLangPack@webk/fr": {
     "hash": "e65737ee50deead0ee0ce24c5aab391fbad0a85354880e73130308b274114788",
