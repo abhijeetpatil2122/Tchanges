@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "93321b2a4749c0358bbb844454413c0a2d7d2d417a29fe36bdecd5a5c17afb62",
+    "hash": "4c09467799834503c338a5a76e0d67dc7090425ae57b81fe30e662ed3e5399c2",
     "size": 12975,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-27 08:35:37"
+    "last_check": "2026-12-27 09:01:58"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "64ed132f3896e4c0b10c173d05fc774469bb8cc39e8da7a20d16850e6f006d0e",
@@ -230,11 +230,11 @@
     "version": 63674536
   },
   "method:langpack.getLangPack@android/zh-hant": {
-    "hash": "8ed0b51591f77eeee6c8bf91c2dcc22bbe166a82f02d9305d36839e5ad670a40",
-    "size": 1666069,
+    "hash": "6926e9ba970a6b58f771c4fed9e6977f4d1ab75affc50ed02dc55af711c861aa",
+    "size": 1667077,
     "filename": "langpack/android/lang/zh-hant/getLangPack.json",
-    "last_check": "2026-12-26 18:30:14",
-    "version": 63648095
+    "last_check": "2026-12-27 09:01:58",
+    "version": 63675522
   },
   "method:langpack.getLanguages@android_x": {
     "hash": "94948dcf29b29d494c303129b18d8c51d73f90d4e66ece100a555f26b2156873",
@@ -1073,17 +1073,17 @@
     "version": 6651700
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "7ea1a068790e77803debb0c2e180fe892909188a8f7e27b6e3692254843d226c",
+    "hash": "6225a929d5b9a09b1cd3959e0243d9bd8f4faea58f9c232192f9f1bd4a96de0e",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-27 07:55:19"
+    "last_check": "2026-12-27 09:01:58"
   },
   "method:langpack.getLangPack@weba/ar": {
-    "hash": "79e5e90cd688f2d74dc42946dc9d9faa59de68752d08cbfa8d736773b537be91",
-    "size": 440209,
+    "hash": "b0cb9bad7ff598d899affacfd489699a0bc6981095ac8a28ef95c60a1bb310e3",
+    "size": 450915,
     "filename": "langpack/weba/lang/ar/getLangPack.json",
-    "last_check": "2026-12-26 12:35:57",
-    "version": 472482
+    "last_check": "2026-12-27 09:01:58",
+    "version": 474874
   },
   "method:langpack.getLangPack@weba/be": {
     "hash": "afdce3295f6364b542ad6c16b6ce72d9f5db9081a482eab551008169a51d9a1b",
@@ -1275,11 +1275,11 @@
     "version": 474800
   },
   "method:langpack.getLangPack@weba/zh-hans": {
-    "hash": "607927798114d4850fab290148218c375f84c5f4249efe7192a1c999f237cd77",
-    "size": 316513,
+    "hash": "1314758d0d6ffd62f893fc21d3ca89274a8fa5f254ce930ad7d3d3ca1bc21055",
+    "size": 318681,
     "filename": "langpack/weba/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-27 07:55:19",
-    "version": 474806
+    "last_check": "2026-12-27 09:01:58",
+    "version": 474864
   },
   "method:langpack.getLangPack@weba/zh-hant": {
     "hash": "ad412158ec05ff6c6f3114de5afd2de90f3e4277122b0c7cd9adb357ee25dc3f",
