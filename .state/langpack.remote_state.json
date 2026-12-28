@@ -1309,11 +1309,11 @@
     "version": 691404
   },
   "method:langpack.getLangPack@webk/ca": {
-    "hash": "27ca0ec07bce05146d8f976a5360f56e8bf8d4431be11d7f1a88745a126ee42a",
-    "size": 914616,
+    "hash": "e1db4cff14ae681468674062f5b40d61fd5a0c78ad280ee9219600aace75debb",
+    "size": 914664,
     "filename": "langpack/webk/lang/ca/getLangPack.json",
-    "last_check": "2026-12-27 23:15:54",
-    "version": 696109
+    "last_check": "2026-12-28 00:23:11",
+    "version": 696127
   },
   "method:langpack.getLangPack@webk/cs": {
     "hash": "db27cd4ab4ad6f51206d3884fb0f7bd3752dfbafa57633f39e8c104b85366bfb",

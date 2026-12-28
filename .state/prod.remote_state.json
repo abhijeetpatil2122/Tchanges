@@ -960,10 +960,10 @@
     "last_check": "2026-12-26 02:54:06"
   },
   "https://corefork.telegram.org/api/config.json": {
-    "hash": "653a5986eb6bfe6a5c9a1e41f7702d8c95dabdf6f9a55774fd826de23e222f43",
-    "size": 439818,
+    "hash": "a61dffcf44bbf22b47ca107a26f57800cb3c7f045c18ae1b0a98d757afb3e9a8",
+    "size": 232162,
     "filename": "data-repository/production/json/corefork-config.json",
-    "last_check": "2026-12-26 02:54:06"
+    "last_check": "2026-12-28 00:22:05"
   },
   "https://corefork.telegram.org/bots/api.json": {
     "hash": "3139e8d5ee5c6d1e69f671b469dd243a2364922912004085f8d13adf8d2d37b4",
