@@ -2870,11 +2870,11 @@
     "version": 696352
   },
   "method:langpack.getLangPack@webk/ta": {
-    "hash": "bdf96ade31d55442d9323ff57c783a8b002bf89dafa58583f680a6040a8c49c4",
-    "size": 778933,
+    "hash": "8187c315d12eb209b8966eb3030b39c3ccb0fb258ff0820c36d61fe92e19b4f7",
+    "size": 778921,
     "filename": "langpack/webk/lang/ta/getLangPack.json",
-    "last_check": "2026-12-28 12:34:44",
-    "version": 696349
+    "last_check": "2026-12-28 15:07:54",
+    "version": 696455
   },
   "method:langpack.getLangPack@webk/tg": {
     "hash": "abaac046d887bf3b8e1c440ecda80c7937b46cb82918a497be30aded24165744",
