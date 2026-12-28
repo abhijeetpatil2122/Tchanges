@@ -843,11 +843,11 @@
     "version": 3037456
   },
   "method:langpack.getLangPack@macos/ro": {
-    "hash": "ea0fad42c77c5f286ec17cfddc264441390b40f4e9cf4de4ac6367dcc7a09bb7",
-    "size": 2006499,
+    "hash": "be09cbc14d4dd46df86e1fbd33194415cc81d775ef9f1bf91d16deb9db137c7f",
+    "size": 2006491,
     "filename": "langpack/macos/lang/ro/getLangPack.json",
-    "last_check": "2026-12-22 13:26:39",
-    "version": 3038601
+    "last_check": "2026-12-28 13:31:16",
+    "version": 3044998
   },
   "method:langpack.getLangPack@macos/ru": {
     "hash": "d809df1d7b63c75c2c21facf71c52ae625347e8298c4e6b91be1ac7aebb4bc7a",
