@@ -2744,11 +2744,11 @@
     "version": 696345
   },
   "method:langpack.getLangPack@webk/vi": {
-    "hash": "b1b0720855153301b76f822f333c997805c7c6c03179ff4a5ec2be72e2c45cfe",
-    "size": 922247,
+    "hash": "c87c328872ce3676f2ad6ad2b0f94d6c253cd632c84499d6e42fc129dfe6cf35",
+    "size": 922243,
     "filename": "langpack/webk/lang/vi/getLangPack.json",
-    "last_check": "2026-12-29 16:27:59",
-    "version": 698576
+    "last_check": "2026-12-29 16:32:14",
+    "version": 698578
   },
   "method:langpack.getLangPack@webk/ky": {
     "hash": "3e5c9275de5e3feb93030952bfc4daa9ca760836093a215b94f2d07945084944",
