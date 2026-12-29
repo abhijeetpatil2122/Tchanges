@@ -1,9 +1,9 @@
 {
   "method:langpack.getLanguages@android": {
-    "hash": "ca62221ea57480e72cc83c263f85bfdebeace8ffc8228718ea183788990475d6",
+    "hash": "ca7bd199e7fe6d999ff619b926d5fc7989a02434948c12e76ba2080ad7fe69cd",
     "size": 12975,
     "filename": "langpack/android/getLanguages.json",
-    "last_check": "2026-12-29 13:57:37"
+    "last_check": "2026-12-29 15:02:48"
   },
   "method:langpack.getLangPack@android/ar": {
     "hash": "cd6d66010b4eeb6a4df67d6f8d7a92332ebb6c23299b5f780e9cc8e5cda2d8d0",
@@ -132,11 +132,11 @@
     "version": 63697278
   },
   "method:langpack.getLangPack@android/nb": {
-    "hash": "50502328588c90f76ff96fae149e4a76f87dcc19e25873053427c143702f6396",
-    "size": 1739041,
+    "hash": "bb27cdd26f5dc9d78998c1e05989a42bcb6ce38aa06979c364e1fd3bb63738a2",
+    "size": 1748976,
     "filename": "langpack/android/lang/nb/getLangPack.json",
-    "last_check": "2026-12-28 20:16:59",
-    "version": 63702916
+    "last_check": "2026-12-29 15:02:48",
+    "version": 63713455
   },
   "method:langpack.getLangPack@android/nl": {
     "hash": "0df04a5ee1f7aa4862d4d480fb77e8d80b5cac3b390d96353b7e656fcb93d9ef",
@@ -1289,10 +1289,10 @@
     "version": 476207
   },
   "method:langpack.getLanguages@webk": {
-    "hash": "c875b2ff0df1c31e79368b487136b2d650d40be36cd5cfe6969c68244364afa4",
+    "hash": "f360fe9839fe2ecaa1233a9e946b20f0baf83d094b0c7860a674a9af03f8f440",
     "size": 26232,
     "filename": "langpack/webk/getLanguages.json",
-    "last_check": "2026-12-29 08:03:14"
+    "last_check": "2026-12-29 15:02:48"
   },
   "method:langpack.getLangPack@webk/ar": {
     "hash": "5e2db2232c76ba3c8148b85817cd71dc903bf58b2ae0ecc16abfdfe6891eacd1",
@@ -1897,11 +1897,11 @@
     "version": 23906632
   },
   "method:langpack.getLangPack@tdesktop/gl": {
-    "hash": "81151b396fb9c22c5f28b8e065ad1f125002035c6dac5ff6288c3060e4d5766f",
+    "hash": "ed8ff459ed23c19dd6ca868cebe6f04a7c707bbcd5c1cc50610573ad869dc02a",
     "size": 1380639,
     "filename": "langpack/tdesktop/lang/gl/getLangPack.json",
-    "last_check": "2026-12-28 17:37:20",
-    "version": 6691508
+    "last_check": "2026-12-29 15:02:48",
+    "version": 6694427
   },
   "method:langpack.getLangPack@ios/hy": {
     "hash": "aec69dd4a94ff792fad9ff512bfebadaf85884d857ecb3eeedc21a923da38d7f",
@@ -1974,11 +1974,11 @@
     "version": 23906580
   },
   "method:langpack.getLangPack@ios/gl": {
-    "hash": "46102207d61f8dbee39e6eff739a608d026ed9ebde9181aa64f0392c48a86b6b",
-    "size": 1953225,
+    "hash": "a122d811ea9155252d3a63d5d3c44ca0e55bd1aa0c640f429e9af663791abd39",
+    "size": 1953215,
     "filename": "langpack/ios/lang/gl/getLangPack.json",
-    "last_check": "2026-12-29 14:58:44",
-    "version": 23937921
+    "last_check": "2026-12-29 15:02:48",
+    "version": 23937943
   },
   "method:langpack.getLangPack@ios/gu": {
     "hash": "97fea6fc6d7207153064043b8f6a80282d37ecc83b364bd170a91f1143e9daaa",
@@ -2100,11 +2100,11 @@
     "version": 3030447
   },
   "method:langpack.getLangPack@macos/gl": {
-    "hash": "5eff6022b23d38cfed1038a4404ee78cb96247507a3c769a4c57a348757ceda9",
-    "size": 1962554,
+    "hash": "0c2ef049be42b7725c44d386d5a8c1ee765e5225f889cdaea6ac2411aa53db6a",
+    "size": 1962565,
     "filename": "langpack/macos/lang/gl/getLangPack.json",
-    "last_check": "2026-12-29 02:44:07",
-    "version": 3045507
+    "last_check": "2026-12-29 15:02:48",
+    "version": 3046343
   },
   "method:langpack.getLangPack@macos/gu": {
     "hash": "916a1ca2bebd579269bc838f04ec9dba9ae265218b48d62a829de23f82e8ebfd",
@@ -2632,11 +2632,11 @@
     "version": 696338
   },
   "method:langpack.getLangPack@webk/gl": {
-    "hash": "c77d41dca39f047dbda54c491c87b463f5ccceb8323076f1aaf2db7ee868aabe",
-    "size": 679094,
+    "hash": "e695585dc965d5f2e1699f5a6c807ea41e1133549b008f4d1a4f7e7a991ec9a3",
+    "size": 679500,
     "filename": "langpack/webk/lang/gl/getLangPack.json",
-    "last_check": "2026-12-29 02:44:07",
-    "version": 696791
+    "last_check": "2026-12-29 15:02:48",
+    "version": 698515
   },
   "method:langpack.getLangPack@webk/gu": {
     "hash": "845e9caae8dce3d5274dcfddd6d60dbeab59a165f9b74d88ebf44ddd3f5fdae0",
