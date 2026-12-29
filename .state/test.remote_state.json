@@ -3156,10 +3156,10 @@
     "last_check": "2026-12-19 04:25:50"
   },
   "method:messages.getVoipModels": {
-    "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-    "size": 3,
+    "hash": "8aef401947068885fae255098a10bf0502ae627d26b2d348620760dc3735eb60",
+    "size": 565,
     "filename": "data-repository/test/json/messages.getVoipModels.json",
-    "last_check": "2026-12-21 16:11:12"
+    "last_check": "2026-12-29 01:56:56"
   },
   "method:feed.getInterestCategories": {
     "hash": "b2b871422727d0d926cdb065a7e51be615a22066b6f7587227b73b2c2abf4cca",
