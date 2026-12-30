@@ -996,11 +996,11 @@
     "version": 6703293
   },
   "method:langpack.getLangPack@tdesktop/nb": {
-    "hash": "ab770fd7cdbed7f822084ad0d4c00f7c2de53a282f49aa14ea9fb1cfc30267aa",
-    "size": 1426895,
+    "hash": "13a3d6d67d87a889cbf1c89e75d786d06eda55cfd13e96b05f6a3ba4ef19b5ff",
+    "size": 1426922,
     "filename": "langpack/tdesktop/lang/nb/getLangPack.json",
-    "last_check": "2026-12-30 02:37:43",
-    "version": 6709492
+    "last_check": "2026-12-30 02:57:50",
+    "version": 6710655
   },
   "method:langpack.getLangPack@tdesktop/nl": {
     "hash": "674a37059cb1fe158feeedc616ca505d5dd3c811ecb9ab2c972f5d6f8b1659aa",
