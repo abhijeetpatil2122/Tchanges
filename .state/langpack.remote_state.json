@@ -1024,11 +1024,11 @@
     "version": 6709523
   },
   "method:langpack.getLangPack@tdesktop/ro": {
-    "hash": "aa48e960ad13397c3843d47b170cd5bb544a05424e357833d4b4ed702ea7c506",
-    "size": 1493096,
+    "hash": "ba622800029c17b2426a9e71b75dcd430d307ebb66f650247b10db74387a11b2",
+    "size": 1493083,
     "filename": "langpack/tdesktop/lang/ro/getLangPack.json",
-    "last_check": "2026-12-30 02:37:43",
-    "version": 6709532
+    "last_check": "2026-12-30 12:20:39",
+    "version": 6717866
   },
   "method:langpack.getLangPack@tdesktop/ru": {
     "hash": "46d98b65bee225d3e22ec46ac1d630a311010ad9449db0f6d44848d97ce64f35",
