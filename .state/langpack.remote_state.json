@@ -954,11 +954,11 @@
     "version": 6690069
   },
   "method:langpack.getLangPack@tdesktop/hr": {
-    "hash": "ef6eb1baa0660c0f78b2ff7000e9f3fb0caf478278652b045621e3aaa0963f46",
-    "size": 1476276,
+    "hash": "74baa5d987eb7972cff3fc5437dfb6f1e556974affac367abf28d8bd949294de",
+    "size": 1476279,
     "filename": "langpack/tdesktop/lang/hr/getLangPack.json",
-    "last_check": "2026-12-30 02:37:43",
-    "version": 6709105
+    "last_check": "2026-12-30 18:14:10",
+    "version": 6725475
   },
   "method:langpack.getLangPack@tdesktop/id": {
     "hash": "6905d3ef505f8e8e3f375710015056c70cbe2f44db6ba6622cb337ce159e01f1",
