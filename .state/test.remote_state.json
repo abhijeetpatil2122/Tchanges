@@ -372,10 +372,10 @@
     "last_check": "2026-11-10 17:42:25"
   },
   "method:help.getAppConfig": {
-    "hash": "5215f3c3354a794924704def7468bbf47a6d574b4176afb71c75d8c8aafcf8ba",
-    "size": 61390,
+    "hash": "bd78bd3f75f0d49051a8fce6dc8b89657b843ff27069ba325ca5532524faddcb",
+    "size": 77562,
     "filename": "data-repository/test/config/help.getAppConfig.json",
-    "last_check": "2026-12-29 02:35:17"
+    "last_check": "2026-12-30 03:22:13"
   },
   "method:help.getCountriesList": {
     "hash": "71fb5c9a05920f235feb34ebe6b649e6d95875556c1c73a0d64c8b0bdd1cc95c",
@@ -708,10 +708,10 @@
     "last_check": "2026-11-18 07:16:32"
   },
   "method:help.getConfig": {
-    "hash": "aa54f257c9a59f6030d252e6d183b1c5d6b4adafe90262d4f5dc4ad5bf4c8788",
-    "size": 3676,
+    "hash": "57b3e2634f73cd38614a79427d60ac4aa630fb9bcc8c71a87274174d7ef4688d",
+    "size": 3760,
     "filename": "data-repository/test/config/help.getConfig.json",
-    "last_check": "2026-12-29 02:35:17"
+    "last_check": "2026-12-30 03:22:13"
   },
   "https://b-tfragment.stel.com/js/tonconnect-ui.min.js.map": {
     "hash": "eb7108ad552c6c5e79c67fe34031f7cdb21547640f383ee89e00d339d559aba2",
