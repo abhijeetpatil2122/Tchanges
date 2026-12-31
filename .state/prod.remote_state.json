@@ -324,10 +324,10 @@
     "last_check": "2026-12-04 19:04:42"
   },
   "https://t.me/js/giftstudio.js": {
-    "hash": "55d8828e93b0c2fdb607d607ee79a7a9e7ed65cb50ee14778f49274733484f99",
-    "size": 42144,
+    "hash": "dfd6336b4fb25e9205c4ad6d92f0ba7ceb8492d59380df54d670dc1d9798840a",
+    "size": 42303,
     "filename": "data-repository/production/js/giftstudio.js",
-    "last_check": "2026-11-25 05:18:46"
+    "last_check": "2026-12-31 00:03:26"
   },
   "https://webappinternal.telegram.org/css/codemirror-show-hint.min.css": {
     "hash": "f0ea2e12eabd0d0f410623021511bbf9d0e5481c3431e29e380aa1ef3e88659a",
