@@ -711,10 +711,10 @@
     "version": 23941615
   },
   "method:langpack.getLanguages@macos": {
-    "hash": "0a9a8cfa52406ea4df13c986231058c33ddc47c9cfad85572314d162432283e3",
+    "hash": "d145e1f953062d604f0d32462806e98410cac970f89cf96d200e4dfbd319fdea",
     "size": 22617,
     "filename": "langpack/macos/getLanguages.json",
-    "last_check": "2026-12-31 14:36:42"
+    "last_check": "2026-12-31 14:39:30"
   },
   "method:langpack.getLangPack@macos/be": {
     "hash": "04991d1010b8296280dbe7da34f521cef58fa50a0ce6801446e5ef495cf3a2a0",
@@ -864,11 +864,11 @@
     "version": 3046571
   },
   "method:langpack.getLangPack@macos/tr": {
-    "hash": "78e5d3832dc12e924ba8a8c0dbf0628721d3ecee1791aacbcc60a8e57ae010b9",
-    "size": 1612483,
+    "hash": "7b386955bf2e350f21a45fb2f45a3d42499abcebbf8d602ea666c353225ed8e5",
+    "size": 1803184,
     "filename": "langpack/macos/lang/tr/getLangPack.json",
-    "last_check": "2026-12-31 14:36:42",
-    "version": 3051791
+    "last_check": "2026-12-31 14:39:30",
+    "version": 3052253
   },
   "method:langpack.getLangPack@macos/uk": {
     "hash": "fc9e4e8d420459e4f94a1319cdcf2d53f936c5b7a8d2d6907997231745951c90",
@@ -1073,10 +1073,10 @@
     "version": 6702609
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "8d59e682d9433f1c2df2e28448ab172533d432e73bf9778584a2ab3a9b6234dd",
+    "hash": "3268cc3c6cbdf4e78b04b4349d1e7630d7f138102f612060c0c36100bda26ff7",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-31 14:31:10"
+    "last_check": "2026-12-31 14:39:30"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "8cca934a524576d088445fbcadd870a092608a3521439c57fdfd4d2808790cde",
@@ -1275,11 +1275,11 @@
     "version": 474800
   },
   "method:langpack.getLangPack@weba/zh-hans": {
-    "hash": "91716e4beca4e85dd6f923e6748442901a1177fdb0ad6165c0839d489a782b10",
-    "size": 372786,
+    "hash": "e1bec561f7108c20f235d448844bf1686777ace2e07cf622a48cd6003b5c29d2",
+    "size": 376390,
     "filename": "langpack/weba/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 06:57:24",
-    "version": 477941
+    "last_check": "2026-12-31 14:39:30",
+    "version": 478042
   },
   "method:langpack.getLangPack@weba/zh-hant": {
     "hash": "1d9af8c85435c18343e45600d04c1ed76c8f341ae091815b1491fd2eb4496d5d",
