@@ -132,11 +132,11 @@
     "version": 63697278
   },
   "method:langpack.getLangPack@android/nb": {
-    "hash": "d2760b45c05e7fb2208c225a265b792cd2c80b5c9464f390023ac13c94d3c9c1",
-    "size": 1756485,
+    "hash": "4b1099bf866e89fbccf613ca23b6e31898813790bd7246436289b079a6a7aa50",
+    "size": 1756481,
     "filename": "langpack/android/lang/nb/getLangPack.json",
-    "last_check": "2026-12-29 18:05:15",
-    "version": 63716927
+    "last_check": "2026-12-31 22:33:26",
+    "version": 63786602
   },
   "method:langpack.getLangPack@android/nl": {
     "hash": "0df04a5ee1f7aa4862d4d480fb77e8d80b5cac3b390d96353b7e656fcb93d9ef",
