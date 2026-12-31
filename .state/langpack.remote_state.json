@@ -1073,10 +1073,10 @@
     "version": 6702609
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "607dd485e7fc221ea5b5bddf7980ab9cceb7bcaf91f6f2bcd39137f4187cf759",
+    "hash": "15a0f11efaf0ed1f1a51ec1534daf8292bd00f8807509565e4d1dab0772a00ef",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-30 18:30:45"
+    "last_check": "2026-12-31 06:57:24"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "af41878ae4111f1d5933fc49a4dd2283c293b263e3c6e9f1b59948d5387a1e3f",
@@ -1275,11 +1275,11 @@
     "version": 474800
   },
   "method:langpack.getLangPack@weba/zh-hans": {
-    "hash": "cae3972eb601d28212086e513e0491a500ce43c4da1a39d0eaa99e493ec26295",
-    "size": 345612,
+    "hash": "91716e4beca4e85dd6f923e6748442901a1177fdb0ad6165c0839d489a782b10",
+    "size": 372786,
     "filename": "langpack/weba/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-28 06:33:22",
-    "version": 475736
+    "last_check": "2026-12-31 06:57:24",
+    "version": 477941
   },
   "method:langpack.getLangPack@weba/zh-hant": {
     "hash": "1d9af8c85435c18343e45600d04c1ed76c8f341ae091815b1491fd2eb4496d5d",
