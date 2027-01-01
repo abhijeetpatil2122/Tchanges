@@ -62,11 +62,11 @@
     "version": 63482611
   },
   "method:langpack.getLangPack@android/fi": {
-    "hash": "01512b189a7e4ccf929bcca8a93dd7c0e965517a1f389957596a2418d03fa797",
-    "size": 1763892,
+    "hash": "43465c45caa8848cf19cf19547fbe68f60e80b51f279a59c3fb32ee3a84fd3d7",
+    "size": 1763893,
     "filename": "langpack/android/lang/fi/getLangPack.json",
-    "last_check": "2026-12-29 22:14:05",
-    "version": 63727608
+    "last_check": "2027-01-01 12:43:57",
+    "version": 63792133
   },
   "method:langpack.getLangPack@android/fr": {
     "hash": "03f98f7df65960f24829a375442ddce1a70d8a1daaad0aecd60146a53a29089a",
@@ -1351,11 +1351,11 @@
     "version": 695863
   },
   "method:langpack.getLangPack@webk/fi": {
-    "hash": "f9be9a13e7dca6525b082f9ffa08148ce3add93ebe65bf61e3f538dad9dcd6f7",
-    "size": 909068,
+    "hash": "8633816668aebc5a9fddd904c2789407b89ca1c50e5df8a5345c2572f9ca7a67",
+    "size": 909069,
     "filename": "langpack/webk/lang/fi/getLangPack.json",
-    "last_check": "2026-12-29 22:14:05",
-    "version": 698803
+    "last_check": "2027-01-01 12:43:57",
+    "version": 699936
   },
   "method:langpack.getLangPack@webk/fr": {
     "hash": "3d2aa005184fe01f770b711add83f7589f220014826dd16195b544f0a2787385",
