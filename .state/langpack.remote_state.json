@@ -167,11 +167,11 @@
     "version": 63730273
   },
   "method:langpack.getLangPack@android/ru": {
-    "hash": "bcaed1ebdad09f16b4bced931178a192aab39f640f012a440b78dc83bcb9fd77",
-    "size": 2213991,
+    "hash": "6b333022c514a2c4a8f8bf0d7849259b566d6ed64023f223c25e05993ca5e5ea",
+    "size": 2213979,
     "filename": "langpack/android/lang/ru/getLangPack.json",
-    "last_check": "2026-12-29 11:54:11",
-    "version": 63710502
+    "last_check": "2027-01-01 19:04:49",
+    "version": 63796925
   },
   "method:langpack.getLangPack@android/sk": {
     "hash": "bc036ab6157c33017fd87272ae8bf73f2c4597246c27d718641b8efcbba6d770",
@@ -641,11 +641,11 @@
     "version": 23964040
   },
   "method:langpack.getLangPack@ios/ru": {
-    "hash": "4e17ca3d6cac380488519f4bca569e5ac679aa2ff3cb30b5e92cff2a2e82e15d",
-    "size": 2352314,
+    "hash": "ad505e313ffcc4210cb985cb40eaff5e383991efd4683e29355cf7dd29bf62a1",
+    "size": 2352290,
     "filename": "langpack/ios/lang/ru/getLangPack.json",
-    "last_check": "2026-12-27 19:49:48",
-    "version": 23862751
+    "last_check": "2027-01-01 19:04:49",
+    "version": 24026859
   },
   "method:langpack.getLangPack@ios/sk": {
     "hash": "096b6dfef7d0546727548cc3aba1462965bc8daf50045612653211b7345cfe32",
@@ -1031,11 +1031,11 @@
     "version": 6717929
   },
   "method:langpack.getLangPack@tdesktop/ru": {
-    "hash": "46d98b65bee225d3e22ec46ac1d630a311010ad9449db0f6d44848d97ce64f35",
-    "size": 1801642,
+    "hash": "2f8418d2ba65b8e7334c625e31f6adad25efbd2b3dc5fbe5b3a9818a031107ab",
+    "size": 1801630,
     "filename": "langpack/tdesktop/lang/ru/getLangPack.json",
-    "last_check": "2026-12-30 02:37:43",
-    "version": 6709537
+    "last_check": "2027-01-01 19:04:49",
+    "version": 6729691
   },
   "method:langpack.getLangPack@tdesktop/sr": {
     "hash": "ac4eef9d55eb052a0bca7c767cffc114996b271f71e45fca035e3306431744c5",
@@ -1240,11 +1240,11 @@
     "version": 477612
   },
   "method:langpack.getLangPack@weba/ru": {
-    "hash": "064d01fbacc6bc4dd1dec5b15efe1008d5e96488503d161e855858040a978d5a",
-    "size": 872016,
+    "hash": "5b759a7ea4b139a68dab5902726ff1d27a343ab11fe7666e3ae797c537b64d84",
+    "size": 872004,
     "filename": "langpack/weba/lang/ru/getLangPack.json",
-    "last_check": "2026-12-31 10:32:57",
-    "version": 478000
+    "last_check": "2027-01-01 19:04:49",
+    "version": 478922
   },
   "method:langpack.getLangPack@weba/sr": {
     "hash": "5b7606f1bdb490a6446a311657dd22a01d3847ec1e36ff2bb43f5e9226e66d37",
