@@ -60,10 +60,10 @@
     "last_check": "2026-12-09 13:24:20"
   },
   "https://contest.com": {
-    "hash": "3ecaebb4ab3f6d9fb22cbc8a30ed922aa62b00f2f57f5511abaf37c8c7c6887a",
-    "size": 20038,
+    "hash": "cd5226795e3b9d863a98de0130c90eef263f90d52e2ba94abb8684eb4781e0b4",
+    "size": 20056,
     "filename": "data-repository/production/html/contest.html",
-    "last_check": "2026-12-11 07:58:18"
+    "last_check": "2027-01-01 00:07:33"
   },
   "https://gateway.telegram.org": {
     "hash": "be26dcf7e1370d6b302ad9094ed9ff3c9b9df4b4804c3b62aefc146262ae93ff",
