@@ -114,10 +114,10 @@
     "last_check": "2026-12-04 20:02:07"
   },
   "method:help.getAppConfig": {
-    "hash": "48106f139234042705591669d14e1a513a283cde4a33e61160728fd905fe8ae3",
+    "hash": "5a06cd77fedd9d567ab43cd52579500fd3a840f6c6990baba011f290bd8341aa",
     "size": 90528,
     "filename": "data-repository/production/config/help.getAppConfig.json",
-    "last_check": "2026-12-28 20:28:38"
+    "last_check": "2027-01-01 04:44:37"
   },
   "method:help.getCountriesList": {
     "hash": "71fb5c9a05920f235feb34ebe6b649e6d95875556c1c73a0d64c8b0bdd1cc95c",
@@ -132,10 +132,10 @@
     "last_check": "2026-11-26 07:22:59"
   },
   "method:help.getPromoData": {
-    "hash": "9639782a057ced97e5146ef8ade0fa3ed0d75ef63532062cc5efeeadb9b5b5b3",
-    "size": 64,
+    "hash": "03e3d35b69337ab40a6e26bf4d340c3322a3f8726530787201b8ec785761ca35",
+    "size": 759,
     "filename": "data-repository/production/config/help.getPromoData.json",
-    "last_check": "2026-12-25 04:44:11"
+    "last_check": "2027-01-01 04:44:37"
   },
   "https://webappcontent.telegram.org/css/bot-stickers.css": {
     "hash": "22214c3a5778a20e890042c508133d70e5bb1eb05d29a2041a4edef9052e5f8f",
