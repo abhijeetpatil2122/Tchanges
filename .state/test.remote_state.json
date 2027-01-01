@@ -3600,10 +3600,10 @@
     "last_check": "2026-12-30 21:58:37"
   },
   "https://a-tgifts.stel.com/js/giftstudio.js": {
-    "hash": "dfd6336b4fb25e9205c4ad6d92f0ba7ceb8492d59380df54d670dc1d9798840a",
-    "size": 42303,
+    "hash": "55d8828e93b0c2fdb607d607ee79a7a9e7ed65cb50ee14778f49274733484f99",
+    "size": 42144,
     "filename": "data-repository/test/js/variant-a/giftstudio.js",
-    "last_check": "2026-12-30 23:40:11"
+    "last_check": "2027-01-01 11:28:44"
   },
   "https://l-tgifts.stel.com/js/giftstudio.js": {
     "hash": "dfd6336b4fb25e9205c4ad6d92f0ba7ceb8492d59380df54d670dc1d9798840a",
