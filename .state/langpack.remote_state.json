@@ -223,11 +223,11 @@
     "version": 63715804
   },
   "method:langpack.getLangPack@android/zh-hans": {
-    "hash": "1fdbf824f8b8df21a703e6d565a653ceaee01f7afc70150352572faa2d813124",
-    "size": 1680047,
+    "hash": "d453c605eab078b663e1391b6b1c5410cd54860f8ef66c924a8a1673ee6de50d",
+    "size": 1680052,
     "filename": "langpack/android/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 03:13:11",
-    "version": 63779558
+    "last_check": "2027-01-01 05:22:49",
+    "version": 63787552
   },
   "method:langpack.getLangPack@android/zh-hant": {
     "hash": "eba4f6280ee7439947db93a7e01b8379f46016e933e434ffdcfe25cff209af92",
@@ -460,11 +460,11 @@
     "version": 1695105
   },
   "method:langpack.getLangPack@android_x/zh-hans": {
-    "hash": "e11dbd220ba8ede15be8dcae80a7d36e85ce6188789657cfede144a36f6f6288",
+    "hash": "48075cf11ddcaf0dc5bf7978bf2821c04697c2015e82b386f0f37c06277de88f",
     "size": 658034,
     "filename": "langpack/android_x/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 03:13:11",
-    "version": 1695684
+    "last_check": "2027-01-01 05:22:49",
+    "version": 1695764
   },
   "method:langpack.getLangPack@android_x/zh-hant": {
     "hash": "68c65b310ccf16a55d580ae7f460c305d3e7ca55388778eae7384216e6e389f6",
@@ -697,11 +697,11 @@
     "version": 23939188
   },
   "method:langpack.getLangPack@ios/zh-hans": {
-    "hash": "bd61862f02707f46ea4d4f063a03e83901a7357cdc89c252b8e7cf0168a1ad75",
-    "size": 1872277,
+    "hash": "9c127c98d95d9153e32406e26c64054b21669aea7ee20818d454bd549309f44f",
+    "size": 1872269,
     "filename": "langpack/ios/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 03:13:11",
-    "version": 23988495
+    "last_check": "2027-01-01 05:22:49",
+    "version": 24015721
   },
   "method:langpack.getLangPack@ios/zh-hant": {
     "hash": "1d891d85dfb274f6b865ece885657604c471fb4c6d6a95678813ef679ec2ef1a",
@@ -878,11 +878,11 @@
     "version": 2537866
   },
   "method:langpack.getLangPack@macos/zh-hans": {
-    "hash": "d55c64a2dca6b8d6dea091e2b5a1226b55d13d78f98e38196f56407f9ef71d75",
-    "size": 1880958,
+    "hash": "6f86982a394fac1ebba3be524b538aa219fa2aef6f16a8b3c2691748c798cdc1",
+    "size": 1880946,
     "filename": "langpack/macos/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 03:13:11",
-    "version": 3048015
+    "last_check": "2027-01-01 05:22:49",
+    "version": 3057238
   },
   "method:langpack.getLangPack@macos/zh-hant": {
     "hash": "6a26017bff85537b8949ebbbec0a12118dfa965d3f3f451167577134fdf54ca8",
@@ -1059,11 +1059,11 @@
     "version": 6709935
   },
   "method:langpack.getLangPack@tdesktop/zh-hans": {
-    "hash": "3734c557ede14e2ce40432a7eb955c0c9bbb573b287662721d4f342106df0abf",
-    "size": 1354926,
+    "hash": "f63745167666b92c6f43bb855cab6462a5f36742be81286745c56b69d0b2f50b",
+    "size": 1354933,
     "filename": "langpack/tdesktop/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 03:13:11",
-    "version": 6727013
+    "last_check": "2027-01-01 05:22:49",
+    "version": 6728640
   },
   "method:langpack.getLangPack@tdesktop/zh-hant": {
     "hash": "d655dc8467bb0548461e186fcf4271d85cf09c94a7753d2d5fad188baa008ee9",
@@ -1073,10 +1073,10 @@
     "version": 6702609
   },
   "method:langpack.getLanguages@weba": {
-    "hash": "4636f5eb8d16902f6d002da1c32611ffe99eca09c652ad3abb60efeb9c0829f3",
+    "hash": "764907731ec031bc4d836f4e4ae9d327700eb3364747c47fef61320c97857a31",
     "size": 9938,
     "filename": "langpack/weba/getLanguages.json",
-    "last_check": "2026-12-31 18:07:14"
+    "last_check": "2027-01-01 05:22:49"
   },
   "method:langpack.getLangPack@weba/ar": {
     "hash": "8cca934a524576d088445fbcadd870a092608a3521439c57fdfd4d2808790cde",
@@ -1275,11 +1275,11 @@
     "version": 474800
   },
   "method:langpack.getLangPack@weba/zh-hans": {
-    "hash": "e1bec561f7108c20f235d448844bf1686777ace2e07cf622a48cd6003b5c29d2",
-    "size": 376390,
+    "hash": "38fcdb7a9a513620c35a1521f66d2d1596877c1131ab0e271c76318ba8800ac5",
+    "size": 385098,
     "filename": "langpack/weba/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 14:39:30",
-    "version": 478042
+    "last_check": "2027-01-01 05:22:49",
+    "version": 478224
   },
   "method:langpack.getLangPack@weba/zh-hant": {
     "hash": "1d9af8c85435c18343e45600d04c1ed76c8f341ae091815b1491fd2eb4496d5d",
@@ -1484,11 +1484,11 @@
     "version": 696215
   },
   "method:langpack.getLangPack@webk/zh-hans": {
-    "hash": "794daf975a1db03542941ee845803e7281162b8585689f5ecfe1cef523f5a37b",
-    "size": 871027,
+    "hash": "5b65f91a8abd0cb0416b8fb2fda88601f5ecc29fd0deaaf8a5d9e223cbb5f9b2",
+    "size": 871018,
     "filename": "langpack/webk/lang/zh-hans/getLangPack.json",
-    "last_check": "2026-12-31 03:13:11",
-    "version": 699563
+    "last_check": "2027-01-01 05:22:49",
+    "version": 699759
   },
   "method:langpack.getLangPack@webk/zh-hant": {
     "hash": "d32a25f472fac700ba9d51ede137a823663c75dd119c032ee76f4a63f6a5b1d6",
