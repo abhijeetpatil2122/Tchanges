@@ -1442,11 +1442,11 @@
     "version": 700812
   },
   "method:langpack.getLangPack@webk/ro": {
-    "hash": "c16a76d4e41a25aa60c03093345d29c22e3c4895dd6091e96015e788480d7d46",
-    "size": 970108,
+    "hash": "0ccbc34e3d0b532d2ff464693ccb18964c0e3dbb9e4bc45c8b266a5dc4c8e5a6",
+    "size": 975049,
     "filename": "langpack/webk/lang/ro/getLangPack.json",
-    "last_check": "2027-01-01 22:04:35",
-    "version": 714940
+    "last_check": "2027-01-02 10:22:15",
+    "version": 718159
   },
   "method:langpack.getLangPack@webk/ru": {
     "hash": "2c82fa3fc044ae140adcf4ba373e9fa52af3d9a5356166f5a1711d43a25050eb",
