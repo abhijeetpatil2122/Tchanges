@@ -1372,11 +1372,11 @@
     "version": 714926
   },
   "method:langpack.getLangPack@webk/hu": {
-    "hash": "1ca0c7b4a8874608b4452913c27068a3eda23b05c5edfb4009299ab27c4bbaa9",
-    "size": 977258,
+    "hash": "22842764c72c2fab0d9db93e4f5e03f00feae2c6a6cb32f53a06070af0d63546",
+    "size": 982444,
     "filename": "langpack/webk/lang/hu/getLangPack.json",
-    "last_check": "2027-01-01 22:04:35",
-    "version": 714928
+    "last_check": "2027-01-02 10:18:25",
+    "version": 718157
   },
   "method:langpack.getLangPack@webk/id": {
     "hash": "4fd913675531a378b389a7dc1f1bc1e4e0ced35cd73574791ea9f49ba737adee",
