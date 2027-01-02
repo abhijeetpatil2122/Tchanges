@@ -1897,11 +1897,11 @@
     "version": 23906632
   },
   "method:langpack.getLangPack@tdesktop/gl": {
-    "hash": "2a6361cef794851131d2a742a627b2d40025e6a63e8b57f2fceda7e50c0cf67c",
-    "size": 1403322,
+    "hash": "841e540425e2b8f521754182a00e111503e22bf51f12d172b53fb8c928aaca7a",
+    "size": 1403273,
     "filename": "langpack/tdesktop/lang/gl/getLangPack.json",
-    "last_check": "2027-01-01 23:56:46",
-    "version": 6730914
+    "last_check": "2027-01-02 00:09:14",
+    "version": 6730927
   },
   "method:langpack.getLangPack@ios/hy": {
     "hash": "aec69dd4a94ff792fad9ff512bfebadaf85884d857ecb3eeedc21a923da38d7f",
@@ -2100,11 +2100,11 @@
     "version": 3030447
   },
   "method:langpack.getLangPack@macos/gl": {
-    "hash": "47bff8e82abba26f0b27ce5a3c550e47f0ee451309ad16d28140d5e1c8b3bd8a",
-    "size": 1962593,
+    "hash": "67ae1b8d382c3f0e558a6c70e52b462e5889fe9f27a9bfb2fb0e259401b14741",
+    "size": 1962549,
     "filename": "langpack/macos/lang/gl/getLangPack.json",
-    "last_check": "2027-01-01 23:56:46",
-    "version": 3060673
+    "last_check": "2027-01-02 00:09:14",
+    "version": 3060693
   },
   "method:langpack.getLangPack@macos/gu": {
     "hash": "916a1ca2bebd579269bc838f04ec9dba9ae265218b48d62a829de23f82e8ebfd",
